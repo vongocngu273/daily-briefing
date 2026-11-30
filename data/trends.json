@@ -1,105 +1,105 @@
 {
  "vn": [
   {
-   "term": "kết quả bóng đá hôm nay",
+   "term": "thời tiết hôm nay",
+   "geo": "VN",
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-11-29T23:00:00+00:00",
+   "url": "https://laodong.vn/moi-truong/du-bao-thoi-tiet-10-ngay-toi-tu-dem-2911-den-912-tren-ca-nuoc-1808573.ldo",
+   "news": "Dự báo thời tiết 10 ngày tới từ đêm 29.11 đến 9.12 trên cả nước"
+  },
+  {
+   "term": "đặng lê nguyên vũ",
    "geo": "VN",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-11-28T22:30:00+00:00",
-   "url": "https://tuoitre.vn/lich-truc-tiep-bong-da-chau-au-man-united-real-madrid-psg-thi-dau-100261127210612738.htm",
-   "news": "Lịch trực tiếp bóng đá châu Âu: Man United, Real Madrid, PSG thi đấu"
+   "ts": "2026-11-29T23:30:00+00:00",
+   "url": "https://cafef.vn/ong-dang-le-nguyen-vu-ban-ca-phe-da-banh-mi-nong-gion-tai-sieu-cong-trinh-lon-nhat-dong-nam-a-cua-ong-pham-nhat-vuong-188261127115259189.chn",
+   "news": "Ông Đặng Lê Nguyên Vũ bán cà phê đá, bánh mì nóng giòn tại siêu công trình lớn nhất Đông Nam Á của ông Phạm Nhật Vượng"
   },
   {
-   "term": "mưa",
-   "geo": "VN",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-28T22:50:00+00:00",
-   "url": "https://tuoitre.vn/thoi-tiet-hom-nay-29-11-mien-trung-van-mua-xoi-xa-mien-nam-chieu-mua-to-100261128175118807.htm",
-   "news": "Thời tiết hôm nay 29-11: Miền Trung vẫn mưa xối xả, miền Nam chiều mưa to"
-  },
-  {
-   "term": "thứ hạng của le mans fc gặp lille osc",
-   "geo": "VN",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-28T22:20:00+00:00",
-   "url": "https://www.bbc.com/sport/football/live/c5vg29egmj14t",
-   "news": "Le Mans vs Lille: French Ligue 1 stats & head-to-head"
-  },
-  {
-   "term": "đinh mùi",
+   "term": "đầu tư",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-11-28T23:10:00+00:00",
-   "url": "https://tuoitre.vn/don-cho-giai-pham-tuoi-tre-xuan-dinh-mui-2027-100261128065149473.htm",
-   "news": "Đón chờ giai phẩm Tuổi Trẻ Xuân Đinh Mùi 2027"
+   "ts": "2026-11-29T23:00:00+00:00",
+   "url": "https://cafef.vn/giam-doc-techcombank-chi-ra-kenh-dau-tu-trien-vong-du-bao-don-dong-tien-lon-5-10-nam-toi-188261129120820948.chn",
+   "news": "Giám đốc Techcombank chỉ ra kênh đầu tư triển vọng dự báo đón dòng tiền lớn 5-10 năm tới"
   },
   {
-   "term": "âm lịch",
+   "term": "câu lạc bộ bóng đá hà nội",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-11-28T23:10:00+00:00",
-   "url": "https://thanhnien.vn/hom-nay-2911-la-ngay-gi-dang-luu-y-theo-am-lich-duong-lich-185261128085847717.htm",
-   "news": "Hôm nay 29.11 là ngày gì đáng lưu ý theo âm lịch, dương lịch?"
+   "ts": "2026-11-29T23:00:00+00:00",
+   "url": "https://baovanhoa.vn/clb-cong-an-ha-noi-giao-luu-voi-cong-dong-nguoi-viet-tai-nhat-ban.html",
+   "news": "CLB Công an Hà Nội giao lưu với cộng đồng người Việt tại Nhật Bản"
   },
   {
-   "term": "날씨",
+   "term": "ca sĩ",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-11-28T23:30:00+00:00",
-   "url": "https://www.yna.co.kr/view/AKR20261129004400004",
-   "news": "[내일날씨] 아침 기온 영하권…낮부터 기온 올라"
+   "ts": "2026-11-29T23:00:00+00:00",
+   "url": "https://vnexpress.net/nhan-sac-my-tam-tu-thap-nien-1990-toi-nay-5147783.html",
+   "news": "Nhan sắc Mỹ Tâm từ thập niên 1990 tới nay"
   },
   {
-   "term": "cincinnati đấu với nashville",
+   "term": "vneid",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-11-28T23:40:00+00:00",
-   "url": "https://bongda24h.vn/nhan-dinh-bong-da/du-doan-cincinnati-vs-nashville-hom-nay-344-465732.html",
-   "news": "Nhận định bóng đá Cincinnati vs Nashville 6h30 ngày 29/11 (Nhà nghề Mỹ 2026)"
+   "ts": "2026-11-29T23:10:00+00:00",
+   "url": "https://laodong.vn/suc-khoe/tu-112-cap-nhat-ket-qua-kiem-tra-suc-khoe-hoc-duong-len-vneid-1808457.ldo",
+   "news": "Từ 1.12, cập nhật kết quả kiểm tra sức khỏe học đường lên VNeID"
   },
   {
-   "term": "nguồn nhân lực",
+   "term": "ninh dương lan ngọc",
+   "geo": "VN",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.saostar.vn/giai-tri/ninh-duong-lan-ngoc-cong-bo-tin-vui-o-tuoi-36-202611292242408352.html",
+   "news": "Ninh Dương Lan Ngọc công bố tin vui ở tuổi 36"
+  },
+  {
+   "term": "starlink",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-28T23:20:00+00:00",
-   "url": "https://dantri.com.vn/lao-dong-viec-lam/viet-nam-thuc-day-co-hoi-viec-lam-tai-nhat-ban-theo-chuong-trinh-moi-20261128100008376.htm",
-   "news": "Việt Nam thúc đẩy cơ hội việc làm tại Nhật Bản theo chương trình mới"
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+   "news": "Iran used Elon Musk’s Starlink to help wage attacks against U.S."
   },
   {
-   "term": "grand slam",
+   "term": "mark tuan",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-28T23:40:00+00:00",
-   "url": "https://www.24h.com.vn/the-thao/nong-nhat-the-thao-sang-29-11-djokovic-khong-con-co-hoi-gianh-grand-slam-thu-25-c101a1814874.html",
-   "news": "Nóng nhất thể thao sáng 29/11: Djokovic không còn cơ hội giành Grand Slam thứ 25"
+   "ts": "2026-11-29T23:50:00+00:00",
+   "url": "https://biz.chosun.com/en/en-entertainment/2026/11/30/JDZYS5KLBJEHLKZ4EKAFPDDRYA/",
+   "news": "GOT7’s Mark announces plans to marry, says he has found someone precious"
   },
   {
-   "term": "погода",
+   "term": "hoắc kiến hoa",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-28T23:50:00+00:00",
-   "url": "https://www.interfax.ru/moscow/1132024",
-   "news": "В Москве ожидаются морозы до минус 9 градусов и снег"
+   "ts": "2026-11-30T00:00:00+00:00",
+   "url": "https://ngoisao.vnexpress.net/sao-chau-a-29-11-lam-tam-nhu-hoac-kien-hoa-an-toi-cung-ban-be-5150221.html",
+   "news": "Sao châu Á 29/11: Lâm Tâm Như, Hoắc Kiến Hoa ăn tối cùng bạn bè"
   }
  ],
  "world": [
   {
-   "term": "dhruv jurel",
-   "geo": "GB",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-11-28T23:30:00+00:00",
-   "url": "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/ball-by-ball-commentary",
-   "news": "Ball by Ball Commentary & Live Score - NZ vs IND, 2nd Test"
+   "term": "mike evans",
+   "geo": "US",
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.49ers.com/news/greenlaw-returns-evans-active-vs-seahawks-inactives-week-12-seavssf",
+   "news": "Greenlaw Returns, Evans Active vs. Seahawks; Inactives Week 12 #SEAvsSF"
   },
   {
    "term": "thunder vs bucks",
@@ -111,58 +111,22 @@
    "news": "Bucks vs. Thunder: Milwaukee's rookies in spotlight against MVP"
   },
   {
-   "term": "national lottery lotto results",
-   "geo": "GB",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-11-28T23:30:00+00:00",
-   "url": "https://www.walesonline.co.uk/news/uk-news/national-lottery-lotto-thunderball-results-34980965",
-   "news": "National Lottery Lotto and Thunderball results live: Numbers for Saturday, November 28"
-  },
-  {
-   "term": "pacers vs bulls",
+   "term": "tosh lupoi",
    "geo": "US",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://sportsbook.fanduel.com/basketball/nba/indiana-pacers-@-chicago-bulls-36361507",
-   "news": "Indiana Pacers @ Chicago Bulls Odds"
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.nytimes.com/athletic/live-blogs/college-football-coaches-fired-live-updates-news-hiring-candidates/HPg2QIdg9ujl/",
+   "news": "College football coaching carousel live updates: Tosh Lupoi not expected to return at Cal - The Athletic"
   },
   {
-   "term": "ucla college football standings",
+   "term": "quinshon judkins",
    "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://sports.yahoo.com/college-football/article/college-football-conference-championship-game-matchups-schedule-how-to-watch-041756659.html",
-   "news": "College football conference championship game matchups, schedule, how to watch"
-  },
-  {
-   "term": "duke women's basketball",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://uconnhuskies.com/news/2026/11/27/womens-basketball-no-7-uconn-to-take-on-no-5-duke-in-boston-saturday",
-   "news": "No. 7 UConn to Take On No. 5 Duke in Boston Saturday"
-  },
-  {
-   "term": "loreal sarkisian",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://sports.yahoo.com/college-football/articles/steve-sarkisian-wife-loreal-stuns-011247557.html",
-   "news": "Steve Sarkisian’s wife Loreal stuns in $9k Saint Laurent suede trench coat at Lone Star Showdown"
-  },
-  {
-   "term": "tate modern u2",
-   "geo": "GB",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
-   "news": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern"
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-11-29T23:50:00+00:00",
+   "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573676/nfl-fantasy-football-rankings-2026-rb-running-back",
+   "news": "Fantasy football rankings for Week 12: Running back"
   },
   {
    "term": "uiw vs montana",
@@ -174,22 +138,49 @@
    "news": "Montana opens FCS playoffs against surging Incarnate Word"
   },
   {
-   "term": "chase sowell",
+   "term": "jacory croskey-merritt",
    "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://sports.yahoo.com/general/videos/sowell-continues-flourish-penn-state-140000893.html",
-   "news": "Sowell continues to flourish at Penn State"
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.foxsports.com/watch/fmc-j9jvd7abc01h9dkv",
+   "news": "Jacory Croskey-Merritt rushes up the middle for 5-yard TD, giving Commanders lead over Cardinals | NFL Highlights"
   },
   {
-   "term": "katy perry",
+   "term": "renardo green",
    "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://www.usatoday.com/story/entertainment/music/2026/11/26/katy-perry-justin-trudeau-europe-photos-hair-transformation/92969484007/",
-   "news": "Katy Perry shares loved up photos with Justin Trudeau, new haircut"
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.cbssports.com/fantasy/football/news/49ers-renardo-green-exits-with-knee-injury/",
+   "news": "49ers' Renardo Green: Exits with knee injury"
+  },
+  {
+   "term": "mccaffrey",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-11-30T00:00:00+00:00",
+   "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-dallas-cowboys-2/1979288/",
+   "news": "49ers vs. Cowboys recap: Christian McCaffrey cooks Dallas in 46-40 win"
+  },
+  {
+   "term": "kyle shanahan",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-11-30T00:00:00+00:00",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-lynch-on-troy-aikmans-hypothetical-plan-to-hire-kyle-shanahan-you-cant-have-him",
+   "news": "John Lynch on Troy Aikman’s hypothetical plan to hire Kyle Shanahan: “You can’t have him”"
+  },
+  {
+   "term": "niner game",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-11-30T00:00:00+00:00",
+   "url": "https://sports.yahoo.com/nfl/articles/49ers-announce-dre-greenlaw-status-232010456.html",
+   "news": "49ers Announce Dre Greenlaw Status Before Seahawks Game"
   },
   {
    "term": "santa fe vs atl. nacional",
@@ -201,58 +192,58 @@
    "news": "Cuadrangulares Liga BetPlay: Los 20 convocados de Nacional vs. Santa Fe"
   },
   {
-   "term": "rockstar",
+   "term": "charles leclerc",
    "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-28T23:40:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-   "news": "GTA 6: The AI race to clone the world's biggest video game for PC"
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-11-29T23:20:00+00:00",
+   "url": "https://www.skysports.com/f1/news/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
+   "news": "Lewis Hamilton says Ferrari made right call on holding position with Charles Leclerc late on in Qatar Grand Prix"
   },
   {
-   "term": "billy evans",
+   "term": "strictly come dancing lacey turner",
    "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-28T23:40:00+00:00",
-   "url": "https://people.com/elizabeth-holmes-partner-billy-evans-makes-plea-for-her-release-from-federal-prison-12283262",
-   "news": "Elizabeth Holmes’ Partner Billy Evans Makes Plea for Her Release From Federal Prison"
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-11-29T23:30:00+00:00",
+   "url": "https://www.independent.co.uk/arts-entertainment/tv/news/strictly-lacey-turner-instant-dance-challenge-running-b3093398.html",
+   "news": "Strictly fans celebrate Lacey Turner’s chaotic dance challenge: ‘Funnier than most comedy programmes’"
   },
   {
-   "term": "strictly come dancing instant dance",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-28T23:50:00+00:00",
-   "url": "https://www.express.co.uk/showbiz/tv-radio/2270135/strictly-s-vito-coppola-apologises-partner-after-wardrobe-blunder",
-   "news": "Strictly’s Vito Coppola apologises to partner after wardrobe blunder"
-  },
-  {
-   "term": "tatum paxley",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-28T23:50:00+00:00",
-   "url": "https://www.wwe.com/shows/smackdown/2026-11-27",
-   "news": "SmackDown results: Nov. 27, 2026: Gunther & Zayn defeat Owens & Bálor on the SmackDown before Survivor Series"
-  },
-  {
-   "term": "penn state football roster",
+   "term": "dyson daniels",
    "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401929289/penn-state-mississippi-st",
-   "news": "Penn State 68-63 Mississippi State (Nov 27, 2026) Final Score"
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-11-29T23:50:00+00:00",
+   "url": "https://www.peachtreehoops.com/opinion/73825/rebounding-may-be-dyson-daniels-best-skill-defense-opinion-analysis",
+   "news": "Rebounding may be Dyson Daniels’ best skill after his defense"
   },
   {
-   "term": "john cena",
+   "term": "pasaporte",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-11-30T00:00:00+00:00",
+   "url": "https://wipr.pr/gobierno-refuerza-la-proteccion-de-los-menores-agiliza-los-servicios-de-asume-y-mantiene-la-vigilancia-de-la-salud-publica/",
+   "news": "Gobierno refuerza la protección de los menores, agiliza los servicios de ASUME y mantiene la vigilancia de la salud pública"
+  },
+  {
+   "term": "rachin ravindra",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-11-29T00:00:00+00:00",
-   "url": "https://www.wwe.com/videos/john-cena-invites-penta-and-je-von-evans-to-the-john-cena-classic-survivor-series-wargames",
-   "news": "John Cena invites Penta and Je’von Evans to The John Cena Classic: Survivor Series: WarGames Countdown"
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/ball-by-ball-commentary",
+   "news": "Ball by Ball Commentary & Live Score - NZ vs IND, 2nd Test"
+  },
+  {
+   "term": "jilly cooper",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-11-29T23:50:00+00:00",
+   "url": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+   "news": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders"
   },
   {
    "term": "mohammed ben sulayem",
@@ -271,7 +262,61 @@
    "ts": "2026-11-29T00:10:00+00:00",
    "url": "https://www.news18.com/cricket/gurnoor-brar-claps-back-at-tom-blundell-during-brief-on-field-altercation-watch-10444372.html",
    "news": "Gurnoor Brar Claps Back At Tom Blundell During Brief On-Field Altercation | Watch"
+  },
+  {
+   "term": "euro 7",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-11-29T23:20:00+00:00",
+   "url": "https://www.euronews.com/2026/11/29/new-cars-to-comply-with-european-law-regulating-brakes-tyres-and-battery-wear",
+   "news": "New cars to comply with European law regulating tyres and brakes"
+  },
+  {
+   "term": "gerard butler",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-11-29T23:30:00+00:00",
+   "url": "https://www.cbr.com/how-to-train-your-dragon-coming-to-peacock-december-2026/",
+   "news": "Gerard Butler's $1.6B Fantasy Saga Finds New Streaming Home Ahead of New Sequel"
+  },
+  {
+   "term": "raptors vs nuggets",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://www.denverstiffs.com/game-thread-denver-nuggets-vs-toronto-raptors-november-29th-2026/",
+   "news": "Game Thread: Denver Nuggets vs Toronto Raptors. November 29th, 2026."
+  },
+  {
+   "term": "jazz vs suns",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-11-29T23:40:00+00:00",
+   "url": "https://sports.yahoo.com/nba/articles/game-preview-suns-look-snap-183249969.html",
+   "news": "Game Preview: Suns Look to Snap Two-Game Skid Against Shorthanded Jazz"
+  },
+  {
+   "term": "tom hanks",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-11-29T23:50:00+00:00",
+   "url": "https://collider.com/tom-hanks-joe-versus-the-volcano-best-film-streaming-free-tubi-november-2026/",
+   "news": "Tom Hanks' Comedy Masterclass Is Still His Greatest Movie 36 Years Later"
+  },
+  {
+   "term": "marco rose",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-11-30T00:00:00+00:00",
+   "url": "https://www.sport1.de/news/internationaler-fussball/premier-league/2026/11/wahnsinn-um-marco-rose-geht-weiter",
+   "news": "Wahnsinn um Marco Rose geht weiter"
   }
  ],
- "updated": "2026-11-29T00:06:15.226025+00:00"
+ "updated": "2026-11-30T00:06:15.254341+00:00"
 }
