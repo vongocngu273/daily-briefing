@@ -1,277 +1,277 @@
 {
  "vn": [
   {
-   "term": "thời tiết hà nội",
+   "term": "thời tiết",
    "geo": "VN",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://tienphong.vn/ban-tin-thoi-tiet-ha-noi-1-212-ngay-nang-choi-chang-du-kien-xuat-hien-dip-dau-thang-post1898988.tpo",
-   "news": "Bản tin Thời tiết Hà Nội (1 - 2/12): Ngày nắng chói chang dự kiến xuất hiện dịp đầu tháng"
+   "traffic": "100000+",
+   "score": 100000,
+   "ts": "2026-12-01T23:20:00+00:00",
+   "url": "https://laodong.vn/du-lich/cong-dong/du-bao-thoi-tiet-hom-nay-212-bac-bo-va-trung-bo-co-mua-dong-1809768.html",
+   "news": "Dự báo thời tiết hôm nay 2.12: Bắc Bộ và Trung Bộ có mưa dông"
   },
   {
-   "term": "lái xe",
-   "geo": "VN",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-30T22:40:00+00:00",
-   "url": "https://vtv.vn/csgt-ha-noi-huong-dan-ky-nang-lai-xe-an-toan-cho-600-nguoi-dan-xa-dai-thanh-100261130093822535.htm",
-   "news": "CSGT Hà Nội hướng dẫn kỹ năng lái xe an toàn cho 600 người dân xã Đại Thanh"
-  },
-  {
-   "term": "tài khoản ngân hàng",
+   "term": "nông sản",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-11-30T22:40:00+00:00",
-   "url": "https://cafef.vn/tu-ngay-mai-1-12-ngan-hang-se-tu-dong-tru-20000-80000-dong-thang-neu-tai-khoan-co-giao-dich-rut-chuyen-tien-sau-188261130102701386.chn",
-   "news": "Từ ngày mai (1/12), một ngân hàng sẽ tự động trừ 20.000 - 80.000 đồng/tháng nếu tài khoản có giao dịch rút/chuyển tiền sau"
+   "ts": "2026-12-01T23:20:00+00:00",
+   "url": "https://cafef.vn/dat-hon-sau-rieng-trung-quoc-trung-lon-voi-loai-nong-san-viet-nam-dang-xuat-khau-top-dau-the-gioi-gia-gan-1-trieu-dong-kg-toan-cau-dang-mat-mua-18826120116300942.chn",
+   "news": "Đắt hơn sầu riêng, Trung Quốc trúng lớn với loại nông sản Việt Nam đang xuất khẩu top đầu thế giới: Giá gần 1 triệu đồng/kg, toàn cầu đang mất mùa"
   },
   {
-   "term": "tiết kiệm",
+   "term": "bayern vs hertha",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://www.24h.com.vn/kinh-doanh/nguoi-dan-ong-gui-tiet-kiem-hon-77-ty-dong-3-ngay-sau-phat-hien-so-du-con-0-ngan-hang-chi-boi-thuong-15-ty-dong-c161a1815253.html",
-   "news": "Người đàn ông gửi tiết kiệm hơn 7,7 tỷ đồng, 3 ngày sau phát hiện số dư còn 0: Ngân hàng chỉ bồi thường 1,5 tỷ đồng"
+   "ts": "2026-12-01T23:40:00+00:00",
+   "url": "https://www.bild.de/sport/fussball/fc-bayern-zwei-stars-verletzt-bei-sieg-im-pokal-gegen-hertha-6b0f082839eb86163fa3248c",
+   "news": "FC Bayern: Zwei Stars verletzt bei Sieg im Pokal gegen Hertha"
   },
   {
-   "term": "lễ cưới",
+   "term": "날씨",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-11-30T23:50:00+00:00",
-   "url": "https://www.24h.com.vn/ban-tre-cuoc-song/dam-cuoi-mua-lu-o-da-nang-chu-re-di-thuyen-ruoc-dau-ho-hang-xan-quan-loi-nuoc-c64a1815264.html",
-   "news": "Đám cưới mùa lũ ở Đà Nẵng: Chú rể đi thuyền rước dâu, họ hàng xắn quần lội nước"
+   "ts": "2026-12-01T23:40:00+00:00",
+   "url": "https://www.yna.co.kr/view/AKR20261202028900530",
+   "news": "낮최고 20도까지 올라 일교차 20도 안팎…동해안 매우 건조"
   },
   {
-   "term": "nissan",
+   "term": "siêu dự án",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-11-30T23:20:00+00:00",
-   "url": "https://vnexpress.net/vinfast-mua-nha-may-san-xuat-xe-oto-tai-mexico-5150752.html",
-   "news": "VinFast mua nhà máy sản xuất xe ôtô tại Mexico"
+   "ts": "2026-12-01T23:20:00+00:00",
+   "url": "https://cafef.vn/xuyen-dem-van-chuyen-2-co-may-nhat-ban-khong-lo-nang-188-tan-cao-5-m-co-the-san-xuat-1-trieu-kwh-dien-moi-ngay-cho-sieu-du-an-9-ty-usd-188261201210541178.chn",
+   "news": "Xuyên đêm vận chuyển 2 cỗ máy Nhật Bản khổng lồ nặng 188 tấn, cao 5 m: Có thể sản xuất 1 triệu kWh điện mỗi ngày cho siêu dự án 9 tỷ USD"
   },
   {
-   "term": "hưu trí",
+   "term": "dự báo thời tiết hải phòng",
+   "geo": "VN",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-02T00:00:00+00:00",
+   "url": "https://baohaiphong.vn/hai-phong-troi-am-u-mua-nho-rai-rac-559921.html",
+   "news": "Hải Phòng trời âm u, mưa nhỏ rải rác"
+  },
+  {
+   "term": "câu lạc bộ bóng đá liverpool",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-30T23:00:00+00:00",
-   "url": "https://tuoitre.vn/dai-bieu-quoc-hoi-de-xuat-lo-trinh-ha-tuoi-huong-tro-cap-huu-tri-xa-hoi-xuong-70-nang-muc-huong-100261130110223325.htm",
-   "news": "Đại biểu Quốc hội đề xuất lộ trình hạ tuổi hưởng trợ cấp hưu trí xã hội xuống 70, nâng mức hưởng"
+   "ts": "2026-12-01T23:30:00+00:00",
+   "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-liverpool-mat-diem-vo-duyen-ngoai-hang-anh-c48a1815066.html",
+   "news": "Video bóng đá Everton - Liverpool: Mất điểm vô duyên (Ngoại hạng Anh)"
   },
   {
-   "term": "người dẫn chương trình",
+   "term": "ngọc châu",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-30T23:20:00+00:00",
-   "url": "https://vnexpress.net/lieu-ha-trinh-quang-bao-kim-do-se-dan-gala-vietnam-icontent-2026-5148379.html",
-   "news": "Liêu Hà Trinh, Quang Bảo, Kim Đô sẽ dẫn gala Vietnam iContent 2026"
+   "ts": "2026-12-01T23:40:00+00:00",
+   "url": "https://znews.vn/cac-thanh-vien-may-trang-toi-mung-le-cuoi-ngoc-chau-post1700511.html",
+   "news": "Các thành viên Mây Trắng tới mừng lễ cưới Ngọc Châu"
   },
   {
-   "term": "ninh bình",
+   "term": "câu lạc bộ bóng đá newcastle united",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-30T23:30:00+00:00",
-   "url": "https://vietnamnet.vn/ve-dep-cac-gia-hau-dong-trong-khong-gian-thieng-phu-day-2580346.html",
-   "news": "Vẻ đẹp các giá hầu đồng trong không gian thiêng Phủ Dầy"
+   "ts": "2026-12-01T23:40:00+00:00",
+   "url": "https://www.24h.com.vn/bong-da/du-doan-ty-so-newcastle-mu-dao-ho-chon-quy-do-tai-st-james-park-ngoai-hang-anh-c48a1815594.html",
+   "news": "Dự đoán tỷ số Newcastle - MU: Cạm bẫy chờ \"Quỷ đỏ\" tại St James' Park (Ngoại hạng Anh)"
   },
   {
-   "term": "cao thị ngọc dung",
+   "term": "đắk lắk",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://tuoitre.vn/pnj-du-kien-trieu-tap-dai-hoi-co-dong-bat-thuong-vao-thang-1-2027-100261130214049182.htm",
-   "news": "PNJ dự kiến triệu tập đại hội cổ đông bất thường vào tháng 1-2027"
+   "ts": "2026-12-02T00:00:00+00:00",
+   "url": "https://tienphong.vn/da-via-he-hoa-vien-o-dak-lak-bi-phan-anh-dang-dep-van-bi-dao-len-thay-moi-post1898913.tpo",
+   "news": "Đá vỉa hè, hoa viên ở Đắk Lắk bị phản ánh đang đẹp vẫn bị đào lên thay mới"
   }
  ],
  "world": [
   {
-   "term": "hurricanes vs rangers",
-   "geo": "US",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-11-30T23:30:00+00:00",
-   "url": "https://www.nhl.com/hurricanes/news/projected-lineup-november-30-at-ny-rangers",
-   "news": "Projected Lineup: November 30 at NY Rangers"
-  },
-  {
-   "term": "uk weather",
+   "term": "warren buffett",
    "geo": "GB",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-11-30T23:30:00+00:00",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/30/train-delays-cancellations-heavy-rain-warning-uk-england-scotland-wales",
-   "news": "Train delays and cancellations as heavy rain warnings issued across UK"
+   "traffic": "50000+",
+   "score": 50000,
+   "ts": "2026-12-01T23:00:00+00:00",
+   "url": "https://www.bbc.co.uk/news/live/cq62p4jm5nmrt",
+   "news": "US billionaire investing magnate Warren Buffett dies aged 96"
   },
   {
-   "term": "thunder vs nets",
-   "geo": "US",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://sports.yahoo.com/nba/articles/okc-thunder-must-treat-nets-180003887.html",
-   "news": "OKC Thunder Must Treat Nets Matchups as Must-Win Games"
-  },
-  {
-   "term": "blackhawks vs jets",
-   "geo": "US",
+   "term": "tiger woods",
+   "geo": "GB",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://sports.yahoo.com/betting/articles/blackhawks-vs-jets-prediction-pick-183651545.html",
-   "news": "Blackhawks vs Jets Prediction, Pick, NHL Odds for Monday, November 30"
+   "ts": "2026-12-01T23:10:00+00:00",
+   "url": "https://www.bbc.co.uk/sport/golf/articles/ckz74nwdwjx9o",
+   "news": "Tiger Woods comeback: Golfer says he is on 'the good side' as return nears"
   },
   {
-   "term": "supreme court",
-   "geo": "US",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-   "news": "WATCH: The Supreme Court case that could change America’s gun laws"
+   "term": "巴菲特",
+   "geo": "GB",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-01T23:10:00+00:00",
+   "url": "https://mezha.net/ch/news/mezha-f1cb3fdf83d3d2469e7df148_warren-buffett-dies-at-96-berkshire/",
+   "news": "伯克希尔哈撒韦称沃伦·巴菲特去世，享年96岁"
   },
   {
-   "term": "fatou traore deported",
+   "term": "michael soroka",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-11-30T23:20:00+00:00",
-   "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-   "news": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind"
+   "ts": "2026-12-01T23:50:00+00:00",
+   "url": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-michael-soroka.html",
+   "news": "Brewers To Sign Michael Soroka"
   },
   {
-   "term": "flyers vs maple leafs",
+   "term": "rockstar",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://www.nhl.com/flyers/news/rav4-things-flyers-maple-leafs-x1159",
-   "news": "RAV4 Things: Flyers @ Maple Leafs"
-  },
-  {
-   "term": "ramon laureano",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://ca.sports.yahoo.com/news/worth-betting-ramon-laureanos-recovery-140005678.html",
-   "news": "Is It Worth Betting on Ramon Laureano's Recovery for the Houston Astros?"
-  },
-  {
-   "term": "chicago",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://www.chicagotribune.com/2026/11/30/one-central-bear-development/",
-   "news": "Landmark Development joins growing line of builders seeking to snag the Bears as an anchor tenant"
-  },
-  {
-   "term": "savings",
-   "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-30T23:00:00+00:00",
-   "url": "https://www.thisismoney.co.uk/money/saving/article-16333303/five-steps-savings-survive-Labours-tax-raid.html",
-   "news": "Five steps anyone with savings MUST take to protect against Labour's tax raid: JEFF PRESTRIDGE"
-  },
-  {
-   "term": "anthropic encryption",
-   "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-30T23:10:00+00:00",
-   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-   "news": "Anthropic says it has cracked form of advanced data protection encryption"
-  },
-  {
-   "term": "granada reports",
-   "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-30T23:10:00+00:00",
-   "url": "https://www.itv.com/news/granada/2026-11-30/in-crisis-and-left-alone-my-child-was-at-risk",
-   "news": "In crisis and left alone: Parents claim daughter was at risk"
-  },
-  {
-   "term": "bryce young",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-30T23:40:00+00:00",
-   "url": "https://www.tvinsider.com/swooon/1315316/bryce-young-girlfriend-breanne-beatty-relationship-history/",
-   "news": "Bryce Young's Girlfriend: Rumored Breanne Beatty Romance and Myra Gordon Split"
-  },
-  {
-   "term": "planets beyond neptune",
-   "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-11-30T23:50:00+00:00",
-   "url": "https://www.space.com/astronomy/solar-system/astronomers-uncover-new-evidence-in-the-hunt-for-a-missing-planet-beyond-neptune",
-   "news": "Astronomers uncover new evidence in the hunt for a missing planet beyond Neptune"
-  },
-  {
-   "term": "henrietta paxton",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-30T22:50:00+00:00",
-   "url": "https://www.thetimes.com/uk/law/article/paralysed-pole-vaulter-sues-puregym-vb3tdwq69",
-   "news": "Paralysed pole vault record-holder sues PureGym for £10m"
-  },
-  {
-   "term": "jennie bond",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-30T23:10:00+00:00",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/nov/29/heal-with-the-princess-of-wales-review-meghan-harry-must-be-wailing-weeping",
-   "news": "Heal with the Princess of Wales review – Meghan and Harry must be absolutely wailing and weeping at this"
-  },
-  {
-   "term": "madagascar",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-30T23:20:00+00:00",
-   "url": "https://www.la-croix.com/international/a-madagascar-le-pari-de-la-vanille-ethique-pourquoi-je-devrais-la-vendre-a-un-prix-fixe-par-des-etrangers-20261130",
-   "news": "À Madagascar, le pari de la vanille éthique : « Pourquoi je devrais la vendre à un prix fixé par des étrangers ? »"
-  },
-  {
-   "term": "darren waller",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-30T23:30:00+00:00",
-   "url": "https://sports.yahoo.com/nfl/articles/panthers-could-unleash-two-underrated-190003100.html",
-   "news": "Panthers Could Unleash Two Underrated Weapons Against Buccaneers"
-  },
-  {
-   "term": "rockstar gta 6 dlc expansion",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-11-30T23:30:00+00:00",
+   "ts": "2026-12-01T23:50:00+00:00",
    "url": "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
    "news": "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’"
   },
   {
-   "term": "christchurch weather",
+   "term": "knicks vs bulls",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-02T00:00:00+00:00",
+   "url": "https://bleacherreport.com/liveblogs/25540191-new-york-knicks-vs-chicago-bulls-live-nba-updates-scores-and-highlights",
+   "news": "New York Knicks vs. Chicago Bulls Live NBA Updates, Scores and Highlights"
+  },
+  {
+   "term": "iowa vs drake",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-02T00:00:00+00:00",
+   "url": "https://247sports.com/college/iowa/article/three-keys-and-a-pick-hawkeyes-face-drake-in-des-moines-293672155/",
+   "news": "Three Keys And A Pick: Hawkeyes Face Drake In Des Moines"
+  },
+  {
+   "term": "buffet",
+   "geo": "GB",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-01T23:10:00+00:00",
+   "url": "https://www.allrecipes.com/breakfast-buffet-foods-to-never-eat-12261412",
+   "news": "4 Foods You Should Never Eat From a Breakfast Buffet"
+  },
+  {
+   "term": "columbia vs st john's",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-01T23:50:00+00:00",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-st-john-men-184520794.html",
+   "news": "Game thread: St. John’s men’s basketball vs. Columbia"
+  },
+  {
+   "term": "villanova vs temple",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-01T23:50:00+00:00",
+   "url": "https://villanova.com/news/2026/11/30/mens-basketball-wildcats-to-meet-temple-on-tuesday-night.aspx",
+   "news": "Wildcats to Meet Temple on Tuesday Night"
+  },
+  {
+   "term": "iowa vs purdue",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-02T00:00:00+00:00",
+   "url": "https://247sports.com/college/iowa/longformarticle/iowa-basketball-preview-prediction-big-ten-opener-purdue-boilermakers-matt-painter-ben-mccollum-293627546/",
+   "news": "Three Keys And A Pick: Iowa at Purdue in Big Ten Opener"
+  },
+  {
+   "term": "cnn",
+   "geo": "GB",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-02T00:00:00+00:00",
+   "url": "https://www.cnn.com/2026/11/30/politics/trump-super-intelligence-ai-free-speech",
+   "news": "Trump quite literally wants to ban a phrase in his latest dystopian move"
+  },
+  {
+   "term": "facundo herrera",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-01T23:20:00+00:00",
+   "url": "https://www.football365.com/news/man-utd-want-herrera-january-transfer-leverage-boca-juniors",
+   "news": "Man Utd identify Argentinian centre-back as January target as transfer leverage is revealed"
+  },
+  {
+   "term": "dune 3",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-01T23:20:00+00:00",
+   "url": "https://wwd.com/pop-culture/celebrity-news/gallery/dune-part-three-press-tour-photos-1239473317/",
+   "news": "‘Dune: Part Three’ Press Tour: Zendaya and More Celeb Style [PHOTOS]"
+  },
+  {
+   "term": "famous deaths today",
+   "geo": "US",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-01T23:50:00+00:00",
+   "url": "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html",
+   "news": "Thomas Noguchi, Hollywood’s ‘Coroner to the Stars,’ Dies at 99"
+  },
+  {
+   "term": "warren buffett inheritance",
+   "geo": "US",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-01T23:50:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-told-trustee-put-172321815.html",
+   "news": "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50"
+  },
+  {
+   "term": "unc basketball schedule",
+   "geo": "US",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-02T00:00:00+00:00",
+   "url": "https://goheels.com/news/2026/11/30/mens-basketball-hosting-arkansas-tuesday-night-in-sec-acc-challenge",
+   "news": "Men's Basketball Hosting Arkansas Tuesday Night In SEC/ACC Challenge - University of North Carolina Athletics"
+  },
+  {
+   "term": "tiara",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-11-30T23:10:00+00:00",
-   "url": "https://www.cricinfo.com/story/rain-in-christchurch-on-day-five-could-impede-india-new-zealand-s-push-for-a-result-1564753",
-   "news": "Rain in Christchurch could impede India, New Zealand's push for a result"
+   "ts": "2026-12-01T23:10:00+00:00",
+   "url": "https://www.independent.co.uk/news/uk/home-news/kate-middleton-royal-reception-windsor-castle-cancer-documentary-b3094964.html",
+   "news": "Kate makes dazzling return to royal diplomatic reception after moving cancer documentary"
+  },
+  {
+   "term": "christa pike",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-01T23:50:00+00:00",
+   "url": "https://www.cnn.com/2026/12/01/us/christa-pike-attorneys-allege-isolation",
+   "news": "Christa Pike’s attorneys say Tennessee will move her from prison infirmary after failed execution"
+  },
+  {
+   "term": "cnn news",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-01T23:50:00+00:00",
+   "url": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
+   "news": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict"
   }
  ],
- "updated": "2026-12-01T00:06:20.442038+00:00"
+ "updated": "2026-12-02T00:06:16.526800+00:00"
 }

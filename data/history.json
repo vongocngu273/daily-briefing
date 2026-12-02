@@ -1,151 +1,6 @@
 {
  "items": [
   {
-   "hash": "2c35bf8441e956ba9004",
-   "title": "Lãnh đạo NATO cam kết phòng thủ sau thông tin về vệ tinh hạt nhân của Nga",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "814e062c23d862017064",
-   "title": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets, US jury finds",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "ffec83255071f4caaef8",
-   "title": "Houthis hit Riyadh's tallest tower, 11 wounded, Saudi Civil defense says",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "84a229d288741d97abb6",
-   "title": "US CIA, ODNI suffer cybersecurity breach of some unclassified information, source says",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "f386e1b09bb4b32ee4b2",
-   "title": "Giá vàng thế giới quay đầu giảm mạnh",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "1ecafd8820818fc2ca6f",
-   "title": "Dell lifts annual forecasts after record quarter on surging AI server demand",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "965def350c432ae947a0",
-   "title": "Giá dầu thế giới phục hồi từ các mức thấp kỷ lục",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "c5c878fd9460dcc01d63",
-   "title": "Venezuela reveals $237.5 billion debt pile in key step towards restructuring",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "adf90124330275d02a9a",
-   "title": "Thêm nạn nhân tử vong trong vụ nổ khí gas ở Hà Nội",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "f12e7607ddbe94fc27d6",
-   "title": "Việt Nam sắp tổ chức hai hội nghị cấp cao của khu vực",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "061af74a9b981786c024",
-   "title": "Đề xuất nghiên cứu đường dây siêu cao áp hơn 1.000 km kéo điện ra Bắc",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "ea74381d701b35572ad3",
-   "title": "CPTPP bàn nâng cấp hiệp định, mở rộng thành viên tại Hà Nội",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "339996b63dcf344c9e7c",
-   "title": "Microsoft bật 'báo động đỏ' sau sự cố sập hệ thống",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "3d78ddcaa04f3db9b4ed",
-   "title": "Tidal Bans AI Music, While Apple Music Sticks to Labels",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "210cf0435e71fc4dae24",
-   "title": "Huawei Mate X8 launches with a magnetic controlled flattening hinge system",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "e8eace79f1efad833a25",
-   "title": "iPhone 18e is reportedly getting a redesigned camera island",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "3dbb91edf0d9d8ff9634",
-   "title": "Samsung brings new health features to the Galaxy Watch8 series with One UI 9 Watch update",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "5a5f33026b4629366dc4",
-   "title": "Huawei Watch Air arrives as the thinnest entry in the series",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "b34fc0ff757a7b6bc636",
-   "title": "Hai nghiên cứu hé lộ bí ẩn vụ bùng phát vi rút Hanta trên du thuyền giữa đại dương",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "eef93392d13dd75d5144",
-   "title": "Bộ Y tế cảnh báo biến thể Covid-19 mới",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "d5f13203d0f61f015f84",
-   "title": "Giải mã tại sao nhiều người 'ăn thùng uống vại' vẫn gầy",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "295f51febd77e8ea7e9b",
-   "title": "4 dấu hiệu huyết áp bất thường dễ bị bỏ qua",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "abfae1a7c17f8803bb5e",
-   "title": "San Francisco Inundated With Record-High Tides Juiced by El Niño",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "ed7b6fca6fb9c8dc6aea",
-   "title": "Record 5,200 heat-linked deaths estimated in England this year",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "d3baa25a23ff272b8d5d",
-   "title": "Thời tiết hôm nay 25-11: Bắc Bộ rét 10 độ C, Nam Bộ nóng 34 độ C",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "f4e926c85a07312c0f37",
-   "title": "'Urgent action' needed to protect lake",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "3f923209aa3a15f38b50",
-   "title": "CAHN thắng CLB dẫn đầu Champions League châu Á",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "8d8d2b97afe91274a821",
-   "title": "Tòa án thể thao ra quyết định sốc: tước chức vô địch châu Phi của Morocco, trao cho Senegal",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
-   "hash": "475a3af3beb9e393c02b",
-   "title": "Truy tìm trống đồng cổ sau hơn 30 năm mất dấu",
-   "ts": "2026-11-25T00:06:16+00:00"
-  },
-  {
    "hash": "c03f5c185b30cda8c9a0",
    "title": "Ukraine tấn công căn cứ không quân, nhà máy lọc dầu Nga",
    "ts": "2026-11-26T00:06:21+00:00"
@@ -1019,6 +874,186 @@
    "hash": "4bcabcf1cc899e68ffbb",
    "title": "Nhà thờ Đức Bà Sài Gòn mở đèn Giáng sinh từ tối 8-12",
    "ts": "2026-12-01T00:06:20+00:00"
+  },
+  {
+   "hash": "4068d086c7c89dcb6001",
+   "title": "Ông Tập hội đàm với ông Kim Jong-un, cam kết kiên định ủng hộ Triều Tiên",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "1e9a335b6afdd34f0951",
+   "title": "Nga phóng 40 tên lửa vào Ukraine, 'đánh sập' cầu huyết mạch",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "11d70c288de28666802a",
+   "title": "Houthi 'phóng tên lửa vào Arab Saudi, 60 lính Yemen thiệt mạng'",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "90a3be16160b3f251b92",
+   "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "5009ad3b8f0f8c7c12ec",
+   "title": "Tỷ phú Warren Buffett qua đời",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "dc7375b132f062a3daff",
+   "title": "Jensen Huang ra điều trần trước quốc hội Mỹ",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "92723c88feeec333b00d",
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "9128d636b11aaacf07c6",
+   "title": "Người Venezuela giao dịch hơn 1 tỷ USD tiền số mỗi tháng",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "0afee119f2afeff68baf",
+   "title": "Tổng thống Belarus Aleksandr Lukashenko bắt đầu chuyến thăm chính thức Việt Nam",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "3dc8e55748cc9f163290",
+   "title": "VinFast mua nhà máy 370 triệu USD của Mercedez và Nissan",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "121b416d8b546b9ac2dd",
+   "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm: Bảo đảm cho quân đội mạnh hơn, sức chiến đấu cao hơn, cơ động nhanh hơn, phản ứng kịp thời hơn",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "fb500b8722f8743706c8",
+   "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm tiếp Tổng Giám đốc UNESCO Khaled El Enany",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "3ca1411ec0a0eaecf733",
+   "title": "Giám đốc điều hành Nvidia Jensen Huang điều trần kín trước Quốc hội Mỹ",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "92871800d090efc3d05a",
+   "title": "Apple nói OpenAI lấy ít nhất 481 bí mật thương mại, và đó mới là phần nổi của tảng băng",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "e42821eff3974b03045c",
+   "title": "Anthropic lên tiếng: AI không phá RSA-2048, kết quả thật là về mật mã hậu lượng tử",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "e9000e64edce66093263",
+   "title": "Trung Quốc siết xuất khẩu robot chân từ 29/12: robot, khớp, phần mềm huấn luyện đều phải xin phép",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "03d0a1459bf84c143cd5",
+   "title": "Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "3689132a2793025399f4",
+   "title": "iPhone 18 and iPhone 18e RAM details surface in new leak",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "de048d5a284bce0878fb",
+   "title": "Car Keys in Apple Wallet coming to major new vehicle brand soon",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "f0571ccc03075b442e90",
+   "title": "Wear OS 7.1 December update rolling out to Pixel Watch 5, 4, & 3",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "526ec2949ba8573f1998",
+   "title": "5 lầm tưởng về bệnh thận mạn tính",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "ca1e961ef62a3aa21a55",
+   "title": "5 yếu tố âm thầm làm tăng mỡ gan ở người gầy",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "b8a67fb40032d32ecb07",
+   "title": "Điều gì xảy ra với não bộ khi ăn hạt óc chó?",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "25d53bde67bf85df36e8",
+   "title": "Hố đen là gì: vì sao ánh sáng cũng không thoát ra được và bức ảnh hố đen đầu tiên",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "5960f5eef2940544b29e",
+   "title": "Storm pounds Southern California with extreme rains and causes water rescues",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "c0d9cb97662d59e3bd55",
+   "title": "Quảng Ngãi: Rừng ngập mặn Bàu Cá Cái - “lá phổi xanh” vùng cửa biển",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "16132f3cb403faaa8db8",
+   "title": "Chiến dịch độc đáo đưa thông điệp chống biến đổi khí hậu lên hộp sữa",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "c0a720b9a168e59c556f",
+   "title": "£1m appeal to address 'critical moment' for nature",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "537a24912bc4ca2bd0d5",
+   "title": "Canada warns some public websites may go offline after AI cyber threats",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "474009d1f5aa8c5e5f2f",
+   "title": "58% doanh nghiệp từng gặp sự cố bảo mật điện toán đám mây",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "af835824870df4e65c70",
+   "title": "Bảng xếp hạng huy chương Đại hội Thể thao toàn quốc ngày 1-12: Đoàn TP.HCM sắp chạm mốc 150 HCV",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "fb846e7b762308fe0c00",
+   "title": "Làm cú ăn ba lịch sử, TP.HCM vô địch bóng đá nữ Đại hội sau 8 năm chờ đợi",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "7ae962843680d534bfe1",
+   "title": "Châu Á chỉ còn Nhật Bản đi tiếp ở U17 World Cup 2026",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "26d3d56161e1da67c08f",
+   "title": "'Nữ hoàng tốc độ' đoán trước sẽ phá kỷ lục Đại hội",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "b7a4e31c43e0e2fffc31",
+   "title": "Phát động Thập kỷ quốc tế về văn hóa vì phát triển bền vững",
+   "ts": "2026-12-02T00:06:16+00:00"
+  },
+  {
+   "hash": "75fec5d2c05e68bce06e",
+   "title": "Nghệ thuật thư pháp Nhật Bản được UNESCO công nhận là Di sản văn hóa phi vật thể",
+   "ts": "2026-12-02T00:06:16+00:00"
   }
  ]
 }
