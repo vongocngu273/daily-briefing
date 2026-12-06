@@ -1,268 +1,277 @@
 {
  "vn": [
   {
-   "term": "mất điện",
+   "term": "bảng xếp hạng bóng đá",
+   "geo": "VN",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-05T22:10:00+00:00",
+   "url": "https://vietnamnet.vn/nhan-dinh-ninh-binh-vs-cahn-18h-ngay-6-12-2582202.html",
+   "news": "Nhận định Ninh Bình vs CAHN: Hoàng Đức đối đầu Quang Hải"
+  },
+  {
+   "term": "raphinha",
+   "geo": "VN",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-05T22:40:00+00:00",
+   "url": "https://baonghean.vn/en/truc-tiep-barcelona-vs-celta-vigo-barcelona-noi-rong-cach-biet-3-0-10357307.html",
+   "news": "Live coverage of Barcelona vs Celta Vigo: Barcelona extend their lead to 3-0."
+  },
+  {
+   "term": "bảo hiểm",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-04T23:00:00+00:00",
-   "url": "https://dangcongsan.vn/angiang/tin-tuc-hoat-dong/thong-bao-ngung-giam-muc-cung-cap-dien-tren-dia-ban-tinh-an-giang-ngay-7-va-8-12-2026.html",
-   "news": "Thông báo ngừng, giảm mức cung cấp điện trên địa bàn tỉnh An Giang ngày 7 và 8/12/2026"
+   "ts": "2026-12-05T22:10:00+00:00",
+   "url": "https://cafef.vn/nguoi-dan-dang-nhan-luong-huu-tro-cap-tien-bao-hiem-chu-y-thong-bao-moi-tu-cong-an-188261205110738832.chn",
+   "news": "Người dân đang nhận lương hưu, trợ cấp, tiền bảo hiểm... chú ý thông báo mới từ Công an"
   },
   {
-   "term": "diễn viên",
+   "term": "vinfast",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-04T22:40:00+00:00",
-   "url": "https://cafef.vn/nam-dien-vien-viet-noi-tieng-29-nam-nho-1-vai-dien-chat-vat-o-tro-15-trieu-dong--thang-ban-lau-quanh-tp-hcm-188261204112804938.chn",
-   "news": "Nam diễn viên Việt nổi tiếng 29 năm nhờ 1 vai diễn: Chật vật ở trọ 1,5 triệu đồng/ tháng, bán lẩu quanh TP. HCM"
+   "ts": "2026-12-05T22:40:00+00:00",
+   "url": "https://vnexpress.net/phien-ban-vinfast-vf-5-2027-lan-dau-ra-mat-cong-chung-tai-vnms-5150969.html",
+   "news": "Phiên bản VinFast VF 5 2027 lần đầu ra mắt công chúng tại VnMS"
   },
   {
-   "term": "hóa đơn",
+   "term": "new england đấu với columbus",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-04T23:30:00+00:00",
-   "url": "https://laodong.vn/phap-luat/phu-tho-triet-pha-duong-day-mua-ban-hoa-don-hang-tram-ti-dong-1811494.ldo",
-   "news": "Phú Thọ triệt phá đường dây mua bán hóa đơn hàng trăm tỉ đồng"
+   "ts": "2026-12-05T23:50:00+00:00",
+   "url": "https://bongda24h.vn/nhan-dinh-bong-da/du-doan-new-england-revolution-vs-columbus-crew-hom-nay-344-466343.html",
+   "news": "Nhận định New England Revolution vs Columbus Crew 7h30 ngày 6/12 (Nhà nghề Mỹ 2026)"
   },
   {
-   "term": "giá btc",
-   "geo": "VN",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-04T23:40:00+00:00",
-   "url": "https://www.24h.com.vn/kinh-doanh/vang-phat-tin-hieu-khung-hoang-bitcoin-dung-truoc-cu-lao-doc-moi-c161a1816189.html",
-   "news": "Vàng phát tín hiệu khủng hoảng, Bitcoin đứng trước cú lao dốc mới"
-  },
-  {
-   "term": "chung cư",
+   "term": "hun sen",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-04T22:40:00+00:00",
-   "url": "https://laodong.vn/bat-dong-san/nha-trong-ngo-co-dien-tich-42m2-duoc-chao-moi-voi-gia-99-ti-dong-1811086.ldo",
-   "news": "Nhà trong ngõ có diện tích 42m2 được chào mời với giá 9,9 tỉ đồng"
+   "ts": "2026-12-05T22:50:00+00:00",
+   "url": "https://www.vietnam.vn/cs/ong-hun-sen-campuchia-chuan-bi-cho-vien-canh-xau-nhat",
+   "news": "Hun Sen: Kambodža se připravuje na nejhorší možný scénář."
   },
   {
-   "term": "phạm nhật quân anh",
+   "term": "lịch cúp điện an giang",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-04T22:50:00+00:00",
-   "url": "https://cafef.vn/ong-pham-nhat-quan-anh-vinmetal-tham-vong-tro-thanh-mot-trong-nhung-nha-san-xuat-thep-hang-dau-the-gioi-188261203235245602.chn",
-   "news": "Ông Phạm Nhật Quân Anh: VinMetal đặt mục tiêu trở thành một trong những nhà sản xuất thép hàng đầu thế giới"
+   "ts": "2026-12-05T23:10:00+00:00",
+   "url": "https://vietnammoi.vn/lich-cup-dien-an-giang-tuan-nay-tu-712-den-912-nhieu-khu-vuc-o-long-xuyen-tan-chau-chau-phu-phu-tan-rach-gia-dac-khu-phu-quoc-an-bien-mat-dien-ca-ngay-2026124181742434.htm",
+   "news": "Lịch cúp điện An Giang tuần này (từ 7/12 đến 9/12) nhiều khu vực ở Long Xuyên, Tân Châu, Châu Phú, Phú Tân, Rạch Giá, Đặc khu Phú Quốc, An Biên mất điện cả ngày"
   },
   {
-   "term": "achraf hakimi",
+   "term": "k",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-04T22:50:00+00:00",
-   "url": "https://as.com/futbol/internacional/achraf-tenia-razon-f202612-n/",
-   "news": "Achraf tenía razón"
+   "ts": "2026-12-05T23:30:00+00:00",
+   "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+   "news": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury"
   },
   {
-   "term": "btc usd",
+   "term": "lịch cúp điện",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-04T23:20:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-   "news": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption"
+   "ts": "2026-12-05T23:40:00+00:00",
+   "url": "https://vietnambiz.vn/lich-cup-dien-tay-ninh-ngay-mai-612-nhieu-khu-vuc-o-duc-hoa-long-cang-ben-luc-rach-kien-tan-an-my-yen-thu-thua-long-an-nhut-tao-bi-mat-dien-2026124195322527.htm",
+   "news": "Lịch cúp điện Tây Ninh ngày mai 6/12 nhiều khu vực ở Đức Hòa, Long Cang, Bến Lức, Rạch Kiến, Tân An, Mỹ Yên, Thủ Thừa, Long An, Nhựt Tảo bị mất điện"
   },
   {
-   "term": "doanh nghiệp",
+   "term": "погода",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-04T23:40:00+00:00",
-   "url": "https://tuoitre.vn/phan-co-phieu-niem-yet-thanh-hai-bang-tu-ngay-28-12-tieu-chi-nao-de-vao-bang-chinh-100261204163648347.htm",
-   "news": "Phân cổ phiếu niêm yết thành hai bảng từ ngày 28-12, tiêu chí nào để vào bảng chính?"
-  },
-  {
-   "term": "al-nassr vs al-qadsiah fc standings",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-04T23:40:00+00:00",
-   "url": "https://www.espn.com/soccer/story/_/id/50687251/cristiano-ronaldo-al-nassr-1000-goals",
-   "news": "Cristiano Ronaldo scores Al Nassr winner, moves closer to 1000-goal mark"
+   "ts": "2026-12-05T23:40:00+00:00",
+   "url": "https://www.rosbalt.ru/news/2026-12-05/sinoptik-rasskazal-kakaya-pogoda-zhdet-moskvu-i-podmoskovie-na-sleduyuschey-nedele-5750288",
+   "news": "Синоптик рассказал, какая погода ждет Москву и Подмосковье на следующей неделе"
   }
  ],
  "world": [
   {
-   "term": "presumed innocent",
+   "term": "avalanche vs rangers",
+   "geo": "US",
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-05T23:10:00+00:00",
+   "url": "https://www.nhl.com/news/colorado-avalanche-new-york-rangers-game-preview-december-5-2026",
+   "news": "Avalanche at Rangers projected lineups"
+  },
+  {
+   "term": "trainspotting",
    "geo": "GB",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-04T23:10:00+00:00",
-   "url": "https://collider.com/apple-tv-thriller-presumed-innocent-season-2-formula-change-cast/",
-   "news": "Apple TV’s Masterclass Thriller Is Officially Changing Its Winning Formula in Season 2"
+   "ts": "2026-12-05T22:40:00+00:00",
+   "url": "https://demokratis.co.id/en/trainspotting-channel-four-broadcast",
+   "news": "Trainspotting Returns to Channel 4 for Saturday Night Broadcast"
   },
   {
-   "term": "crypto",
+   "term": "im a celeb",
    "geo": "GB",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-04T23:10:00+00:00",
-   "url": "https://www.bbc.com/news/articles/cw5y12262y5no",
-   "news": "Bitcoin hits two-year low over AI encryption fears"
+   "ts": "2026-12-05T22:50:00+00:00",
+   "url": "https://www.independent.co.uk/bulletin/culture/im-a-celeb-aj-odudu-mariella-frostrup-eviction-elimination-b3097183.html",
+   "news": "What did AJ Odudu say about Mariella Frostrup? I’m A Celeb star addresses controversy"
   },
   {
-   "term": "xrp price",
+   "term": "jamaica vs canada",
+   "geo": "GB",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-05T23:10:00+00:00",
+   "url": "https://www.espn.com/nhl/game/_/gameId/401892863",
+   "news": "Capitals 10-3 Flames (Dec 5, 2026) Final Score"
+  },
+  {
+   "term": "bucaramanga - millonarios",
+   "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-05T23:20:00+00:00",
+   "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17602479/bucaramanga-vs-millonarios-gamero-sufre-3-lesiones-convoca-20-jugadores-cuadrangulares",
+   "news": "Millonarios: Gamero sufre por 3 lesiones y convoca 20 jugadores ante Bucaramanga"
+  },
+  {
+   "term": "cruz azul vs toluca",
+   "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-05T23:30:00+00:00",
+   "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17603391/cruz-azul-vs-toluca-alineaciones-semifinal-vuelta",
+   "news": "Cruz Azul vs Toluca: posibles alineaciones y lo que debes saber"
+  },
+  {
+   "term": "columbus vs new england",
+   "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-05T23:50:00+00:00",
+   "url": "https://www.bostonglobe.com/2026/12/04/sports/mls-playoffs-new-england-revolution-columbus-crew/",
+   "news": "After high-emotion ousting of the Union, Revolution face red-hot Columbus Crew"
+  },
+  {
+   "term": "deportivo cali - américa",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-04T23:20:00+00:00",
-   "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-   "news": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning"
+   "ts": "2026-12-05T23:30:00+00:00",
+   "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17599933/deportivo-cali-vs-america-fecha-5-cuadrangulares-liga-betplay-equipo-fecha-hora-y-tv-en-vivo",
+   "news": "Cuándo juegan Cali vs América por fecha 5 de cuadrangulares Liga BetPlay: equipo, fecha, hora y TV en vivo"
   },
   {
-   "term": "paris jackson michael jackson estate ruling",
+   "term": "kurt russell",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-04T23:30:00+00:00",
-   "url": "https://deadline.com/2026/12/paris-jackson-legal-win-1237241122/",
-   "news": "Paris Jackson Gets Big-Money Win Over Michael Jackson Estate; Praised By Judge"
+   "ts": "2026-12-05T23:50:00+00:00",
+   "url": "https://www.hollywoodreporter.com/news/general-news/kurt-russell-luckiest-guy-on-earth-goldie-hawn-paley-gala-1236769360/",
+   "news": "Kurt Russell Declares Himself “the Luckiest Guy on Earth” While Honoring Goldie Hawn at Paley Gala"
   },
   {
-   "term": "rocky",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-04T23:40:00+00:00",
-   "url": "https://deadline.com/2026/12/i-play-rocky-christian-baha-underdog-sylvester-stallone-1237233268/",
-   "news": "'I Play Rocky' Producer Christian Baha Talks Betting On The Underdog"
-  },
-  {
-   "term": "fiona shaw",
+   "term": "singer",
    "geo": "GB",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-04T23:10:00+00:00",
-   "url": "https://www.islingtongazette.co.uk/things-to-do/national/26780477.fiona-shaw-says-jane-austen-puts-lasso-around-human-nature/",
-   "news": "Fiona Shaw says Jane Austen puts a ‘lasso around human nature’"
+   "ts": "2026-12-05T22:30:00+00:00",
+   "url": "https://www.bbc.com/news/articles/cje39g12rprwo",
+   "news": "Trump posthumously pardons jazz legend Billie Holiday"
   },
   {
-   "term": "coinbase",
+   "term": "jacky liang",
+   "geo": "GB",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-05T22:30:00+00:00",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+   "news": "New York City chef dies after being beaten by youths in subway station"
+  },
+  {
+   "term": "ncaa women's basketball",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-04T23:20:00+00:00",
-   "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
-   "news": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens"
+   "ts": "2026-12-05T23:30:00+00:00",
+   "url": "https://www.espn.com/espnplus/player/_/eventCalendarId/401913805",
+   "news": "UAlbany vs. Siena 12/5/26 - Stream the Game Live - Watch ESPN"
   },
   {
-   "term": "jewish hanukkah 2026",
+   "term": "shreveport weather",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-04T23:40:00+00:00",
-   "url": "https://www.opb.org/article/2026/12/03/oregon-southwest-washington-hanukkah-celebrations/",
-   "news": "8 days of Hanukkah celebrations across Oregon and Southwest Washington"
+   "ts": "2026-12-05T23:30:00+00:00",
+   "url": "https://www.yahoo.com/news/weather-news/articles/white-christmas-el-ni-o-110213518.html",
+   "news": "White Christmas? El Niño, polar vortex shape early forecast"
   },
   {
-   "term": "btc price usd",
+   "term": "cryptography",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-05T23:50:00+00:00",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "news": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+  },
+  {
+   "term": "jack lowden new series streaming rankings",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-04T23:10:00+00:00",
-   "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html",
-   "news": "Elon Musk just perfectly explained why bitcoin prices have plunged"
+   "ts": "2026-12-05T22:30:00+00:00",
+   "url": "https://collider.com/netflix-pride-and-prejudice-number-1-series-worldwide/",
+   "news": "Forget ‘Slow Horses,’ Netflix’s New 6-Part Jack Lowden Series Is Officially No. 1 in the World"
   },
   {
-   "term": "misil",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-04T23:20:00+00:00",
-   "url": "https://www.univision.com/noticias/el-pentagono-asegura-que-china-probo-un-arma-en-el-espacio-video",
-   "news": "El Pentágono asegura que China probó un arma en el espacio"
-  },
-  {
-   "term": "columbia basketball",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-04T23:30:00+00:00",
-   "url": "https://www.sportsgambler.com/betting-tips/basketball/columbia-lions-vs-new-haven-chargers-prediction-odds-2026-12-04/",
-   "news": "Columbia vs New Haven Prediction, Picks & Odds | 04 Dec 2026"
-  },
-  {
-   "term": "michael saylor",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-04T23:30:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-   "news": "Bitcoin faces a race against time to prepare for quantum threat"
-  },
-  {
-   "term": "bryant basketball",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-04T23:30:00+00:00",
-   "url": "https://www.sportsgambler.com/betting-tips/basketball/brown-bears-vs-bryant-bulldogs-prediction-odds-2026-12-04/",
-   "news": "Brown vs Bryant Prediction, Picks & Odds | 04 Dec 2026"
-  },
-  {
-   "term": "hawks vs 76ers",
+   "term": "kaizer chiefs",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-04T23:40:00+00:00",
-   "url": "https://www.livescore.com/en/news/nba/nba-cup-quarter-finals-betting-tips-and-predictions-december-5-6/",
-   "news": "NBA Betting Tips & Predictions: December 5-6, 2026"
+   "ts": "2026-12-05T22:40:00+00:00",
+   "url": "https://www.bbc.co.uk/sport/football/live/cmx28pv85gpwt",
+   "news": "Milford vs Kaizer Chiefs: South Africa PSL stats & head-to-head"
   },
   {
-   "term": "vj edgecombe",
+   "term": "romeo lavia",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-05T23:00:00+00:00",
+   "url": "https://talksport.com/football/4749816/jason-cundy-moises-caicedo-romeo-lavia-chelsea-jamie-ohara/",
+   "news": "Cundy claims Chelsea have best midfield in Premier League leaving O'Hara baffled"
+  },
+  {
+   "term": "christmas movies on netflix",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-04T23:50:00+00:00",
-   "url": "https://www.espn.com/nba/story/_/id/50672256/maxey-uses-dust-nuggets-gordon-key-blowout-win",
-   "news": "Maxey uses dustup with Nuggets' Gordon to jumpstart blowout win"
+   "ts": "2026-12-05T23:30:00+00:00",
+   "url": "https://www.businessinsider.com/netflix-christmas-films-2026-ranked-worst-best",
+   "news": "This year's Netflix holiday movies ranked from almost watchable to downright nonsensical"
   },
   {
-   "term": "cane corso",
+   "term": "joe hart",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-04T23:10:00+00:00",
-   "url": "https://abcnews.com/US/wireStory/man-81-year-mother-fatally-mauled-3-large-138676655",
-   "news": "Man and his 81-year-old mother fatally mauled by 3 large dogs at Virginia home, authorities say"
+   "ts": "2026-12-05T23:40:00+00:00",
+   "url": "https://www.arsenal.com/news/arteta-on-whether-raya-or-saka-will-be-fit-to-face-man-city-aeVRG0h6htqQ",
+   "news": "Arteta on whether Raya or Saka will be fit to face Man City"
   },
   {
-   "term": "xrp",
+   "term": "ewan mcgregor",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-04T23:20:00+00:00",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-december-2026-150308271.html",
-   "news": "XRP Price Prediction for December 2026"
-  },
-  {
-   "term": "ethereum price",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-04T23:20:00+00:00",
-   "url": "https://www.fool.com/investing/2026/12/02/where-will-ethereum-be-in-3-years/",
-   "news": "Where Will Ethereum Be in 3 Years?"
-  },
-  {
-   "term": "jeffrey dahmer",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-04T23:40:00+00:00",
-   "url": "https://wgme.com/news/local/im-not-jeffrey-dahmer-new-hampshire-man-explains-why-he-had-skeletal-remains-in-car",
-   "news": "' I'm not Jeffrey Dahmer': New Hampshire man explains why he had skeletal remains in car"
+   "ts": "2026-12-05T23:50:00+00:00",
+   "url": "https://collider.com/birds-of-prey-best-dc-rated-r-superhero-movie/",
+   "news": "Before DC’s Next Reboot, Ewan McGregor’s R-Rated Action Masterpiece Deserves a Rewatch"
   }
  ],
- "updated": "2026-12-05T00:06:08.952916+00:00"
+ "updated": "2026-12-06T00:06:16.224157+00:00"
 }
