@@ -1,277 +1,277 @@
 {
  "vn": [
   {
-   "term": "cảnh sát",
+   "term": "cảnh sát giao thông",
    "geo": "VN",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-12-06T23:10:00+00:00",
-   "url": "https://vnexpress.net/hat-csgt-len-nap-capo-tai-xe-bo-chay-300-met-5153038.html",
-   "news": "Hất CSGT lên nắp capo, tài xế bỏ chạy 300 mét"
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://laodong.vn/phap-luat/csgt-gui-thong-bao-phat-nguoi-toi-123335-truong-hop-vi-pham-tren-cao-toc-1812295.ldo",
+   "news": "CSGT gửi thông báo phạt nguội tới 123.335 trường hợp vi phạm trên cao tốc"
   },
   {
-   "term": "lịch âm",
-   "geo": "VN",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-12-06T23:10:00+00:00",
-   "url": "https://thanhnien.vn/lich-am-hom-nay-612-ngay-giap-dan-nguoi-viet-luu-y-gi-185261205100857348.htm",
-   "news": "Lịch âm hôm nay 6.12: Ngày Giáp Dần, người Việt lưu ý gì?"
-  },
-  {
-   "term": "gia vang the gioi",
+   "term": "doanh thu",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-06T22:50:00+00:00",
-   "url": "https://laodong.vn/tien-te-dau-tu/gia-vang-giam-57-trieu-dongluong-sau-mot-tuan-nguoi-mua-cho-bat-day-1812318.ldo",
-   "news": "Giá vàng giảm 5,7 triệu đồng/lượng sau một tuần, người mua chờ bắt đáy"
+   "ts": "2026-12-07T23:00:00+00:00",
+   "url": "https://cafef.vn/dien-may-xanh-vuot-ke-hoach-doanh-thu-nam-2026-188261207110738964.chn",
+   "news": "Điện Máy Xanh vượt kế hoạch doanh thu năm 2026"
   },
   {
-   "term": "bảng xếp hạng bóng đá",
+   "term": "lịch âm 2026",
+   "geo": "VN",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://thanhnien.vn/hom-nay-812-la-ngay-cuoi-cung-cua-thang-10-am-lich-185261207091417626.htm",
+   "news": "Hôm nay 8.12 là ngày cuối cùng của tháng 10 âm lịch"
+  },
+  {
+   "term": "vinicius junior",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-06T22:20:00+00:00",
-   "url": "https://www.24h.com.vn/bong-da/nong-bang-xep-hang-nha-arsenal-giu-ngoi-dau-nhung-phong-do-dang-bao-dong-c48a1816989.html",
-   "news": "Nóng bảng xếp hạng NHA: Arsenal giữ ngôi đầu nhưng phong độ đáng báo động"
+   "ts": "2026-12-07T22:40:00+00:00",
+   "url": "https://vnexpress.net/vinicius-vang-tuc-khi-bi-mourinho-thay-ra-5153116.html",
+   "news": "Vinicius văng tục khi bị Mourinho thay ra"
   },
   {
-   "term": "thứ hạng của sv elversberg gặp vfb stuttgart",
+   "term": "tin 24h",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-06T22:40:00+00:00",
-   "url": "https://sports.yahoo.com/soccer/articles/elversberg-gratefully-accept-vfb-stuttgart-201100539.html",
-   "news": "Elversberg gratefully accept VfB Stuttgart’s St. Nicholas Day Gifts: “We’ll happily take them.”"
+   "ts": "2026-12-07T22:50:00+00:00",
+   "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/xe-tang-t-1-do-viet-nam-tu-chu-nghien-cuu-san-xuat-c46a1817289.html",
+   "news": "Xe tăng T-1 do Việt Nam tự chủ nghiên cứu, sản xuất"
   },
   {
-   "term": "kim tử long",
+   "term": "giáo sư",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-06T22:50:00+00:00",
-   "url": "https://ngoisao.vn/hau-truong/chuyen-lang-sao/con-gai-nsut-kim-tu-long-to-chuc-dam-cuoi-dan-nghe-si-noi-tieng-den-chung-vui-tung-tot-nghiep-nganh-quan-tri-kinh-doanh-khong-noi-nghiep-cha-d496963.html",
-   "news": "Con gái NSƯT Kim Tử Long tổ chức đám cưới, dàn nghệ sĩ nổi tiếng đến chung vui: Từng tốt nghiệp ngành Quản trị Kinh doanh, không nối nghiệp cha"
+   "ts": "2026-12-07T23:20:00+00:00",
+   "url": "https://vnexpress.net/bo-truong-vu-hai-quan-bai-toan-lon-cua-khoa-hoc-co-the-bat-dau-tu-mot-dieu-rat-gan-5153217.html",
+   "news": "Bộ trưởng Vũ Hải Quân: 'Bài toán lớn của khoa học có thể bắt đầu từ một điều rất gần'"
   },
   {
-   "term": "âm lịch",
-   "geo": "VN",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-06T23:40:00+00:00",
-   "url": "https://eva.vn/eva-tam/4-thang-sinh-am-lich-cua-nguoi-trong-chu-tin-gap-kho-co-quy-nhan-dan-duong-c66a691231.html",
-   "news": "4 tháng sinh âm lịch của người trọng chữ tín, gặp khó có quý nhân dẫn đường"
-  },
-  {
-   "term": "lisa",
+   "term": "câu lạc bộ bóng đá atlético de madrid",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-06T23:00:00+00:00",
-   "url": "https://www.starnewskorea.com/en/star/2026/12/07/2026120707171141235",
-   "news": "BLACKPINK's Lisa attends BTS Bangkok concert.. Special meeting with Jungkook and J-Hope"
+   "ts": "2026-12-07T23:00:00+00:00",
+   "url": "https://onefootball.com/en/news/atleti-return-to-training-with-the-cuti-romero-question-still-unresolved-43914435",
+   "news": "Atleti return to training with the Cuti Romero question still unresolved"
   },
   {
-   "term": "thứ hạng của marseille gặp ogc nice",
+   "term": "barca vs mc",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-06T23:10:00+00:00",
-   "url": "https://www.bbc.com/sport/football/live/ckg5rmzz2j62t",
-   "news": "Marseille vs Nice: French Ligue 1 stats & head-to-head"
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://barcauniversal.com/opponent-watch-manchester-city-star-absent-from-training-before-barcelona-clash-due-to-illness/",
+   "news": "Opponent watch: Manchester City star absent from training before Barcelona clash due to illness"
   },
   {
-   "term": "mls",
+   "term": "giáp",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-06T23:30:00+00:00",
-   "url": "https://baonghean.vn/en/st-louis-city-gieo-buon-cho-fc-dallas-ngay-tai-frisco-10357397.html",
-   "news": "St. Louis City inflicted a painful defeat on FC Dallas at Frisco."
+   "ts": "2026-12-07T23:40:00+00:00",
+   "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-8-12-ty-vuong-khi-hanh-thong-c64a1817242.html",
+   "news": "Tử vi 12 con giáp hôm nay 8/12: Tý vượng khí hanh thông"
+  },
+  {
+   "term": "vinhomes",
+   "geo": "VN",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-07T23:50:00+00:00",
+   "url": "https://cafef.vn/von-hoa-vinhomes-mat-trong-vai-thang-bang-4-ngan-hang-cong-lai-188261207234841991.chn",
+   "news": "Vốn hóa Vinhomes mất trong vài tháng bằng 4 ngân hàng cộng lại"
   }
  ],
  "world": [
   {
-   "term": "reggie virgil",
-   "geo": "US",
-   "traffic": "200000+",
-   "score": 200000,
-   "ts": "2026-12-06T23:10:00+00:00",
-   "url": "https://www.nfl.com/videos/josh-allen-s-16th-td-pass-of-2026-locates-kincaid-reducing-pats-lead-to-23-16",
-   "news": "Josh Allen's 16th TD pass of 2026 locates Kincaid, reducing Pats' lead to 23-16"
-  },
-  {
-   "term": "lakers vs thunder",
+   "term": "seahawks",
    "geo": "US",
    "traffic": "20000+",
    "score": 20000,
-   "ts": "2026-12-06T23:10:00+00:00",
-   "url": "https://www.espn.com/nba/preview/_/gameId/401937101",
-   "news": "Lakers vs. Thunder (Dec 6, 2026) Pregame"
+   "ts": "2026-12-07T23:50:00+00:00",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
+   "news": "Cowboys-Seahawks betting preview: Analysis and the best props to play"
   },
   {
-   "term": "fc cincinnati vs charlotte fc standings",
+   "term": "kalen deboer news",
    "geo": "US",
-   "traffic": "20000+",
-   "score": 20000,
-   "ts": "2026-12-06T23:20:00+00:00",
-   "url": "https://www.charlotteobserver.com/sports/charlotte-fc/article318310437.html",
-   "news": "Charlotte FC rolls into MLS conference final with another huge home playoff win"
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://www.espn.com/college-football/story/_/id/50678419/kalen-deboer-alabama-crimson-tide-michigan-wolverines",
+   "news": "Would Kalen DeBoer take the Michigan job? Alabama has seen this before"
   },
   {
-   "term": "medellín - atlético nacional",
+   "term": "was there an earthquake just now",
    "geo": "US",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-12-06T23:20:00+00:00",
-   "url": "https://www.winsports.co/futbol-colombiano/noticias/en-vivo-medellin-vs-nacional-minuto-a-minuto-y-goles-fecha-5-483862",
-   "news": "🔴 EN VIVO: Medellín vs. Nacional - minuto a minuto y goles (fecha 5)"
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-07T23:20:00+00:00",
+   "url": "https://ktla.com/news/local-news/3-7-magnitude-earthquake-strikes-near-manhattan-beach/",
+   "news": "3.7-magnitude earthquake strikes near Manhattan Beach"
   },
   {
-   "term": "apricot kernel poisoning",
+   "term": "hornets vs raptors",
+   "geo": "US",
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://www.espn.com/nba/preview/_/gameId/401937104",
+   "news": "Hornets vs. Raptors (Dec 7, 2026) Pregame"
+  },
+  {
+   "term": "florence pugh",
+   "geo": "GB",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-07T23:20:00+00:00",
+   "url": "https://pagesix.com/2026/12/07/photos/avengers-doomsday-london-premiere-see-red-carpet-pics-of-florence-pugh-robert-downey-jr-and-more/",
+   "news": "‘Avengers: Doomsday’ London premiere: See pics of Florence Pugh, Robert Downey Jr. and more on the red carpet"
+  },
+  {
+   "term": "g20 summit 2026",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-06T23:20:00+00:00",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
-   "news": "Father of man who died from apricot kernel poisoning calls for ban in UK"
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://www.nbcmiami.com/g20-miami/these-are-the-disruptions-to-expect-across-miami-dade-county-during-g20-summit-2/3896773/",
+   "news": "Drivers to see temporary road closures in Doral on Monday and Tuesday for G20 construction prep"
   },
   {
-   "term": "harry potter hbo hogwarts reveal",
+   "term": "zach charbonnet",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-06T23:40:00+00:00",
-   "url": "https://screenrant.com/harry-potter-trailer-final-hbo/",
-   "news": "Hogwarts Is Officially Unveiled In HBO's Harry Potter"
+   "ts": "2026-12-07T23:50:00+00:00",
+   "url": "https://sports.yahoo.com/fantasy/articles/week-13-draftkings-monday-night-174643616.html",
+   "news": "Week 13 DraftKings Monday Night Football Showdown Lineup: Zach Charbonnet is Slated for a Productive Night"
   },
   {
-   "term": "thunder vs lakers",
-   "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-06T23:20:00+00:00",
-   "url": "https://cwibc.co.id/en/lakers-thunder-oklahoma-showdown",
-   "news": "Lakers Face Injury-Hit Thunder in Oklahoma City Showdown"
-  },
-  {
-   "term": "chris bell",
+   "term": "tommy devito new england patriots media",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-06T23:40:00+00:00",
-   "url": "https://www.nfl.com/videos/broncos-absolutely-engulf-chris-bell-upon-wr-s-retrieval-of-pitch-in-backfield",
-   "news": "Broncos absolutely engulf Chris Bell upon WR's retrieval of pitch in backfield"
+   "ts": "2026-12-07T23:20:00+00:00",
+   "url": "https://www.foxnews.com/outkick-sports/patriots-quarterback-tommy-devito-defers-female-reporters-like-coach-mike-vrabel",
+   "news": "Patriots quarterback Tommy DeVito defers to female reporters, just like his coach Mike Vrabel"
   },
   {
-   "term": "weather in pittsburgh",
+   "term": "heisman finalists 2026",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-06T23:40:00+00:00",
-   "url": "https://www.wtae.com/article/impact-day-late-day-rain-and-wind-for-western-pa/74622058",
-   "news": "Impact Day: Late-day rain and wind for western PA"
+   "ts": "2026-12-07T23:40:00+00:00",
+   "url": "https://bleacherreport.com/articles/25542418-heisman-watch-2026-latest-odds-and-predictions-race-top-award",
+   "news": "Heisman Watch 2026 Latest Odds and Predictions in Race For Top Award"
   },
   {
-   "term": "ar-pine bluff vs texas a&m",
+   "term": "social media ban",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-07T23:10:00+00:00",
+   "url": "https://www.bbc.com/news/articles/c6ly59eq830po",
+   "news": "UK social media ban for under-16s to start on 26 May"
+  },
+  {
+   "term": "terri runnels",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-06T23:20:00+00:00",
-   "url": "https://www.espn.com/video/clip/_/id/50708491/game-highlights",
-   "news": "Arkansas-Pine Bluff Golden Lions vs. Texas A&M Aggies: Game Highlights"
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://www.al.com/life/2026/12/wwe-legends-grandson-3-died-by-gunshot.html",
+   "news": "WWE legend’s grandson, 3, died by gunshot"
   },
   {
-   "term": "peter thornley",
+   "term": "ivan toney",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-06T23:20:00+00:00",
-   "url": "https://cwibc.co.id/en/itv-kendo-nagasaki-unmasking",
-   "news": "ITV Revisits Kendo Nagasaki's Historic 1977 Unmasking"
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://www.shieldsgazette.com/sport/football/newcastle-united/matthias-jaissle-newcastle-united-sunderland-wissa-osula-9489970",
+   "news": "Matthias Jaissle makes Newcastle United striker claim after Sunderland as January transfer decision looms"
   },
   {
-   "term": "kelly cates",
+   "term": "pacers vs heat",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-06T23:30:00+00:00",
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/nottingham-forest-v-brighton-sky-sports-presenter-kelly-cates-surprises-jamie-redknapp-with-on-air-slip-up-9488623",
-   "news": "Nottingham Forest v Brighton: Sky Sports presenter Kelly Cates surprises Jamie Redknapp with on-air slip-up"
+   "ts": "2026-12-07T23:40:00+00:00",
+   "url": "https://www.espn.co.uk/nba/story/_/id/50717428/heat-rule-antetokounmpo-vs-pacers-toe-soreness",
+   "news": "Heat rule Antetokounmpo out vs. Pacers with toe soreness"
   },
   {
-   "term": "andrew van ginkel",
+   "term": "doomsday release date",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-07T23:40:00+00:00",
+   "url": "https://adigitalboom.com/news/avengers-doomsday-release-date-uae-saudi-egypt-india/",
+   "news": "Avengers: Doomsday Release Date in UAE, Saudi, Egypt, India"
+  },
+  {
+   "term": "josh giddey",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-06T23:40:00+00:00",
-   "url": "https://www.cbssports.com/fantasy/football/news/vikings-andrew-van-ginkel-dealing-with-shoulder-issue/",
-   "news": "Vikings' Andrew Van Ginkel: Dealing with shoulder issue"
+   "ts": "2026-12-07T23:50:00+00:00",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/jerami-grant-calf-questionable-tuesday-vs-spurs",
+   "news": "Jerami Grant (calf) questionable Tuesday vs. Spurs"
   },
   {
-   "term": "timberwolves vs clippers",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-06T23:50:00+00:00",
-   "url": "https://www.minnpost.com/sports/timberwolves/2026/12/we-free-kings-bones-hyland-hits-the-high-notes-minnesota-timberwolves-wolves/",
-   "news": "We Free Kings: Bones Hyland hits the high notes"
-  },
-  {
-   "term": "tim sweeney",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-06T23:50:00+00:00",
-   "url": "https://cwibc.co.id/en/epic-ceo-praises-gemini-neon",
-   "news": "Epic CEO Praises Google Gemini 4 Neon for Advanced Reasoning"
-  },
-  {
-   "term": "iger",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-07T00:00:00+00:00",
-   "url": "",
-   "news": ""
-  },
-  {
-   "term": "the last of us",
+   "term": "game awards 2026",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-06T23:30:00+00:00",
-   "url": "https://cwibc.co.id/en/paradise-last-of-us-season-three",
-   "news": "Paradise Strengthens Its Sci-Fi Story as The Last of Us Nears Its End"
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://www.imdb.com/news/ni66143080/?ref_=ttnw_art_perm",
+   "news": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show"
   },
   {
-   "term": "cavaliers vs magic",
+   "term": "liam neeson",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-06T23:30:00+00:00",
-   "url": "https://www.beaconjournal.com/story/sports/pro/cavs/2026/12/06/cleveland-cavs-score-today-orlando-magic-lineups-injury-report/93119018007/",
-   "news": "Cleveland Cavs score, injury report, live updates vs Orlando Magic"
+   "ts": "2026-12-07T23:30:00+00:00",
+   "url": "https://www.eonline.com/news/1438661/where-pamela-anderson-liam-neeson-stand-after-brief-romance",
+   "news": "Pamela Anderson Reveals Where She Stands With Liam Neeson After Brief Romance"
   },
   {
-   "term": "minnesota vikings",
+   "term": "katherine ryan",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-07T00:00:00+00:00",
-   "url": "https://www.cbssports.com/fantasy/football/news/vikings-andrew-van-ginkel-dealing-with-shoulder-issue/",
-   "news": "Vikings' Andrew Van Ginkel: Dealing with shoulder issue"
+   "ts": "2026-12-07T23:40:00+00:00",
+   "url": "https://www.newsbreak.com/daily-mail-560402/5051428417721-katherine-ryan-brands-i-m-a-celeb-s-mariella-frostrup-a-cow",
+   "news": "Katherine Ryan brands I'm A Celeb's Mariella Frostrup a cow"
   },
   {
-   "term": "jo bachay hain sang samait lo",
+   "term": "paul rudd",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-07T00:00:00+00:00",
-   "url": "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1",
-   "news": "Echoes: 5 Reasons Jo Bachay Hain Sang Samait Lo Has Our Attention"
+   "ts": "2026-12-07T23:50:00+00:00",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/iconic-movie-quote-paul-rudd-104500569.html",
+   "news": "The Iconic Movie Quote That Paul Rudd Always Hears In Public (Is Exactly What You Think It Is)"
+  },
+  {
+   "term": "when does doomsday come out",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-07T23:50:00+00:00",
+   "url": "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel",
+   "news": "The Real ‘Avengers: Doomsday’ Watch Guide"
   }
  ],
- "updated": "2026-12-07T00:06:23.404149+00:00"
+ "updated": "2026-12-08T00:06:19.343885+00:00"
 }
