@@ -1,268 +1,277 @@
 {
  "vn": [
   {
-   "term": "thời tiết hôm nay",
+   "term": "thứ hạng của bournemouth gặp fc viktoria plzeň",
    "geo": "VN",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-09T23:10:00+00:00",
-   "url": "https://laodong.vn/du-lich/cong-dong/du-bao-thoi-tiet-ha-noi-mua-ret-17-do-c-don-khong-khi-lanh-1814244.html",
-   "news": "Dự báo thời tiết Hà Nội mưa rét 17 độ C đón không khí lạnh"
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-10T22:10:00+00:00",
+   "url": "https://www.24h.com.vn/bong-da/video-bong-da-bournemouth-viktoria-plzen-khach-cung-khong-ngo-europa-league-c48a1818184.html",
+   "news": "Video bóng đá Bournemouth - Viktoria Plzen: Khách \"cứng\" không ngờ (Europa League)"
   },
   {
-   "term": "12 con giáp may mắn hôm nay",
+   "term": "thứ hạng của leverkusen gặp beşiktaş",
+   "geo": "VN",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-10T22:30:00+00:00",
+   "url": "https://www.bbc.com/sport/football/live/ck053v2gp150t",
+   "news": "Bayer 04 Leverkusen vs Beşiktaş: UEFA Europa League stats & head-to-head"
+  },
+  {
+   "term": "chung thân",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-09T23:30:00+00:00",
-   "url": "https://thanhnien.vn/tu-vi-ngay-9-thang-12-con-giap-nao-don-loc-dau-thang-11-am-lich-185261208220507534.htm",
-   "news": "Tử vi ngày 9 tháng 12: Con giáp nào đón lộc đầu tháng 11 âm lịch?"
+   "ts": "2026-12-10T22:20:00+00:00",
+   "url": "https://laodong.vn/phap-luat/anh-chung-than-2-em-gai-moi-nguoi-30-nam-tu-trong-vu-lua-dao-ban-nha-hon-77-ti-dong-1815035.ldo",
+   "news": "Anh chung thân, 2 em gái mỗi người 30 năm tù trong vụ lừa đảo bán nhà hơn 77 tỉ đồng"
   },
   {
-   "term": "thứ hạng của rc lens gặp bodø/glimt",
+   "term": "vladimir vladimirovich putin",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-09T22:50:00+00:00",
-   "url": "https://www.bbc.com/sport/football/live/cm702k4k7r8jt",
-   "news": "Lens vs Bodø / Glimt: UEFA Champions League stats & head-to-head"
+   "ts": "2026-12-10T22:20:00+00:00",
+   "url": "https://www.cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl",
+   "news": "Putin talks nukes, Ukraine and Melania Trump in epic annual end-of-year conference"
   },
   {
-   "term": "đội tuyển bóng đá u-23 quốc gia việt nam",
+   "term": "trần quyết chiến",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-09T23:30:00+00:00",
-   "url": "https://thanhnien.vn/u23-viet-nam-nam-2027-rat-manh-185261209230243978.htm",
-   "news": "U.23 Việt Nam năm 2027 rất mạnh"
+   "ts": "2026-12-10T22:40:00+00:00",
+   "url": "https://laodong.vn/the-thao/tran-quyet-chien-thua-sat-nut-so-1-the-gioi-cho-myung-woo-1815104.ldo",
+   "news": "Trần Quyết Chiến thua sát nút số 1 thế giới Cho Myung-woo"
   },
   {
-   "term": "giàu",
+   "term": "leicester đấu với sheff wed",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-09T23:40:00+00:00",
-   "url": "https://tuoitre.vn/bo-cong-an-ra-soat-cac-ca-nhan-cong-ty-lien-quan-khoa-hoc-day-lam-giau-100261208112631803.htm",
-   "news": "Bộ Công an rà soát các cá nhân, công ty liên quan khóa dạy làm giàu"
+   "ts": "2026-12-10T22:50:00+00:00",
+   "url": "https://www.bbc.com/sport/football/live/cq4gn20lpl3kt",
+   "news": "Leicester into play-off spots as Owls lose again"
   },
   {
-   "term": "xe điện",
-   "geo": "VN",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-09T23:50:00+00:00",
-   "url": "https://vnexpress.net/dat-bike-danh-300-ty-dong-cho-chuong-trinh-thu-cu-doi-moi-5153146.html",
-   "news": "Dat Bike dành 300 tỷ đồng cho chương trình thu cũ đổi mới"
-  },
-  {
-   "term": "tin 24h",
+   "term": "thái lan",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-09T23:00:00+00:00",
-   "url": "https://www.24h.com.vn/thi-truong-tieu-dung/loai-qua-nhac-ten-ai-cung-chay-nuoc-mieng-co-gai-9x-vinh-long-dua-len-san-thuong-mai-dien-tu-doanh-thu-tang-vot-c52a1815427.html",
-   "news": "Loại quả nhắc tên ai cũng chảy nước miếng, cô gái 9X Vĩnh Long đưa lên sàn thương mại điện tử, doanh thu tăng vọt"
+   "ts": "2026-12-10T22:40:00+00:00",
+   "url": "https://vnexpress.net/viet-nam-vuot-thai-lan-ve-luong-khach-trung-quoc-5154193.html",
+   "news": "Việt Nam vượt Thái Lan về lượng khách Trung Quốc"
   },
   {
-   "term": "pepê",
+   "term": "lyon đấu với union sg",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-09T23:20:00+00:00",
-   "url": "https://www.abola.pt/video/farioli-foi-uma-noite-especial-em-anfield-e-bem-merecida-2026120923445914317",
-   "news": "Farioli: «Foi uma noite especial em Anfield e bem merecida»"
+   "ts": "2026-12-10T22:40:00+00:00",
+   "url": "https://bongdaplus.vn/europa-league/nhan-dinh-bong-da-lyon-vs-union-st-gilloise-03h00-ngay-11-12-diem-tua-groupama-5312222612.html",
+   "news": "Nhận định bóng đá Lyon vs Union St.Gilloise, 03h00 ngày 11/12: Điểm tựa Groupama"
   },
   {
-   "term": "chứng khoán",
+   "term": "benfica đấu với ofi",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-09T23:30:00+00:00",
-   "url": "https://vnexpress.net/vn-index-tang-gan-30-diem-5154286.html",
-   "news": "VN-Index tăng gần 30 điểm"
+   "ts": "2026-12-10T22:40:00+00:00",
+   "url": "https://bongdaplus.vn/europa-league/nhan-dinh-phat-goc-benfica-vs-ofi-crete-03h00-ngay-25-11-5313282612.html",
+   "news": "Nhận định Phạt góc Benfica vs OFI Crete, 03h00 ngày 11/12"
   },
   {
-   "term": "liverpool f.c. vs fc porto standings",
+   "term": "thứ hạng của benfica gặp ofi crete",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-09T23:50:00+00:00",
-   "url": "https://www.espn.com/soccer/report/_/gameId/401915369",
-   "news": "Liverpool 1-2 FC Porto (Dec 9, 2026) Game Analysis"
+   "ts": "2026-12-10T23:20:00+00:00",
+   "url": "https://www.bbc.com/sport/football/live/crp3e2pw1z8et",
+   "news": "Benfica vs OFI Crete: UEFA Europa League stats & head-to-head"
   }
  ],
  "world": [
   {
-   "term": "nba tonight",
+   "term": "pistons vs 76ers",
    "geo": "US",
-   "traffic": "100000+",
-   "score": 100000,
-   "ts": "2026-12-09T23:40:00+00:00",
-   "url": "https://www.nba.com/game/sas-vs-mem-0022601230",
-   "news": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary"
+   "traffic": "20000+",
+   "score": 20000,
+   "ts": "2026-12-10T23:10:00+00:00",
+   "url": "https://www.espn.com/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
+   "news": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated"
   },
   {
-   "term": "michigan vs rutgers",
+   "term": "pacers vs wizards",
+   "geo": "US",
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-12-10T23:10:00+00:00",
+   "url": "https://www.espn.com/nba/preview/_/gameId/401937109",
+   "news": "Pacers vs. Wizards (Dec 10, 2026) Pregame"
+  },
+  {
+   "term": "cavaliers vs heat",
+   "geo": "US",
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-12-10T23:30:00+00:00",
+   "url": "https://www.fearthesword.com/cavs-injury-report/55260/cavs-at-heat-preview-how-to-watch-odds-and-injury-report",
+   "news": "Cavs at Heat: Preview, how to watch, odds, and injury report"
+  },
+  {
+   "term": "iowa state basketball",
+   "geo": "US",
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-12-10T23:50:00+00:00",
+   "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401917936",
+   "news": "Iowa 65-51 Iowa State (Dec 9, 2026) Game Recap"
+  },
+  {
+   "term": "pelicans vs nets",
    "geo": "US",
    "traffic": "5000+",
    "score": 5000,
-   "ts": "2026-12-09T23:30:00+00:00",
-   "url": "https://umhoops.com/2026/12/09/game-11-michigan-at-rutgers-preview/",
-   "news": "Game 11: Michigan at Rutgers Preview"
+   "ts": "2026-12-10T23:30:00+00:00",
+   "url": "https://www.espn.com/nba/preview/_/gameId/401937110",
+   "news": "Pelicans vs. Nets (Dec 10, 2026) Pregame"
   },
   {
-   "term": "maple leafs vs stars",
+   "term": "blackhawks vs jets",
    "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-10T23:40:00+00:00",
+   "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-december-10-2026",
+   "news": "Blackhawks at Jets projected lineups"
+  },
+  {
+   "term": "tesco whoosh supplier data breach",
+   "geo": "GB",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-09T23:40:00+00:00",
-   "url": "https://www.nhl.com/video/thomas-hickey-previews-leafs-vs-stars-6409488542112",
-   "news": "Thomas Hickey previews Leafs vs. Stars"
+   "ts": "2026-12-10T22:30:00+00:00",
+   "url": "https://www.thisismoney.co.uk/money/markets/article-16360679/Tesco-customers-details-stolen-cyber-attack-day-Hargreaves-Lansdown-hit.html",
+   "news": "Now Tesco customers details are stolen in cyber attack - just a day after Hargreaves Lansdown hit"
   },
   {
-   "term": "netanyahu",
-   "geo": "US",
+   "term": "pakistan vs west indies",
+   "geo": "GB",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-09T23:50:00+00:00",
-   "url": "https://www.reuters.com/world/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday-2026-12-09/",
-   "news": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party"
+   "ts": "2026-12-10T22:40:00+00:00",
+   "url": "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026",
+   "news": "WIW vs PAKW, 2nd T20I, Pakistan Women tour of West Indies, 2026 - Commentary"
   },
   {
-   "term": "maryland basketball",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-09T23:50:00+00:00",
-   "url": "https://www.testudotimes.com/maryland-terps-basketball/96682/maryland-mens-basketball-vs-no-4-michigan-state-preview",
-   "news": "Maryland men’s basketball vs. No. 4 Michigan State preview"
+   "term": "camilla tominey",
+   "geo": "GB",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-10T22:50:00+00:00",
+   "url": "https://www.bbc.com/news/articles/ckjwj1ew53x0o",
+   "news": "After the Burnham bounce, is this week the government's first wobble?"
   },
   {
-   "term": "x men",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-09T23:50:00+00:00",
-   "url": "https://www.abc.net.au/news/2026-12-09/avengers-doomsday-marvel-cinematic-universe/107474422",
-   "news": "Can Avengers: Doomsday save the Marvel Cinematic Universe?"
-  },
-  {
-   "term": "cruz azul vs chivas",
+   "term": "where to watch cruz azul vs chivas de guadalajara",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-09T23:40:00+00:00",
-   "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17620300/cruz-azul-vs-chivas-alineaciones-final-ida-liga-mx",
-   "news": "Cruz Azul vs Chivas: posibles alineaciones, horario y datos de la Final de Ida"
+   "ts": "2026-12-10T23:20:00+00:00",
+   "url": "https://www.tudn.com/futbol/liga-mx/cruz-azul-vs-chivas-a-que-hora-y-donde-ver-el-partido-de-la-final-de-ida-del-apertura-2026",
+   "news": "Cruz Azul vs. Chivas: A qué hora y dónde ver el partido de la Final de Ida del Apertura 2026"
   },
   {
-   "term": "ryan garcia",
+   "term": "geoff keighley",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-10T23:40:00+00:00",
+   "url": "https://kotaku.com/mass-effect-universe-bioware-game-awards-geoff-keighley-2001007072",
+   "news": "BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’"
+  },
+  {
+   "term": "ncaa volleyball",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-10T23:50:00+00:00",
+   "url": "https://www.ncaa.com/news/volleyball-women/article/2026-12-10/2026-di-womens-volleyball-championship-bracket-schedule-scores",
+   "news": "2026 DI women’s volleyball championship: Bracket, schedule, scores"
+  },
+  {
+   "term": "richard holden",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-09T22:50:00+00:00",
-   "url": "https://www.espn.co.uk/boxing/story/_/id/50735674/de-la-hoya-ryan-garcia-teofimo-lopez-bout-set-feb-6",
-   "news": "De La Hoya says Ryan Garcia-Teofimo Lopez bout set for Feb. 6"
+   "ts": "2026-12-10T22:40:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ck9q82xw3ge7o",
+   "news": "Tory anger over Reform attack on MP who missed vote for mother's funeral"
   },
   {
-   "term": "gwyneth paltrow",
+   "term": "justis huni",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-09T22:50:00+00:00",
-   "url": "https://people.com/robert-downey-jr-gwyneth-paltrow-reveal-they-once-made-out-in-1990s-12360436",
-   "news": "Robert Downey Jr. and Gwyneth Paltrow Reveal They Made Out the Night They First Met, Years Before Starring in Iron Man Together"
+   "ts": "2026-12-10T23:20:00+00:00",
+   "url": "https://www.thesun.co.uk/sport/41300766/justis-huni-vs-jeamie-tkv-live-results-start-time-card-updates/",
+   "news": "Justis Huni vs Jeamie TKV LIVE RESULTS: New champ crowned as TOWEL thrown in"
   },
   {
-   "term": "parkinson",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-09T23:30:00+00:00",
-   "url": "https://www.fiercehealthcare.com/hospitals/improving-hospital-care-parkinsons-patients",
-   "news": "Improving hospital care for Parkinson’s patients"
-  },
-  {
-   "term": "uconn vs notre dame",
+   "term": "ron howard",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-09T23:40:00+00:00",
-   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50725390/womens-basketball-2026-2027-power-rankings-notre-dame",
-   "news": "Women's Power Rankings: Irish break into top 10 ahead of UConn clash"
+   "ts": "2026-12-10T23:40:00+00:00",
+   "url": "https://www.economist.com/united-states/2026/12/10/hollywood-wants-a-handout-from-congress",
+   "news": "Hollywood wants a handout from Congress"
   },
   {
-   "term": "austin riley",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-09T23:40:00+00:00",
-   "url": "https://www.batterypower.com/atlanta-braves-analysis/143099/braves-news-austin-riley-more",
-   "news": "Atlanta Braves News: Austin Riley, more"
-  },
-  {
-   "term": "toledo basketball",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-09T23:40:00+00:00",
-   "url": "https://www.sportsgambler.com/betting-tips/basketball/eastern-michigan-eagles-vs-toledo-rockets-prediction-odds-2026-12-09/",
-   "news": "Eastern Michigan vs Toledo Prediction, Picks & Odds | 09 Dec 2026"
-  },
-  {
-   "term": "brooklyn",
+   "term": "hornets vs knicks",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-09T23:50:00+00:00",
-   "url": "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
-   "news": "Teen suspects in beating death of Brooklyn chef Jacky Liang have history of arrests"
+   "ts": "2026-12-10T23:40:00+00:00",
+   "url": "https://www.foxnews.com/outkick-betting/karl-anthony-towns-jalen-brunson-face-charlotte-hornets-knicks-try-snap-losing-streak",
+   "news": "Karl-Anthony Towns and Jalen Brunson face Charlotte Hornets as Knicks try to snap losing streak"
   },
   {
-   "term": "katie holmes",
+   "term": "76ers vs pistons",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-10T23:50:00+00:00",
+   "url": "https://www.espn.co.uk/nba/story/_/id/50744538/sources-pistons-cade-cunningham-set-miss-another-2-weeks",
+   "news": "Sources: Cade Cunningham expected to miss two more weeks before knee reevaluated"
+  },
+  {
+   "term": "bre tiesi",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-09T22:30:00+00:00",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/cool-girl-denim-style-isnt-210000461.html",
-   "news": "This Cool-Girl Denim Style Isn't Going Anywhere In 2027: Katie Holmes Shows Us How To Style It"
+   "ts": "2026-12-10T22:50:00+00:00",
+   "url": "https://www.maxim.com/news/inside-bre-tiesis-maxim-cover-party-in-los-angeles/",
+   "news": "Inside Bre Tiesi’s Maxim Cover Party In Los Angeles"
   },
   {
-   "term": "matt brittin",
+   "term": "vauxhall",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-09T22:40:00+00:00",
-   "url": "https://www.bbc.com/news/articles/cm5y1526nr29o",
-   "news": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms"
+   "ts": "2026-12-10T23:30:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c8dx1dz3xw6zo",
+   "news": "Firefighters battle Great Yarmouth holiday park blaze overnight"
   },
   {
-   "term": "d4vd",
+   "term": "buckinghamshire new university",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-09T23:00:00+00:00",
-   "url": "https://www.bbc.com/news/articles/cq0l32d8d664o",
-   "news": "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer"
-  },
-  {
-   "term": "law roach",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-09T23:00:00+00:00",
-   "url": "https://www.harpersbazaar.com/celebrity/latest/a74655107/zendaya-alexander-mcqueen-jellyfish-outfit-dune-part-three-london-premiere-red-carpet-photos/",
-   "news": "Zendaya Will Take Your Breath Away in This Historic Alexander McQueen Look"
-  },
-  {
-   "term": "anya taylor-joy",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-09T23:50:00+00:00",
-   "url": "https://vogueadria.com/anya-taylor-joy-law-roach-collaboration/",
-   "news": "Anya Taylor-Joy’s best looks styled by Law Roach"
+   "ts": "2026-12-10T23:50:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmly7n19711ko",
+   "news": "Buckinghamshire New University loses licence to sponsor students"
   }
  ],
- "updated": "2026-12-10T00:06:18.142801+00:00"
+ "updated": "2026-12-11T00:06:11.397987+00:00"
 }
