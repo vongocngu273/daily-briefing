@@ -1,276 +1,6 @@
 {
  "items": [
   {
-   "hash": "0c35f47b27e3a5fa1507",
-   "title": "Google ra mắt Gemini 4 Live: độ trễ giọng nói còn 0,39 giây, dịch trực tiếp hơn 70 ngôn ngữ",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "594a55e8faea87891133",
-   "title": "Google, Anthropic, OpenAI, more back joint statement in a push for upgraded encryption",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "f9effcc933798b571052",
-   "title": "Tiếp tục ra điều trần tại Quốc hội Mỹ, ông Jensen Huang lần đầu tiết lộ những thông tin 'chấn động'",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "1be5084c24d0a20d1aa2",
-   "title": "ChatGPT Plus 20 USD/tháng có thêm trợ lý Dots chạy nền, trước đây chỉ gói Pro 100 USD mới có",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "9f91d74961f2b6503ee2",
-   "title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "c7513ad3eb9889848bc4",
-   "title": "Pixel Camera 11.3 rolling out to older phones with ‘Quick access’ slider redesign, Launch mode",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "6211a4e4093366aee93c",
-   "title": "BBC Inside Science",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "f19e30e14bb0ff48c900",
-   "title": "Đánh đổi giấc ngủ, bữa ăn chạy đua KPI cuối năm",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "1f18f37ab5ffb05c486c",
-   "title": "Pháp trải qua năm nắng nóng nhất trong hơn một thế kỷ",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "bee5280501cbec2155ec",
-   "title": "Watch: World's largest wildlife crossing opens in California",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "27e8cf6965b17868b2f4",
-   "title": "Liên minh châu Âu cáo buộc Meta vi phạm Đạo luật Dịch vụ Kỹ thuật số",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "9dd7ec79e0bc0d6dfdea",
-   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "5d49de0ab110851c21ae",
-   "title": "TP HCM sắp có trung tâm dữ liệu siêu lớn",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "c8deb3e9ec88c8b8a07b",
-   "title": "Tech companies back US call to upgrade digital security systems as AI fears mount",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "28039f1f68343198a4db",
-   "title": "FIFA tung số liệu cho thấy 2 cầu thủ Việt Nam vào nhóm tốc độ cao nhất World Cup U17",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "ed3ae145ee899536f83d",
-   "title": "Bóng đá Campuchia tạo chiến tích lịch sử ở đấu trường châu Á",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "b187cc22cdc21e89804c",
-   "title": "Trọng tài nhận sai với Man City về trận hòa Arsenal",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "ce3d49fdc8395fc16205",
-   "title": "Quách Thị Lan và cuộc chia tay của một tượng đài",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "d3c566652d5563306338",
-   "title": "Taekwondo Triều Tiên được công nhận là Di sản văn hóa phi vật thể của nhân loại",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "55f8e4d3ce9674efd52b",
-   "title": "Khai mạc Lễ hội Đèn lồng quốc tế Hội An 2026 - Sắc màu di sản",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "257e42dacf6f34456062",
-   "title": "Tăng tuổi nghỉ hưu, lương hưu được tính thế nào?",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "3830cf5328e6773c4aa6",
-   "title": "Khai mạc Festival OCOP Việt Nam 2026: Nâng tầm sản phẩm, mở rộng thị trường",
-   "ts": "2026-12-04T00:06:16+00:00"
-  },
-  {
-   "hash": "af775f7124a59cb534ee",
-   "title": "Chiến đấu cơ F-16 của Mỹ bị rơi gần eo biển Hormuz",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "06eba771a318ad6b4fd4",
-   "title": "Ngoại trưởng Mỹ Rubio cảnh báo nguy cơ chiến tranh Ukraine lan sang các quốc gia khác",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "be438d77afcd6779df74",
-   "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "33faa9787522c0c60450",
-   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "d6ca2b24f10d200f3b35",
-   "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "e111b5f78272a240918d",
-   "title": "SK Hynix drops plans for $45 billion chip factory in New York",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "b0f409ea0e5847bb72de",
-   "title": "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "441198fcc7f2f222ba61",
-   "title": "Bitcoin Slides Below $50,000 on AI-Driven Encryption Fears",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "b50f9e737bd4a3e3373a",
-   "title": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "f8c00c7ed8d975a55d84",
-   "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự Lễ trao Giải thưởng VinFuture năm 2026",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "109f49eb2c5c585ea6af",
-   "title": "Chế tạo thành công xe thiết giáp chở quân chiến đấu XTC-03",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "40b27cbdddc0e4db1f06",
-   "title": "Tin tức sáng 5-12: Quốc hội quyết chủ trương xây 3 tuyến cao tốc đi Lai Châu, Điện Biên, Kon Tum",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "5e8fdcb5912625ea1cd5",
-   "title": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink toàn cầu",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "3e86bbbc9c7af7ac31c9",
-   "title": "Trung Quốc lo con người và robot gắn bó tình cảm sâu đậm",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "da92073040d9a254a098",
-   "title": "Google rolling out Android 18 Beta 1 for Pixel",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "780ad3cf256a46ab1664",
-   "title": "Here's why iPhone 18 production keeps getting delayed",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "af3ed9f33750939ca028",
-   "title": "A fifth of all iOS apps are now optimized for the iPhone Duo",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "af752fb32334bcc5f185",
-   "title": "Qualcomm is working on a dedicated AI chip for phones and tablets, here's when it's coming",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "8be45baf732cd2342341",
-   "title": "Bốn công trình thắng giải VinFuture 2026",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "bec061c1d6d8695f9847",
-   "title": "Mỗi nhà khoa học trẻ người Việt về nước được hỗ trợ đến 1,5 triệu USD",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "de041479651b6a3d36fa",
-   "title": "Neuralink Blindsight sắp cấy ca đầu tiên, 18 tháng sau lời hứa trong 6-12 tháng",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "c5177f2f7f12f35e9374",
-   "title": "Gaia công bố bản đồ Ngân Hà lớn nhất: 2,8 tỷ thiên thể, 23 lỗ đen mới và 9.600 ứng viên hành tinh",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "28c83fc3d4aecb42ea89",
-   "title": "Dolphin sightings off west coast of Scotland reach record levels",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "d16db6f108112da73619",
-   "title": "National Trust buys block of land on Jurassic Coast",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "497e0ed4a10e8e4c51f9",
-   "title": "China-linked hackers used AI to breach US agencies, NYT reports",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "cb4ac132a627fec92e3a",
-   "title": "Hà Nội đưa AI vào phòng cháy, dùng UAV giám sát an ninh trật tự",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "893dc4b3716bef553e5f",
-   "title": "Đại hội Thể thao toàn quốc 2026: Môn pickleball chính thức khởi tranh",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "b9dec1cead4c2588ec2b",
-   "title": "Công An Nhân Dân gặp Quân Đội ở chung kết bóng đá nam Đại hội Thể thao toàn quốc",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "f4d175a3e624ca848c46",
-   "title": "Bảng xếp hạng huy chương Đại hội Thể thao toàn quốc ngày 4-12: Đoàn TP.HCM bỏ xa Hà Nội",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "6f2473348a2eed26b3dd",
-   "title": "Ronaldo và con trai đánh đầu ghi bàn trong cùng ngày",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "ff5cff130239564aac98",
-   "title": "TP.HCM phát động Tuần lễ Du lịch 2026, kỳ vọng tăng chi tiêu du khách dịp cao điểm cuối năm",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
-   "hash": "bd2fa1f5b7bac5757a2b",
-   "title": "Nhóm nào được đóng BHXH một lần cho thời gian thiếu để hưởng lương hưu?",
-   "ts": "2026-12-05T00:06:08+00:00"
-  },
-  {
    "hash": "57455b632d80620318c0",
    "title": "China says it used water cannon against Philippine vessel in South China Sea",
    "ts": "2026-12-06T00:06:16+00:00"
@@ -1199,6 +929,176 @@
    "hash": "28e9b04e4d4f78c013d9",
    "title": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81",
    "ts": "2026-12-11T00:06:11+00:00"
+  },
+  {
+   "hash": "8d5d1941e47ca67c5938",
+   "title": "Tổng thống Mỹ thông báo thỏa thuận ngừng bắn giữa Nga và Ukraine dịp lễ",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "0495a064e7b9e313bd93",
+   "title": "Nổ bom xe giữa thủ đô Kiev, 4 người thiệt mạng, trong đó có tướng cấp cao Ukraine",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "abc4a73afd65825a1653",
+   "title": "Nhật Bản công bố kế hoạch quốc phòng mới, mạnh tay nâng chi tiêu lên 3% GDP",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "9145730a3177cc646a39",
+   "title": "India’s Modi arrives in Canada with a free trade deal in sight 2 years after diplomatic expulsions",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "b69cbde6f6055de0feb9",
+   "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "148b2f71c97d8a4e0aa8",
+   "title": "US to Impose Export Curbs on Technology in Quantum Computing",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "085f8fad537962d64e1c",
+   "title": "China Resumes US Sorghum Purchases Ahead of Xi-Trump Meeting",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "bdce1aa243319b5a8735",
+   "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "45335c92f703de272632",
+   "title": "Bộ Chính trị: Không dồn giảm biên chế vào cuối giai đoạn",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "695e89d82f9409efa2b0",
+   "title": "Việt Nam muốn tự sản xuất ray đường sắt tốc độ cao",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "82819db7a72cf23f6476",
+   "title": "TP HCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng cuối tháng 12",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "8656db70846b64d78082",
+   "title": "Kiểm toán Nhà nước: Hiệu quả thu nợ thuế qua tạm hoãn xuất cảnh chưa cao",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "290a26018790c5d1e22a",
+   "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "9cfc6c1402e20d62da4e",
+   "title": "US to require export licenses for quantum-related tech amid encryption fears",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "5163da635541c6d2cb24",
+   "title": "Trump Signs Memo to Boost Use of AI to Protect Federal Networks",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "0d9c30ae46c03d4c84f3",
+   "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "04957f3f981ae0376784",
+   "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "3ae7c5fa4608262213e7",
+   "title": "Samsung Galaxy Z Fold9 series to have a thinner design and a bigger battery",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "8241830a9ef957c5b2b6",
+   "title": "Huawei MatePad Air Z goes global",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "84b471d580ba8cc21ba0",
+   "title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "6df7d889d21cad7dea1a",
+   "title": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "c4c3c7aa9c6d14192022",
+   "title": "Bộ Y tế: Người 60 tuổi trở lên mắc sốt xuất huyết nguy cơ tử vong cao hơn 3-5 lần",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "e7b671c8a0fb278dd7e3",
+   "title": "Bác sĩ cảnh báo rủi ro tự ý trị mất ngủ bằng 'thần dược' magie",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "83c7fabee1b9e5ac8baf",
+   "title": "Việt Nam ghi nhận 200.000 ca đột quỵ mới mỗi năm",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "a090c0547c1b5d253781",
+   "title": "Thời tiết hôm nay 12-12: Nam Bộ và TP.HCM nắng nóng trên 35 độ C",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "a7b8b04e465c6c1296c0",
+   "title": "Rủi ro sông băng - thách thức đặc thù vùng Cao nguyên Thanh Hải-Tây Tạng",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "6ec6295d807f379e4b1b",
+   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "d1dd91fcafa1dd737c18",
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "46c76ce50dc9ad91ffd1",
+   "title": "VFF gia hạn hợp đồng với HLV Kim Sang-sik đến 2028",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "cd45163fd907e8aa90eb",
+   "title": "Xếp hạng chung cuộc Đại hội Thể thao toàn quốc 2026: TP.HCM vượt qua Hà Nội sau 24 năm để đứng số 1",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "e3372651f76c5461bb67",
+   "title": "Netflix wins US broadcast rights to the 2030 and 2034 men’s World Cups, AP sources say",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "58861e19bdca8447acb9",
+   "title": "Tay vợt bóng bàn số 1 thế giới của Trung Quốc thua sốc ở giải chung kết cuối năm",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "3d225556abd4d7297d0b",
+   "title": "Phê duyệt Chiến lược Ngoại giao văn hóa đến năm 2035, tầm nhìn đến năm 2045",
+   "ts": "2026-12-12T00:06:16+00:00"
+  },
+  {
+   "hash": "0b02535c214c792831c6",
+   "title": "Sáng nay, khai mạc lễ hội phở lớn nhất Việt Nam",
+   "ts": "2026-12-12T00:06:16+00:00"
   }
  ]
 }
