@@ -1,277 +1,277 @@
 {
  "vn": [
   {
-   "term": "thời tiết",
-   "geo": "VN",
-   "traffic": "200000+",
-   "score": 200000,
-   "ts": "2026-12-13T23:30:00+00:00",
-   "url": "https://dantri.com.vn/thoi-tiet/khong-khi-lanh-tran-ve-mien-bac-co-noi-xuong-duoi-14-do-c-20261213212851190.htm",
-   "news": "Không khí lạnh tràn về miền Bắc, có nơi xuống dưới 14 độ C"
-  },
-  {
-   "term": "mất điện",
-   "geo": "VN",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://vietnambiz.vn/lich-cup-dien-dong-thap-ngay-1412-va-1512-nhieu-noi-o-tam-nong-go-cong-lai-vung-cho-gao-cao-lanh-my-tho-sa-dec-tan-phuoc-thanh-binh-my-tho-bi-mat-dien-2026121223630150.htm",
-   "news": "Lịch cúp điện Đồng Tháp ngày 14/12 và 15/12 nhiều nơi ở Tam Nông, Gò Công, Lai Vung, Chợ Gạo, Cao Lãnh, Mỹ Thọ, Sa Đéc, Tân Phước, Thanh Bình, Mỹ Tho bị mất điện"
-  },
-  {
-   "term": "weather",
-   "geo": "VN",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-13T23:30:00+00:00",
-   "url": "https://www.clickondetroit.com/weather/2026/12/13/mild-and-breezy-for-sunday-before-winter-weather-chances-move-into-metro-detroit/",
-   "news": "Mild and breezy for Sunday before winter weather chances move into Metro Detroit"
-  },
-  {
    "term": "날씨",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-13T23:30:00+00:00",
-   "url": "https://www.megaccnews.com/news/articleView.html?idxno=23997",
-   "news": "강풍에 강원 산지 30㎝ 폭설…충청권도 수요일부터 겨울비"
+   "ts": "2026-12-14T23:30:00+00:00",
+   "url": "https://www.ytn.co.kr/_ln/0134_202612150820457647",
+   "news": "눈에 파묻힌 마을...무자비한 날씨에 '비상' [자막뉴스]"
   },
   {
-   "term": "real madrid vs osasuna standings",
+   "term": "thứ hạng của benfica gặp sc braga",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://www.bbc.com/sport/football/live/c6y972n0812jt",
-   "news": "Silva's first La Liga goal as Real Madrid rout Osasuna"
+   "ts": "2026-12-14T22:50:00+00:00",
+   "url": "https://www.cbssports.com/watch/soccer/video/benfica-vs-braga-lia-portugal-match-highlights-1214-scoreline",
+   "news": "Benfica vs. Braga: Lia Portugal Match Highlights (12/14) - Scoreline"
   },
   {
-   "term": "ukraina",
+   "term": "tội phạm",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-13T23:40:00+00:00",
-   "url": "https://laodong.vn/the-gioi/tong-thong-putin-trump-de-xuat-3-dot-ngung-ban-o-ukraina-dip-le-1815655.ldo",
-   "news": "Tổng thống Putin - Trump đề xuất 3 đợt ngừng bắn ở Ukraina dịp lễ"
+   "ts": "2026-12-14T23:00:00+00:00",
+   "url": "https://tuoitre.vn/cong-an-lam-dong-tang-cuong-cau-chuyen-nhan-van-giao-duc-de-giam-phat-sinh-toi-pham-100261214192439251.htm",
+   "news": "Công an Lâm Đồng tăng cường câu chuyện nhân văn, giáo dục để giảm phát sinh tội phạm"
   },
   {
-   "term": "nghệ sĩ ưu tú",
+   "term": "viện kiểm sát nhân dân tối cao",
+   "geo": "VN",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-14T23:10:00+00:00",
+   "url": "https://vtv.vn/tiep-tuc-nang-cao-chat-luong-hoat-dong-kiem-sat-100261214125900654.htm",
+   "news": "Tiếp tục nâng cao chất lượng hoạt động kiểm sát"
+  },
+  {
+   "term": "cục cảnh sát giao thông",
+   "geo": "VN",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-14T23:10:00+00:00",
+   "url": "https://tuoitre.vn/video/video-xe-ban-tai-lien-tuc-tat-dau-o-to-xe-may-o-trung-tam-tphcm-205262.htm",
+   "news": "Video xe bán tải liên tục tạt đầu ô tô, xe máy ở trung tâm TP.HCM"
+  },
+  {
+   "term": "cristiano ronaldo",
+   "geo": "VN",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.24h.com.vn/bong-da/lo-video-ronaldo-noi-gian-voi-dong-doi-tran-al-nassr-thang-al-shabab-c48a1819214.html",
+   "news": "Lộ video Ronaldo nổi giận với đồng đội trận Al Nassr thắng Al Shabab"
+  },
+  {
+   "term": "ninh bình",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://vov.vn/van-hoa/nsut-chieu-xuan-ns-do-hong-quan-hanh-phuc-tu-su-hien-dien-diu-dang-cho-nhau-post1358189.vov",
-   "news": "NSƯT Chiều Xuân – NS Đỗ Hồng Quân: Hạnh phúc từ sự hiện diện dịu dàng cho nhau"
+   "ts": "2026-12-14T23:10:00+00:00",
+   "url": "https://tienphong.vn/hung-yen-thuc-day-du-an-tuyen-duong-truc-doc-07-va-cau-vuot-song-hong-ket-noi-ninh-binh-post1902942.tpo",
+   "news": "Hưng Yên thúc đẩy dự án tuyến đường Trục dọc 07 và cầu vượt sông Hồng kết nối Ninh Bình"
   },
   {
-   "term": "tỉ số mu",
+   "term": "ios 27.3",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://vnexpress.net/pochettino-giup-man-utd-tim-thay-tin-hieu-tich-cuc-giua-hon-loan-5155303.html",
-   "news": "Pochettino giúp Man Utd tìm thấy tín hiệu tích cực giữa hỗn loạn"
+   "ts": "2026-12-14T23:20:00+00:00",
+   "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+   "news": "The redesigned Apple Health app is now available"
   },
   {
-   "term": "manu",
+   "term": "베트남",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:30:00+00:00",
-   "url": "https://www.telegraph.co.uk/football/2026/12/13/why-manchester-united-collapse-damages-premier-league/",
-   "news": "Why rest of the Premier League should fear Man Utd going down"
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html",
+   "news": "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light"
   },
   {
-   "term": "погода",
+   "term": "tot",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:40:00+00:00",
-   "url": "https://www.dvnovosti.ru/khab/2026/12/14/200310/",
-   "news": "Прогноз погоды в Хабаровске и крае на понедельник, 14 декабря"
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.headliner.nl/artikelen/cadeaugids-filmfans-2026-kleine-verrassingen-tot-premium-home-theater-upgrades-307647",
+   "news": "Cadeaugids voor filmfans 2026: van kleine verrassingen tot premium home theater upgrades"
   }
  ],
  "world": [
   {
-   "term": "jsn",
+   "term": "jaguars",
    "geo": "US",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-12-13T23:30:00+00:00",
-   "url": "https://www.foxsports.com/watch/fmc-3larra4uwa32n8hp",
-   "news": "Sam Darnold connects with Jaxon Smith-Njigba for 11-yard TD, extending Seahawks' lead over Giants | NFL Highlights"
+   "traffic": "20000+",
+   "score": 20000,
+   "ts": "2026-12-14T23:30:00+00:00",
+   "url": "https://www.espn.com/espn/betting/story/_/id/50673125/nfl-week-14-odds-cowboys-seahawks-betting-preview-props",
+   "news": "Steelers-Jaguars betting preview: Tips, analysis and our top prop plays"
   },
   {
-   "term": "santa fe - bucaramanga",
+   "term": "wizards vs celtics",
    "geo": "US",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17637973/santa-fe-vs-bucaramanga-alineaciones-final-ida-liga-betplay",
-   "news": "Santa Fe vs Bucaramanga: alineaciones confirmadas, final ida de Liga BetPlay"
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-12-14T23:30:00+00:00",
+   "url": "https://www.bostonglobe.com/2026/12/14/sports/celtics-wizards-preview-december-14/",
+   "news": "Wizards at Celtics preview: Boston kicks off seven-game homestand"
   },
   {
-   "term": "tutu atwell",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://wsvn.com/sports/nfl-star-tutu-atwell-jr-s-nonprofit-hosts-christmas-toy-drive-for-south-florida-children/",
-   "news": "NFL star Tutu Atwell Jr.’s nonprofit hosts Christmas toy drive for South Florida children"
-  },
-  {
-   "term": "rob reiner",
+   "term": "oilers vs canadiens",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-13T23:40:00+00:00",
-   "url": "https://www.nbcnews.com/news/us-news/rob-reiner-michele-jake-nanon-williams-rcna608458",
-   "news": "A year after his parents’ deaths, Jake Reiner takes up Rob and Michele’s fight to free a man in a Texas prison"
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-14-2026",
+   "news": "NHL On Tap: Oilers visit Canadiens seeking eighth straight win"
   },
   {
-   "term": "josh jacobs",
+   "term": "chris rodriguez",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-13T23:40:00+00:00",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/josh-jacobs-officially-active-for-snf-vs-bills",
-   "news": "Josh Jacobs officially active for SNF vs. Bills"
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.fantasypros.com/nfl/notes/516969/chris-rodriguez-jr-2026-week-14-outlook.php",
+   "news": "Chris Rodriguez Jr. Week 14 Outlook - Steelers at Jaguars"
   },
   {
-   "term": "bulls vs rockets",
+   "term": "rico dowdle",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-rb-rico-dowdle-is-questionable-to-play-on-monday-night",
+   "news": "Steelers RB Rico Dowdle is questionable to play on Monday night"
+  },
+  {
+   "term": "the rookie",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.tvinsider.com/1326106/the-rookie-north-cast-characters-differences/",
+   "news": "‘The Rookie North’ Stars Reveal What Makes It Different From ‘The Rookie’"
+  },
+  {
+   "term": "the voice tonight",
+   "geo": "US",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-14T23:50:00+00:00",
+   "url": "https://www.nbc.com/nbc-insider/whos-in-the-voice-season-30-finale",
+   "news": "Who’s in The Voice Season 30 Finale? The Full Finalist Lineup Has Been Revealed"
+  },
+  {
+   "term": "cate blanchett",
    "geo": "GB",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-13T22:50:00+00:00",
-   "url": "https://thesportingbase.com/best-nba-bets-today-monday-14-december-2026/",
-   "news": "Best NBA Bets Today – Best Bets, Player Props & Betting Preview (Monday 14 December)"
+   "ts": "2026-12-14T22:50:00+00:00",
+   "url": "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766/",
+   "news": "Cate Blanchett, Penélope Cruz, Fernanda Torres to Star in 'The Maids'"
   },
   {
-   "term": "microsoft",
-   "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-president-calls-congress-move-182535720.html",
-   "news": "Microsoft President Calls on Congress to Move Faster on AI Rules"
-  },
-  {
-   "term": "nc state vs unc",
+   "term": "hailey bieber",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-13T23:30:00+00:00",
-   "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401918963",
-   "news": "NC State 80-49 UNC Greensboro (Dec 11, 2026) Game Recap"
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-jenner-stuns-electric-blue-193801316.html",
+   "news": "Kendall Jenner Stuns in an Electric-Blue Optical Illusion Dress With This Daring Back Detail"
   },
   {
-   "term": "super bowl 2026",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-13T23:40:00+00:00",
-   "url": "https://www.si.com/college/usc/football/super-bowl-winner-eric-weddle-raves-one-incoming-usc-trojans-recruit-paisios-polamalu",
-   "news": "Super Bowl Winner Eric Weddle Raves About One Incoming USC Trojans Recruit"
-  },
-  {
-   "term": "jackson smith njigba",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-13T23:40:00+00:00",
-   "url": "https://sports.yahoo.com/nfl/articles/ex-49ers-receiver-says-jaxon-175055846.html",
-   "news": "Ex-49ers receiver says Jaxon Smith-Njigba is best in the NFL"
-  },
-  {
-   "term": "upton stout",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-13T23:50:00+00:00",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-announces-punishment-san-francisco-025249942.html",
-   "news": "NFL Announces Punishment for San Francisco 49ers Player Ahead of Rams Game"
-  },
-  {
-   "term": "tonya harding",
+   "term": "rusi",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-13T22:50:00+00:00",
-   "url": "https://www.oregonlive.com/sports/2026/12/tonya-harding-laced-up-her-skates-again-for-sold-out-washington-crowd.html",
-   "news": "Tonya Harding laced up her skates again for sold-out Washington crowd"
+   "ts": "2026-12-14T22:10:00+00:00",
+   "url": "https://www.reuters.com/world/britain-lobbies-nato-broaden-definition-defence-spending-ft-reports-2026-12-13/",
+   "news": "Britain lobbies NATO to broaden definition of defence spending, FT reports"
   },
   {
-   "term": "olympus has fallen",
+   "term": "ted bundy",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-13T23:00:00+00:00",
-   "url": "https://www.imdb.com/news/ni66152947/?ref_=nmnw_art_perm",
-   "news": "Samuel L. Jackson & Joel Kinnaman's New 101-Minute Action Flop Finds Redemption on Streaming"
+   "ts": "2026-12-14T22:50:00+00:00",
+   "url": "https://www.news.com.au/lifestyle/real-life/news-life/experts-expose-why-women-fall-for-violent-men-after-mistaking-empathy-for-love/news-story/09298f2c73cb4abdea38a97bcba3aacd",
+   "news": "World stunned by serial killer truth"
   },
   {
-   "term": "alerta meteorológica",
+   "term": "naizaya gaddist",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-14T23:30:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
+   "news": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack"
+  },
+  {
+   "term": "adamari lópez",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-13T23:30:00+00:00",
-   "url": "https://www.corrienteshoy.com/info-general/actualizan-alerta-temprana-para-corrientes-y-varias-provincias-de-argentina.htm",
-   "news": "Actualizan alerta temprana para Corrientes y varias provincias de Argentina"
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.univision.com/famosos/adamari-lopez-y-toni-costa-reaparecen-juntos-y-bailando-en-vivo-asi-reacciona-alaia-video",
+   "news": "Adamari López y Toni Costa reaparecen juntos y bailando en vivo: así reacciona Alaïa"
   },
   {
-   "term": "spurs vs clippers",
+   "term": "natalie decker",
+   "geo": "US",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.foxnews.com/outkick-sports/nascars-natalie-decker-sense-humor-checkered-flag-bikini",
+   "news": "NASCAR's Natalie Decker put her sense of humor on full display in a checkered flag bikini"
+  },
+  {
+   "term": "eastenders spoilers",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-13T23:40:00+00:00",
-   "url": "https://decrypt.co/predict/clippers-vs-spurs--pvnq9",
-   "news": "Clippers vs. Spurs"
+   "ts": "2026-12-14T23:40:00+00:00",
+   "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-christmas-new-year-spoilers-linda-carter-wed-max-branning-slaters-discovery/",
+   "news": "EastEnders 2026 Christmas and New Year spoilers: Your day-by-day guide"
   },
   {
-   "term": "seahawks",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-13T23:50:00+00:00",
-   "url": "https://www.nj.com/giants/2026/12/why-giants-think-they-might-have-found-answer-to-stopping-seahawks-top-weapon.html",
-   "news": "Why Giants think they might have found answer to stopping Seahawks’ top weapon"
-  },
-  {
-   "term": "serica energy",
+   "term": "killer cougar love me or die",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:00:00+00:00",
-   "url": "https://news.sky.com/story/bp-close-to-offloading-historic-north-sea-operations-13623442",
-   "news": "BP close to offloading historic North Sea operations"
+   "ts": "2026-12-14T22:30:00+00:00",
+   "url": "https://www.dailystar.co.uk/news/uk-news/dads-chilling-prediction-came-true-37963766",
+   "news": "Dad's chilling prediction came true after abusive older girlfriend stabbed his son in the heart"
   },
   {
-   "term": "claudia schiffer",
+   "term": "emma paton",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "",
-   "news": ""
+   "ts": "2026-12-14T22:50:00+00:00",
+   "url": "https://www.independent.ie/sport/other-sports/darts/my-grandfather-was-a-dempsey-from-wexford-and-my-mum-always-said-i-should-represent-ireland-at-athletics/a/165860907.html",
+   "news": "‘My grandfather was a Dempsey from Wexford and my Mum always said I should represent Ireland at athletics’"
   },
   {
-   "term": "ben gvir",
+   "term": "the walking dead: dead city",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:20:00+00:00",
-   "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
-   "news": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest"
+   "ts": "2026-12-14T23:00:00+00:00",
+   "url": "https://deadline.com/2026/12/amc-dan-mcdermott-the-walking-dead-new-shows-interview-1237241789/",
+   "news": "AMC's Dan McDermott Reveals New 'Walking Dead' Series, Talks Strategy"
   },
   {
-   "term": "clavicular",
+   "term": "austin butler",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-13T23:50:00+00:00",
-   "url": "",
-   "news": ""
+   "ts": "2026-12-14T23:10:00+00:00",
+   "url": "https://www.laineygossip.com/austin-butler-michael-b-jordan-continuing-to-film-miami-vice-85-a-holiday-gift-for-our-eyes/",
+   "news": "Austin Butler and Michael B. Jordan continuing to film Miami Vice '85 is a holiday gift for our eyes"
+  },
+  {
+   "term": "oscar piastri",
+   "geo": "GB",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-14T23:10:00+00:00",
+   "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-exit-guenther-steiner-2027",
+   "news": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict"
   }
  ],
- "updated": "2026-12-14T00:06:09.645261+00:00"
+ "updated": "2026-12-15T00:06:23.133895+00:00"
 }
