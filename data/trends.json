@@ -1,529 +1,277 @@
 {
  "vn": [
   {
-   "term": "man city đấu với bradford",
+   "term": "thời tiết",
    "geo": "VN",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-tran-man-city-vs-bradford-city-tai-tu-ket-carabao-cup-1817103.ldo",
-   "news": "Nhận định trận Man City vs Bradford City tại tứ kết Carabao Cup"
+   "traffic": "50000+",
+   "score": 50000,
+   "ts": "2026-12-16T23:20:00+00:00",
+   "url": "https://vtv.vn/video/ban-tin-thoi-tiet-5h30-16-12-2026-bac-bo-co-kha-nang-xay-ra-ret-dam-ret-hai-108704407.htm",
+   "news": "Bản tin thời tiết 5h30 - 16/12/2026: Bắc Bộ có khả năng xảy ra rét đậm, rét hại"
   },
   {
-   "term": "b52",
-   "geo": "VN",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-12-15T17:40:00+00:00",
-   "url": "https://www.slashgear.com/2340657/best-worst-boeing-bomber-planes/",
-   "news": "The Best And Worst Bomber Planes Boeing Has Ever Made"
-  },
-  {
-   "term": "al-ahli saudi đấu với al ettifaq",
+   "term": "ngoisao net",
    "geo": "VN",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-15T16:30:00+00:00",
-   "url": "https://thethao247.vn/395-nhan-dinh-al-ahli-sc-vs-al-ettifaq-suc-ep-tu-hang-cong-chu-nha-00h30-ngay-16-12-2026-c288-d451351.html",
-   "news": "Nhận định Al Ahli SC vs Al Ettifaq: Sức ép từ hàng công chủ nhà, 00h30 ngày 16/12/2026"
+   "ts": "2026-12-16T23:10:00+00:00",
+   "url": "https://vnexpress.net/hoai-lam-cong-khai-truc-trac-hon-nhan-5156914.html",
+   "news": "Hoài Lâm công khai 'trục trặc hôn nhân'"
   },
   {
-   "term": "zamora đấu với betis",
-   "geo": "VN",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-15T17:50:00+00:00",
-   "url": "",
-   "news": ""
-  },
-  {
-   "term": "날씨",
-   "geo": "VN",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-14T23:30:00+00:00",
-   "url": "https://www.ytn.co.kr/_ln/0134_202612150820457647",
-   "news": "눈에 파묻힌 마을...무자비한 날씨에 '비상' [자막뉴스]"
-  },
-  {
-   "term": "cúp nhà vua tây ban nha",
-   "geo": "VN",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-15T17:00:00+00:00",
-   "url": "https://www.sggp.org.vn/barcelona-xoay-tua-doi-hinh-o-copa-del-rey-post886854.html",
-   "news": "Barcelona xoay tua đội hình ở Copa del Rey"
-  },
-  {
-   "term": "thứ hạng của benfica gặp sc braga",
+   "term": "iphone 15 pro",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T22:50:00+00:00",
-   "url": "https://www.cbssports.com/watch/soccer/video/benfica-vs-braga-lia-portugal-match-highlights-1214-scoreline",
-   "news": "Benfica vs. Braga: Lia Portugal Match Highlights (12/14) - Scoreline"
+   "ts": "2026-12-16T23:00:00+00:00",
+   "url": "https://qz.com/how-apple-siri-and-apple-intelligence-promises-ended-250-million",
+   "news": "Apple's Siri and AI ads led to a $250 million settlement"
   },
   {
-   "term": "tội phạm",
+   "term": "vneid",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T23:00:00+00:00",
-   "url": "https://tuoitre.vn/cong-an-lam-dong-tang-cuong-cau-chuyen-nhan-van-giao-duc-de-giam-phat-sinh-toi-pham-100261214192439251.htm",
-   "news": "Công an Lâm Đồng tăng cường câu chuyện nhân văn, giáo dục để giảm phát sinh tội phạm"
+   "ts": "2026-12-16T23:00:00+00:00",
+   "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/12-loai-giay-to-nguoi-dan-can-tich-hop-ngay-tren-vneid-c46a1819789.html",
+   "news": "12 loại giấy tờ người dân cần tích hợp ngay trên VNeID"
   },
   {
-   "term": "viện kiểm sát nhân dân tối cao",
+   "term": "trợ cấp",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T23:10:00+00:00",
-   "url": "https://vtv.vn/tiep-tuc-nang-cao-chat-luong-hoat-dong-kiem-sat-100261214125900654.htm",
-   "news": "Tiếp tục nâng cao chất lượng hoạt động kiểm sát"
+   "ts": "2026-12-16T23:30:00+00:00",
+   "url": "https://dantri.com.vn/thoi-su/ra-soat-tong-the-chinh-sach-nguoi-co-cong-20261216120611351.htm",
+   "news": "Rà soát tổng thể chính sách người có công"
   },
   {
-   "term": "cục cảnh sát giao thông",
+   "term": "cà phê",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T23:10:00+00:00",
-   "url": "https://tuoitre.vn/video/video-xe-ban-tai-lien-tuc-tat-dau-o-to-xe-may-o-trung-tam-tphcm-205262.htm",
-   "news": "Video xe bán tải liên tục tạt đầu ô tô, xe máy ở trung tâm TP.HCM"
+   "ts": "2026-12-16T23:30:00+00:00",
+   "url": "https://laodong.vn/kinh-doanh/nong-san-hom-nay-1612-gia-ca-phe-dieu-chinh-tang-ho-tieu-rot-gia-1817994.ldo",
+   "news": "Nông sản hôm nay 16.12: Giá cà phê điều chỉnh tăng, hồ tiêu rớt giá"
   },
   {
-   "term": "cristiano ronaldo",
+   "term": "uống",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.24h.com.vn/bong-da/lo-video-ronaldo-noi-gian-voi-dong-doi-tran-al-nassr-thang-al-shabab-c48a1819214.html",
-   "news": "Lộ video Ronaldo nổi giận với đồng đội trận Al Nassr thắng Al Shabab"
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://znews.vn/thu-phu-san-xuat-hon-1-1-ty-lit-bia-moi-nam-o-viet-nam-post1703784.html",
+   "news": "'Thủ phủ' sản xuất hơn 1,1 tỷ lít bia mỗi năm ở Việt Nam"
   },
   {
-   "term": "real betis",
-   "geo": "VN",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-15T18:10:00+00:00",
-   "url": "https://www.marca.com/futbol/copa-del-rey/zamora-betis/2026/12/15/01_0105_20261215_4673_185-directo.html",
-   "news": "Zamora - Betis en directo | Última hora de Copa del Rey en vivo hoy"
-  },
-  {
-   "term": "ninh bình",
+   "term": "toán học",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-14T23:10:00+00:00",
-   "url": "https://tienphong.vn/hung-yen-thuc-day-du-an-tuyen-duong-truc-doc-07-va-cau-vuot-song-hong-ket-noi-ninh-binh-post1902942.tpo",
-   "news": "Hưng Yên thúc đẩy dự án tuyến đường Trục dọc 07 và cầu vượt sông Hồng kết nối Ninh Bình"
+   "ts": "2026-12-16T23:20:00+00:00",
+   "url": "https://tuoitre.vn/ai-giai-thanh-cong-bai-toan-trieu-usd-thu-3-trong-3-thang-100261216183342608.htm",
+   "news": "AI giải thành công bài toán triệu USD thứ 3 trong 3 tháng"
   },
   {
-   "term": "ios 27.3",
+   "term": "ngân hàng thương mại cổ phần kỹ thương việt nam",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-14T23:20:00+00:00",
-   "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
-   "news": "The redesigned Apple Health app is now available"
+   "ts": "2026-12-16T23:30:00+00:00",
+   "url": "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html",
+   "news": "Techcombank chi 300 tỷ cho công ty AI do Phạm Hy Hiếu làm CEO"
   },
   {
-   "term": "베트남",
+   "term": "manu koné",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html",
-   "news": "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light"
-  },
-  {
-   "term": "tot",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.headliner.nl/artikelen/cadeaugids-filmfans-2026-kleine-verrassingen-tot-premium-home-theater-upgrades-307647",
-   "news": "Cadeaugids voor filmfans 2026: van kleine verrassingen tot premium home theater upgrades"
-  },
-  {
-   "term": "real betis vs",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-15T18:10:00+00:00",
-   "url": "https://huengaynay.vn/banghoi-20261216/real-betis-vs-doi-thu-tran-dau-sap-toi/",
-   "news": "real betis vs đối thủ trận đấu sắp tới"
-  },
-  {
-   "term": "new",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-15T18:20:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "news": "New York Fed President Williams points to more rate hikes, cites AI's impact"
-  },
-  {
-   "term": "malaga vs",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-15T18:20:00+00:00",
-   "url": "https://thethao247.vn/395-nhan-dinh-ce-europa-vs-malaga-tan-cong-vao-khoang-trong-giua-cac-tuyen-01h00-ngay-16-12-2026-c288-d451047.html",
-   "news": "Nhận định CE Europa vs Malaga: Tấn công vào khoảng trống giữa các tuyến, 01h00 ngày 16/12/2026"
-  },
-  {
-   "term": "man city vs bradford city",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://news.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-man-city-vs-bradford-city-tai-tu-ket-carabao-cup-1817103.ldo",
-   "news": "Prediction for Man City vs Bradford City in the Carabao Cup quarter-finals"
+   "ts": "2026-12-16T23:40:00+00:00",
+   "url": "https://bongdaplus.vn/tin-chuyen-nhuong-chelsea/manu-kone-dong-y-gia-nhap-chelsea-5320252612.html",
+   "news": "Manu Kone đồng ý gia nhập Chelsea"
   }
  ],
  "world": [
   {
-   "term": "real zaragoza - barcelona",
+   "term": "aus vs nz",
    "geo": "US",
-   "traffic": "50000+",
-   "score": 50000,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://as.com/futbol/copa_del_rey/zaragoza-barcelona-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-   "news": "Zaragoza - Barcelona, en directo: dieciseisavos de la Copa del Rey, hoy en vivo"
-  },
-  {
-   "term": "jaguars",
-   "geo": "US",
-   "traffic": "20000+",
-   "score": 20000,
-   "ts": "2026-12-14T23:30:00+00:00",
-   "url": "https://www.espn.com/espn/betting/story/_/id/50673125/nfl-week-14-odds-cowboys-seahawks-betting-preview-props",
-   "news": "Steelers-Jaguars betting preview: Tips, analysis and our top prop plays"
-  },
-  {
-   "term": "real zaragoza vs barcelona",
-   "geo": "US",
-   "traffic": "20000+",
-   "score": 20000,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-starting-lineup-against-185700150.html",
-   "news": "Confirmed: Barcelona starting lineup against Real Zaragoza | Copa del Rey"
-  },
-  {
-   "term": "man city vs bradford city",
-   "geo": "US",
-   "traffic": "20000+",
-   "score": 20000,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://www.mancity.com/news/mens/team-news-manchester-city-bradford-city-carabao-cup-63932951",
-   "news": "City make eight changes for Carabao Cup quarter-final with Bradford"
-  },
-  {
-   "term": "wizards vs celtics",
-   "geo": "US",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-14T23:30:00+00:00",
-   "url": "https://www.bostonglobe.com/2026/12/14/sports/celtics-wizards-preview-december-14/",
-   "news": "Wizards at Celtics preview: Boston kicks off seven-game homestand"
-  },
-  {
-   "term": "thomas castellanos",
-   "geo": "US",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-15T19:20:00+00:00",
-   "url": "https://sports.yahoo.com/college-football/breaking-news/article/after-ncaa-wins-appeal-of-injunction-texas-tech-qb-thomas-castellanos-is-now-ineligible-just-days-before-college-football-playoff-192228440.html",
-   "news": "After NCAA wins appeal of injunction, Texas Tech QB Thomas Castellanos is now ineligible just days before College Football Playoff"
-  },
-  {
-   "term": "train strikes",
-   "geo": "GB",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-15T19:20:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckq6e1dyqly7o",
-   "news": "London Tube strike talks to take place between TfL and RMT"
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
+   "news": "Australia v New Zealand: second men’s Test, day one – live"
   },
   {
-   "term": "oilers vs canadiens",
+   "term": "andrew mahn hill nh",
+   "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://www.cbsnews.com/boston/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+   "news": "Pilot of missing plane last spotted in New Hampshire is \"no longer in the United States,\" police believe"
+  },
+  {
+   "term": "howard lutnick",
+   "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+   "news": "No Trump Official Has Faced the Grilling Lutnick Is About to Get"
+  },
+  {
+   "term": "wwe worlds collide",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-14-2026",
-   "news": "NHL On Tap: Oilers visit Canadiens seeking eighth straight win"
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://www.wwe.com/shows/wwe-worlds-collide/december-2026",
+   "news": "WWE Worlds Collide: Doomsday: Match Card, How to Watch, Start Time and More"
   },
   {
-   "term": "chris rodriguez",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.fantasypros.com/nfl/notes/516969/chris-rodriguez-jr-2026-week-14-outlook.php",
-   "news": "Chris Rodriguez Jr. Week 14 Outlook - Steelers at Jaguars"
-  },
-  {
-   "term": "rico dowdle",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-rb-rico-dowdle-is-questionable-to-play-on-monday-night",
-   "news": "Steelers RB Rico Dowdle is questionable to play on Monday night"
-  },
-  {
-   "term": "the rookie",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.tvinsider.com/1326106/the-rookie-north-cast-characters-differences/",
-   "news": "‘The Rookie North’ Stars Reveal What Makes It Different From ‘The Rookie’"
-  },
-  {
-   "term": "the voice tonight",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-14T23:50:00+00:00",
-   "url": "https://www.nbc.com/nbc-insider/whos-in-the-voice-season-30-finale",
-   "news": "Who’s in The Voice Season 30 Finale? The Full Finalist Lineup Has Been Revealed"
-  },
-  {
-   "term": "malaga fc",
-   "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-15T19:20:00+00:00",
-   "url": "https://www.espn.com/soccer/team-stats/_/gameId/401938071",
-   "news": "Zamora CF vs. Betis (Dec 15, 2026) Team Stats"
-  },
-  {
-   "term": "is denise going to die in eastenders",
+   "term": "lotto results national lottery results",
    "geo": "GB",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-tragic-alternative-reality-denise-fox-unannounced-return-teddy-mitchell-bbc-iplayer-newsupdate/",
-   "news": "EastEnders airs tragic alternative reality for Denise Fox and shock unannounced return in early BBC iPlayer release"
+   "ts": "2026-12-17T00:00:00+00:00",
+   "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-wednesday-16-december-b3104132.html",
+   "news": "National Lottery results: Winning Lotto and Thunderball numbers for Wednesday 16 December"
   },
   {
-   "term": "cate blanchett",
+   "term": "school",
    "geo": "GB",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-14T22:50:00+00:00",
-   "url": "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766/",
-   "news": "Cate Blanchett, Penélope Cruz, Fernanda Torres to Star in 'The Maids'"
+   "ts": "2026-12-16T22:50:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+   "news": "Google to pay record $1bn over 'pushing' AI tools on children and schools"
   },
   {
-   "term": "hailey bieber",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-jenner-stuns-electric-blue-193801316.html",
-   "news": "Kendall Jenner Stuns in an Electric-Blue Optical Illusion Dress With This Daring Back Detail"
-  },
-  {
-   "term": "judge judy lancaster dining",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://lancasteronline.com/features/entertainment/judge-judy-recently-dined-at-lancaster-restaurants-update/article_a1cf973f-341d-4721-802a-f1e3adb2ca93.html",
-   "news": "Judge Judy recently dined at Lancaster restaurants [update]"
-  },
-  {
-   "term": "peterborough vs notts county",
+   "term": "keira knightley",
    "geo": "GB",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://www.bbc.co.uk/sport/football/live/cwzd9e8460zdt",
-   "news": "Peterborough United vs Notts County: League One stats & head-to-head"
+   "ts": "2026-12-16T22:50:00+00:00",
+   "url": "https://cwibc.co.id/en/curtis-reassesses-knightley-casting",
+   "news": "Richard Curtis Reassesses Knightley Casting in Love Actually"
   },
   {
-   "term": "barnsley vs mk dons",
-   "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-15T19:10:00+00:00",
-   "url": "https://www.bbc.co.uk/sport/football/live/cmn4kdgxejqzt",
-   "news": "Barnsley vs MK Dons: League One stats & head-to-head"
-  },
-  {
-   "term": "oscars shortlist",
+   "term": "bucaramanga vs",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced",
-   "news": "99TH OSCARS® SHORTLISTS IN 12 AWARD CATEGORIES ANNOUNCED"
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17645682/bucaramanga-vs-santa-fe-santa-fe-busca-triunfo-historico-desde-1998",
+   "news": "Bucaramanga acaricia otra estrella y Santa Fe necesita un triunfo esquivo desde 1998"
   },
   {
-   "term": "real saragosse – barcelone",
+   "term": "michelle obama",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://www.goal.com/fr/news/avant-d-affronter-barcelone-un-joueur-de-saragosse-place-le-real-madrid-au-dessus-de-tous/blt81143ed541fb08a8",
-   "news": "Avant d'affronter Barcelone, un joueur de Saragosse place le Real Madrid au-dessus de tous"
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://people.com/michelle-obama-says-daughters-sasha-malia-advised-her-which-vibrator-buy-12386990",
+   "news": "Michelle Obama Says Daughters Sasha and Malia Advised Her on Which Vibrator to Buy"
   },
   {
-   "term": "will hammond",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://www.espn.com/college-football/story/_/id/50783138/texas-tech-qb-hammond-enter-transfer-portal-agent-says",
-   "news": "Texas Tech QB Hammond to enter transfer portal, agent says"
-  },
-  {
-   "term": "rusi",
+   "term": "weston mckennie",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T22:10:00+00:00",
-   "url": "https://www.reuters.com/world/britain-lobbies-nato-broaden-definition-defence-spending-ft-reports-2026-12-13/",
-   "news": "Britain lobbies NATO to broaden definition of defence spending, FT reports"
+   "ts": "2026-12-16T23:00:00+00:00",
+   "url": "https://www.bbc.co.uk/sport/football/live/cm93r2p273yrt",
+   "news": "Juventus vs Monza: Italian Serie A stats & head-to-head"
   },
   {
-   "term": "ted bundy",
+   "term": "pacers vs warriors",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T22:50:00+00:00",
-   "url": "https://www.news.com.au/lifestyle/real-life/news-life/experts-expose-why-women-fall-for-violent-men-after-mistaking-empathy-for-love/news-story/09298f2c73cb4abdea38a97bcba3aacd",
-   "news": "World stunned by serial killer truth"
+   "ts": "2026-12-16T23:30:00+00:00",
+   "url": "https://bleacherreport.com/articles/25541779-steph-curry-injured-latest-warriors-stars-status-and-earliest-date-return",
+   "news": "Steph Curry Injured, Latest on Warriors Star's Status and Earliest Date for Return"
   },
   {
-   "term": "naizaya gaddist",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-14T23:30:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
-   "news": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack"
-  },
-  {
-   "term": "adamari lópez",
+   "term": "new mammal discovered",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.univision.com/famosos/adamari-lopez-y-toni-costa-reaparecen-juntos-y-bailando-en-vivo-asi-reacciona-alaia-video",
-   "news": "Adamari López y Toni Costa reaparecen juntos y bailando en vivo: así reacciona Alaïa"
+   "ts": "2026-12-16T23:50:00+00:00",
+   "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+   "news": "CU scientists discover first new land mammal from the US in 8 decades"
   },
   {
-   "term": "natalie decker",
+   "term": "creighton vs uconn",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.foxnews.com/outkick-sports/nascars-natalie-decker-sense-humor-checkered-flag-bikini",
-   "news": "NASCAR's Natalie Decker put her sense of humor on full display in a checkered flag bikini"
+   "ts": "2026-12-17T00:00:00+00:00",
+   "url": "https://uconnhuskies.com/news/2026/12/15/womens-basketball-no-11-uconn-to-host-creighton-wednesday",
+   "news": "No. 11 UConn to Host Creighton Wednesday"
   },
   {
-   "term": "eastenders spoilers",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-14T23:40:00+00:00",
-   "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-christmas-new-year-spoilers-linda-carter-wed-max-branning-slaters-discovery/",
-   "news": "EastEnders 2026 Christmas and New Year spoilers: Your day-by-day guide"
-  },
-  {
-   "term": "bologna vs palermo",
+   "term": "canisius vs syracuse",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://www.gazzetta.it/scommesse/pronostici/calcio/14-12-2026/pronostico-bologna-palermo-quote-ottavi-finale-coppa-italia-83183.shtml",
-   "news": "Pronostico Bologna-Palermo quote ottavi finale Coppa Italia"
+   "ts": "2026-12-17T00:00:00+00:00",
+   "url": "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-canisius-294410041/",
+   "news": "Where to watch Syracuse vs Canisius"
   },
   {
-   "term": "dunfermline athletic vs greenock morton",
+   "term": "is paul george playing tonight",
+   "geo": "US",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-17T00:00:00+00:00",
+   "url": "https://www.bostonherald.com/2026/12/16/celtics-scratch-starter-shortly-before-wizards-game-with-new-knee-injury/",
+   "news": "Celtics scratch starter shortly before Wizards game with new knee injury"
+  },
+  {
+   "term": "chris hemsworth",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://news.bet365.com/en-gb/article/how-to-watch-dunfermline-v-greenock-morton-live-stream-tv-channel-and-kick-off-time/2026121416064990789",
-   "news": "How to watch Dunfermline v Greenock Morton: Live stream, TV channel and kick-off time"
+   "ts": "2026-12-17T00:00:00+00:00",
+   "url": "https://people.com/chris-hemsworth-son-tristan-12-dresses-up-for-avengers-family-outing-with-dad-and-grandparents-12385094",
+   "news": "Chris Hemsworth’s Son Tristan, 12, Dresses Up for Family Avengers Outing with His Dad and Grandparents"
   },
   {
-   "term": "colchester vs port vale",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://www.bbc.co.uk/sport/football/live/cwvg251m0n99t",
-   "news": "Colchester United vs Port Vale: League Two stats & head-to-head"
-  },
-  {
-   "term": "mauricio pochettino manchester united",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://www.teamtalk.com/manchester-united/pochettino-pushing-man-utd-direction-leipzig-powerhouse-65m-euros-exit-clause-exclusive",
-   "news": "Mauricio Pochettino pushing Man Utd in direction of Leipzig powerhouse with €65m exit clause - Exclusive"
-  },
-  {
-   "term": "killer cougar love me or die",
+   "term": "michael fassbender",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-14T22:30:00+00:00",
-   "url": "https://www.dailystar.co.uk/news/uk-news/dads-chilling-prediction-came-true-37963766",
-   "news": "Dad's chilling prediction came true after abusive older girlfriend stabbed his son in the heart"
+   "ts": "2026-12-16T23:00:00+00:00",
+   "url": "https://movieweb.com/hope-fassbender-sci-fi-action-stream-netflix-december-2026/",
+   "news": "Michael Fassbender's 2026 Instant Cult Classic Sci-Fi Action Thriller Is Already a Hit on Netflix"
   },
   {
-   "term": "emma paton",
+   "term": "julia stiles",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-14T22:50:00+00:00",
-   "url": "https://www.independent.ie/sport/other-sports/darts/my-grandfather-was-a-dempsey-from-wexford-and-my-mum-always-said-i-should-represent-ireland-at-athletics/a/165860907.html",
-   "news": "‘My grandfather was a Dempsey from Wexford and my Mum always said I should represent Ireland at athletics’"
+   "ts": "2026-12-16T23:00:00+00:00",
+   "url": "https://people.com/julia-stiles-and-andy-cohen-team-up-with-botox-cosmetic-for-new-initiative-exclusive-12379681",
+   "news": "Julia Stiles and Andy Cohen Poke Fun at Their Past with the Help of Botox Cosmetic (Exclusive)"
   },
   {
-   "term": "the walking dead: dead city",
+   "term": "hayley atwell",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-14T23:00:00+00:00",
-   "url": "https://deadline.com/2026/12/amc-dan-mcdermott-the-walking-dead-new-shows-interview-1237241789/",
-   "news": "AMC's Dan McDermott Reveals New 'Walking Dead' Series, Talks Strategy"
+   "ts": "2026-12-16T23:20:00+00:00",
+   "url": "https://www.ign.com/articles/rogue-trooper-trailer-duncan-jones-interview",
+   "news": "Rogue Trooper: Exclusive Trailer Debut and Interview With Director Duncan Jones"
   },
   {
-   "term": "austin butler",
+   "term": "jonathan majors",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-14T23:10:00+00:00",
-   "url": "https://www.laineygossip.com/austin-butler-michael-b-jordan-continuing-to-film-miami-vice-85-a-holiday-gift-for-our-eyes/",
-   "news": "Austin Butler and Michael B. Jordan continuing to film Miami Vice '85 is a holiday gift for our eyes"
-  },
-  {
-   "term": "oscar piastri",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-14T23:10:00+00:00",
-   "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-exit-guenther-steiner-2027",
-   "news": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict"
-  },
-  {
-   "term": "doomsday cast",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-15T19:30:00+00:00",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
-   "news": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’"
+   "ts": "2026-12-16T23:20:00+00:00",
+   "url": "https://www.cbr.com/avengers-doomsday-kevin-feige-kang-return-mcu/",
+   "news": "Marvel Boss Kevin Feige Teases Kang's MCU Return 4 Days Before Avengers: Doomsday"
   }
  ],
- "updated": "2026-12-15T19:36:48.767217+00:00"
+ "updated": "2026-12-17T00:06:14.795944+00:00"
 }
