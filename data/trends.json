@@ -1,277 +1,277 @@
 {
  "vn": [
   {
-   "term": "mất điện",
+   "term": "thời tiết",
+   "geo": "VN",
+   "traffic": "200000+",
+   "score": 200000,
+   "ts": "2026-12-18T23:20:00+00:00",
+   "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/dot-ret-buot-o-mien-bac-va-mien-trung-keo-dai-den-khi-nao-c46a1820296.html",
+   "news": "Đợt rét buốt ở miền Bắc và miền Trung kéo dài đến khi nào?"
+  },
+  {
+   "term": "chuyển khoản",
+   "geo": "VN",
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-18T22:10:00+00:00",
+   "url": "https://cafef.vn/cong-an-ra-soat-giao-dich-chuyen-khoan-251361490-dong-vao-tai-khoan-ngan-hang-cua-nguoi-phu-nu-o-ca-mau-188261218141551436.chn",
+   "news": "Công an rà soát giao dịch chuyển khoản 251.361.490 đồng vào tài khoản ngân hàng của người phụ nữ ở Cà Mau"
+  },
+  {
+   "term": "xe máy",
    "geo": "VN",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-17T22:40:00+00:00",
-   "url": "https://vietnambiz.vn/lich-cup-dien-vinh-long-ngay-1812-va-1912-nhieu-ap-o-ben-tre-ba-tri-mo-cay-binh-dai-thanh-phu-phu-tuc-giong-trom-cho-lach-phuoc-my-trung-long-chau-tra-on-bi-mat-dien-202612179225048.htm",
-   "news": "Lịch cúp điện Vĩnh Long ngày 18/12 và 19/12 nhiều ấp ở Bến Tre, Ba Tri, Mỏ Cày, Bình Đại, Thạnh Phú, Phú Túc, Giồng Trôm, Chợ Lách, Phước Mỹ Trung, Long Châu, Trà Ôn bị mất điện"
+   "ts": "2026-12-18T22:00:00+00:00",
+   "url": "https://cafef.vn/tat-ca-nguoi-dan-co-o-to-xe-may-tren-ca-nuoc-chu-y-quy-dinh-moi-nhat-co-hieu-luc-tu-15-12-188261215100020227.chn",
+   "news": "Tất cả người dân có ô tô, xe máy trên cả nước chú ý quy định mới nhất có hiệu lực từ 15/12"
   },
   {
-   "term": "nhiệt độ hôm nay",
-   "geo": "VN",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-17T23:10:00+00:00",
-   "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/viet-nam-sap-don-khong-khi-lanh-rat-manh-ha-noi-con-9-do-c46a1820059.html",
-   "news": "Việt Nam sắp đón không khí lạnh rất mạnh, Hà Nội còn 9 độ"
-  },
-  {
-   "term": "ajax vs",
+   "term": "bayern – werder bremen",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-17T23:00:00+00:00",
-   "url": "https://bongdaplus.vn/europa-conference-league/nhan-dinh-bong-da-ajax-vs-getafe-03h00-ngay-18-12-tra-mon-no-7-nam-5318632612.html",
-   "news": "Nhận định bóng đá Ajax vs Getafe, 03h00 ngày 18/12: Trả món nợ 7 năm"
+   "ts": "2026-12-18T19:50:00+00:00",
+   "url": "https://www.bild.de/sport/fussball/fc-bayern-trotz-sieg-gegen-werder-bremen-3-mal-note-5-fuer-die-kompany-stars-6b25861627544939c2f0ecdf",
+   "news": "FC Bayern: Trotz Sieg gegen Werder Bremen: 3 Mal Note 5 für die Kompany-Stars"
   },
   {
-   "term": "giá cà phê hôm nay",
+   "term": "gabriel jesus",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://laodong.vn/kinh-doanh/nong-san-hom-nay-1612-gia-ca-phe-dieu-chinh-tang-ho-tieu-rot-gia-1817994.ldo",
-   "news": "Nông sản hôm nay 16.12: Giá cà phê điều chỉnh tăng, hồ tiêu rớt giá"
+   "ts": "2026-12-18T23:10:00+00:00",
+   "url": "https://znews.vn/chan-sut-bi-arsenal-ruong-bo-khien-barca-kinh-ngac-post1704064.html",
+   "news": "Chân sút bị Arsenal ruồng bỏ khiến Barca kinh ngạc"
   },
   {
-   "term": "tàu chở dầu",
+   "term": "날씨",
+   "geo": "VN",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-18T23:30:00+00:00",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900336",
+   "news": "[날씨] 전국 흐리고 기온 '뚝'…강풍에 체감은 영하권"
+  },
+  {
+   "term": "cristiano ronaldo",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-17T22:40:00+00:00",
-   "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-18-12-the-gioi-tang-dau-22-000-dong-lit-2586336.html",
-   "news": "Giá xăng dầu hôm nay 18/12: Thế giới tăng, dầu diesel về 22.000 đồng/lít"
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.24h.com.vn/bong-da/ronaldo-mai-san-ban-thu-1000-bo-quen-gioi-han-ung-xu-c48a1820231.html",
+   "news": "Ronaldo mải săn bàn thứ 1.000, bỏ quên giới hạn ứng xử"
   },
   {
-   "term": "máy bay",
-   "geo": "VN",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://vnexpress.net/boeing-777x-tau-bay-tu-gap-canh-khien-sun-phuquoc-aiways-chi-dam-5157061.html",
-   "news": "Boeing 777X - tàu bay tự gập cánh khiến Sun PhuQuoc Aiways chi đậm"
-  },
-  {
-   "term": "benfica",
+   "term": "vtv1",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-17T22:50:00+00:00",
-   "url": "https://sapo.pt/artigo/muro-verde-e-amarelo-sem-defesa-para-pesos-pesados-encarnados-as-notas-do-tondela-6b2471945c76fca25feba026",
-   "news": "Muro verde e amarelo sem defesa para pesos pesados encarnados: as notas do Tondela"
+   "ts": "2026-12-18T22:50:00+00:00",
+   "url": "https://doanhnghiepkinhtexanh.vn/lich-phat-song-vtv1-moi-nhat-hom-nay-18122026-a57712.html",
+   "news": "Lịch phát sóng VTV1 mới nhất hôm nay 18/12/2026"
   },
   {
-   "term": "quảng trị",
+   "term": "xshg",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-17T23:00:00+00:00",
-   "url": "https://cafef.vn/hon-3-thang-nua-nha-ga-hon-1750-ty-dong-tai-san-bay-thuoc-tinh-hep-nhat-viet-nam-du-kien-hoan-thanh-phuc-vu-3-trieu-khach-nam-188261216200128718.chn",
-   "news": "Hơn 3 tháng nữa, nhà ga hơn 1.750 tỷ đồng tại sân bay thuộc tỉnh hẹp nhất Việt Nam dự kiến hoàn thành, phục vụ 3 triệu khách/năm"
+   "ts": "2026-12-18T23:00:00+00:00",
+   "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-tphcm-ngay-1412-1816969.ldo",
+   "news": "Kết quả xổ số TPHCM ngày 14.12"
   },
   {
-   "term": "18 tháng 12",
+   "term": "phạm nhật vượng",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-17T23:10:00+00:00",
-   "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-18-12-than-thu-thai-tuat-nhieu-tin-vui-c64a1820069.html",
-   "news": "Tử vi 12 con giáp hôm nay 18/12: Thân thư thái, Tuất nhiều tin vui"
-  },
-  {
-   "term": "andriy lunin",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-17T23:40:00+00:00",
-   "url": "https://www.lanacion.com.ar/deportes/futbol/real-madrid-paso-sin-sobresaltos-en-la-copa-del-rey-ganaba-facil-pero-su-arquero-se-hizo-un-nid17122026/",
-   "news": "Real Madrid pasó sin sobresaltos en la Copa del Rey: ganaba fácil, pero su arquero se hizo un desafortunado gol en contra"
+   "ts": "2026-12-18T23:10:00+00:00",
+   "url": "https://vnexpress.net/vingroup-muon-lam-du-an-hon-18-000-ty-dong-tai-xa-dao-duy-nhat-ha-noi-5157710.html",
+   "news": "Vingroup muốn làm dự án hơn 18.000 tỷ đồng tại xã đảo duy nhất Hà Nội"
   }
  ],
  "world": [
   {
-   "term": "penn state volleyball",
+   "term": "jazz vs celtics",
    "geo": "US",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026",
-   "news": "Women's volleyball semis, finals: Top storylines and players"
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-continue-road-trip-against-boston-celtics",
+   "news": "Preview: Utah Jazz Continue Road Trip Against Boston Celtics"
   },
   {
-   "term": "veterans act",
+   "term": "cavaliers vs pistons",
+   "geo": "US",
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.fearthesword.com/cavs-injury-report/55625/cavs-at-pistons-preview-how-to-watch-odds-and-injury-report",
+   "news": "Cavs at Pistons: Preview, how to watch, odds, and injury report"
+  },
+  {
+   "term": "magic vs nets",
    "geo": "US",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-17T23:40:00+00:00",
-   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-   "news": "Congress Clears Veterans Bill After Bitter Funding Fight"
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-brooklyn-nets-prediction-odds-6019943/",
+   "news": "Orlando Magic vs Brooklyn Nets Prediction, Picks & Odds | NBA Friday"
   },
   {
-   "term": "fda new weight loss medication",
+   "term": "canadiens vs sabres",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-17T23:30:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-   "news": "FDA approves Novo's next-generation obesity injection, Glemway"
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-18-2026",
+   "news": "NHL On Tap: Dahlin eyes point in fifth straight for Sabres vs. Canadiens"
   },
   {
-   "term": "maple leafs vs devils",
-   "geo": "US",
+   "term": "isobella perrie sullivan",
+   "geo": "GB",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-17T23:40:00+00:00",
-   "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-   "news": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games"
+   "ts": "2026-12-18T23:50:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq0747n8ypnpo",
+   "news": "Isobella Perrie Sullivan: Law student charged with being member of IRA"
+  },
+  {
+   "term": "coronation street",
+   "geo": "GB",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-18T23:50:00+00:00",
+   "url": "https://www.dailystar.co.uk/showbiz/coronation-streets-samia-longchambon-44-37992037",
+   "news": "Coronation Street's Samia Longchambon, 44, flaunts ageless figure in cheeky mini skirt"
+  },
+  {
+   "term": "warriors - raptors",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-18T23:20:00+00:00",
+   "url": "https://sports.yahoo.com/nba/articles/golden-state-blues-raptors-play-130000793.html",
+   "news": "Golden State Blues: The Raptors play their first game since the Kawhi Leonard news"
+  },
+  {
+   "term": "knicks - wizards",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-18T23:20:00+00:00",
+   "url": "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
+   "news": "New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday"
+  },
+  {
+   "term": "chip lindsey",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-18T23:20:00+00:00",
+   "url": "https://sports.yahoo.com/college-football/articles/missouri-football-needs-oc-chip-233759000.html",
+   "news": "Missouri football needs new OC after Chip Lindsey hired as new ULM HC"
+  },
+  {
+   "term": "harrison ford",
+   "geo": "GB",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-18T23:30:00+00:00",
+   "url": "https://www.imdb.com/news/ni66157628/?ref_=ttnw_art_perm",
+   "news": "Harrison Ford’s signed Raiders contract sells for nearly $25,000"
+  },
+  {
+   "term": "cfb games today",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+   "news": "2026 College Football Playoff and bowl game schedule: When and where to watch"
+  },
+  {
+   "term": "pingree",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-18T23:50:00+00:00",
+   "url": "https://www.pressherald.com/2026/12/17/pingree-nominee-would-be-1st-woman-to-lead-mdot/",
+   "news": "Pingree nominee would be 1st woman to lead MDOT"
+  },
+  {
+   "term": "raptors vs warriors",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-18T23:30:00+00:00",
+   "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-toronto-raptors-prediction-odds-6019941/",
+   "news": "Golden State Warriors vs Toronto Raptors Prediction, Picks & Odds | NBA Friday"
   },
   {
    "term": "sentry",
    "geo": "GB",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-17T23:20:00+00:00",
-   "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-   "news": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him"
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans",
+   "news": "‘Avengers: Doomsday’ Is Apocalyptic—Just Not the Way Marvel Intended"
   },
   {
-   "term": "playstation plus",
+   "term": "you can see everything where to watch",
    "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://www.polygon.com/playstation-plus-mass-effect-legendary-edition-bioware-december-2026/",
-   "news": "PlayStation Plus Officially Adds 10/10 Space RPG Masterpiece for Free"
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-18T23:50:00+00:00",
+   "url": "https://nextbestpicture.com/the-2026-austin-film-critics-association-afca-winners/",
+   "news": "The 2026 Austin Film Critics Association (AFCA) Winners"
   },
   {
-   "term": "david muir",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://abcnews.com/US/made-america-david-muir-visits-red-wing-shoe/story?id=138855279",
-   "news": "Made in America: David Muir visits Red Wing shoe company"
-  },
-  {
-   "term": "freida pinto",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://www.seattletimes.com/entertainment/tv/unaccustomed-earth-review-netflix-series-lacks-source-materials-impact/",
-   "news": "‘Unaccustomed Earth’ review: Netflix series lacks source material’s impact"
-  },
-  {
-   "term": "ladd mcconkey",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-15-ladd-mcconkey-vs-mike-evans",
-   "news": "Fantasy Football Week 15 Start 'Em, Sit 'Em: Ladd McConkey vs. Mike Evans"
-  },
-  {
-   "term": "vanessa kirby",
+   "term": "jason momoa",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-17T23:20:00+00:00",
-   "url": "https://abc.com/video/156fb21a-4272-4890-8f9f-1cfc50f0a1e1/playlist/PL5523099034",
-   "news": "Vanessa Kirby on Being Pregnant While Filming Avengers: Doomsday and Robert Downey Jr's Star Ceremony"
+   "ts": "2026-12-18T23:50:00+00:00",
+   "url": "https://www.gq.com/story/jason-momoa-carhartt-birkin-bag",
+   "news": "Where Did Jason Momoa Get a Carhartt Birkin?"
   },
   {
-   "term": "fallon sherrock",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-17T23:20:00+00:00",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo",
-   "news": "Sherrock had £36 in 'normal' account and £501,000 in another"
-  },
-  {
-   "term": "leonardo dicaprio",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-17T23:30:00+00:00",
-   "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo",
-   "news": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94"
-  },
-  {
-   "term": "chloe chicoine",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://www.courier-journal.com/story/sports/college/louisville/2026/12/17/louisville-volleyball-investment-athletics-director-josh-heird-uofl-cardinals/93133441007/",
-   "news": "Louisville invested in volleyball, and the Cardinals are paying it off | Exclusive"
-  },
-  {
-   "term": "boeing long haul aircraft performance",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://simpleflying.com/boeing-long-range-underdog-performance-bease-3100-gallon-hourly-gas-guzzler-airlines/",
-   "news": "Boeing's Long-Range Underdog Is A \"Performance Beast,\" But A 3,100-Gallon-Hourly Gas Guzzler For Airlines"
-  },
-  {
-   "term": "76ers vs mavericks",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://fadeawayworld.net/nba/philadelphia-76ers/cooper-flagg-poses-another-threat-to-76ers-on-a-four-game-losing-streak-injury-report-x-factors-and-prediction",
-   "news": "Cooper Flagg Poses Another Threat To 76ers On A Four-Game Losing Streak: Injury Report, X-Factors, And Prediction"
-  },
-  {
-   "term": "doomsday box office",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-17T23:50:00+00:00",
-   "url": "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article",
-   "news": "‘Avengers: Doomsday’ posts $101.3m international opening day box office led by China, UK record"
-  },
-  {
-   "term": "peter wright",
+   "term": "denis villeneuve",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-17T23:10:00+00:00",
-   "url": "https://www.skysports.com/darts/news/13622251/peter-wright-ready-to-prove-doubters-wrong-vs-henry-coates-at-world-darts-championship-i-will-win-a-third-world-title",
-   "news": "Peter Wright ready to prove doubters wrong vs Henry Coates at World Darts Championship: 'I will win a third world title'"
+   "ts": "2026-12-18T23:30:00+00:00",
+   "url": "https://uk.news.yahoo.com/anya-taylor-joy-pitched-famous-222807410.html",
+   "news": "Anya Taylor-Joy Pitched a Famous ‘Dune’ Scene to Denis Villeneuve — and He Kept It"
   },
   {
-   "term": "simu liu",
+   "term": "narnia",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-17T23:20:00+00:00",
-   "url": "https://ew.com/simu-liu-addresses-anthony-mackie-comment-hating-avengers-doomsday-costar-12389639",
-   "news": "Simu Liu addresses Anthony Mackie’s comment about hating an Avengers: Doomsday costar"
+   "ts": "2026-12-18T23:30:00+00:00",
+   "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+   "news": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?"
   },
   {
-   "term": "bill gates",
+   "term": "andrew scott",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-17T23:20:00+00:00",
-   "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-   "news": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates"
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.theatlantic.com/culture/2026/12/elsinore-andrew-scott-hamlet-analysis/689816/",
+   "news": "A Master Class in Reckoning With Death"
   },
   {
-   "term": "richard glossip",
+   "term": "madison brooks",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-17T23:40:00+00:00",
-   "url": "https://apnews.com/article/richard-glossip-oklahoma-death-row-sentence-82ab1c89f104514bb1d105c4303cadf2",
-   "news": "Oklahoma man who had 3 ‘last meals’ on death row is back in court and hopes to stay free"
+   "ts": "2026-12-18T23:40:00+00:00",
+   "url": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
+   "news": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism"
   }
  ],
- "updated": "2026-12-18T00:06:20.448641+00:00"
+ "updated": "2026-12-19T00:06:39.785978+00:00"
 }
