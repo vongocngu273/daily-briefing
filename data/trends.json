@@ -1,277 +1,277 @@
 {
  "vn": [
   {
-   "term": "thời tiết",
+   "term": "so xo",
    "geo": "VN",
-   "traffic": "200000+",
-   "score": 200000,
-   "ts": "2026-12-18T23:20:00+00:00",
-   "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/dot-ret-buot-o-mien-bac-va-mien-trung-keo-dai-den-khi-nao-c46a1820296.html",
-   "news": "Đợt rét buốt ở miền Bắc và miền Trung kéo dài đến khi nào?"
+   "traffic": "100000+",
+   "score": 100000,
+   "ts": "2026-12-19T23:50:00+00:00",
+   "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-binh-thuan-hom-nay-1712-1818641.ldo",
+   "news": "Kết quả xổ số Bình Thuận hôm nay 17.12"
   },
   {
-   "term": "chuyển khoản",
-   "geo": "VN",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-12-18T22:10:00+00:00",
-   "url": "https://cafef.vn/cong-an-ra-soat-giao-dich-chuyen-khoan-251361490-dong-vao-tai-khoan-ngan-hang-cua-nguoi-phu-nu-o-ca-mau-188261218141551436.chn",
-   "news": "Công an rà soát giao dịch chuyển khoản 251.361.490 đồng vào tài khoản ngân hàng của người phụ nữ ở Cà Mau"
-  },
-  {
-   "term": "xe máy",
+   "term": "câu lạc bộ bóng đá manchester united",
    "geo": "VN",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-18T22:00:00+00:00",
-   "url": "https://cafef.vn/tat-ca-nguoi-dan-co-o-to-xe-may-tren-ca-nuoc-chu-y-quy-dinh-moi-nhat-co-hieu-luc-tu-15-12-188261215100020227.chn",
-   "news": "Tất cả người dân có ô tô, xe máy trên cả nước chú ý quy định mới nhất có hiệu lực từ 15/12"
+   "ts": "2026-12-19T23:00:00+00:00",
+   "url": "https://bongda.com.vn/ayden-heaven-co-quyet-dinh-sau-cuoc-noi-chuyen-voi-pochettino-d859482.html",
+   "news": "Ayden Heaven có quyết định sau cuộc nói chuyện với Pochettino"
   },
   {
-   "term": "bayern – werder bremen",
+   "term": "weather",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-18T19:50:00+00:00",
-   "url": "https://www.bild.de/sport/fussball/fc-bayern-trotz-sieg-gegen-werder-bremen-3-mal-note-5-fuer-die-kompany-stars-6b25861627544939c2f0ecdf",
-   "news": "FC Bayern: Trotz Sieg gegen Werder Bremen: 3 Mal Note 5 für die Kompany-Stars"
-  },
-  {
-   "term": "gabriel jesus",
-   "geo": "VN",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-18T23:10:00+00:00",
-   "url": "https://znews.vn/chan-sut-bi-arsenal-ruong-bo-khien-barca-kinh-ngac-post1704064.html",
-   "news": "Chân sút bị Arsenal ruồng bỏ khiến Barca kinh ngạc"
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://www.yahoo.com/news/weather-news/article/a-massive-storm-is-due-to-hit-the-eastern-us-on-biggest-christmas-travel-day-215409090.html",
+   "news": "A massive storm is due to hit the eastern U.S. on biggest Christmas travel day"
   },
   {
    "term": "날씨",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-18T23:30:00+00:00",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900336",
-   "news": "[날씨] 전국 흐리고 기온 '뚝'…강풍에 체감은 영하권"
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://ko.laodong.vn/video/du-bao-khu-vuc-ret-dam-ret-hai-co-mua-lon-do-khong-khi-lanh-manh-1819377.ldo",
+   "news": "강추위, 혹한 지역 예보, 강한 찬 공기로 인한 폭우"
   },
   {
-   "term": "cristiano ronaldo",
+   "term": "câu lạc bộ bóng đá al-nassr",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.24h.com.vn/bong-da/ronaldo-mai-san-ban-thu-1000-bo-quen-gioi-han-ung-xu-c48a1820231.html",
-   "news": "Ronaldo mải săn bàn thứ 1.000, bỏ quên giới hạn ứng xử"
+   "ts": "2026-12-19T23:20:00+00:00",
+   "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-fayha-al-nassr-kich-tinh-3-ban-saudi-pro-league-c48a1819819.html",
+   "news": "Video bóng đá Al Fayha - Al Nassr: Ronaldo chói sáng (Saudi Pro League)"
   },
   {
-   "term": "vtv1",
+   "term": "24h bong da",
+   "geo": "VN",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://vnexpress.net/shearer-du-doan-man-utd-co-the-som-sa-thai-pochettino-5157818.html",
+   "news": "Shearer dự đoán Man Utd có thể sớm sa thải Pochettino"
+  },
+  {
+   "term": "ukraina",
+   "geo": "VN",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-19T23:40:00+00:00",
+   "url": "https://dantri.com.vn/the-gioi/lanh-dao-eu-sat-canh-cung-ukraine-thuc-day-tien-trinh-kiev-gia-nhap-20261217093652364.htm",
+   "news": "Lãnh đạo EU sát cánh cùng Ukraine, thúc đẩy tiến trình Kiev gia nhập"
+  },
+  {
+   "term": "tăng trưởng kinh tế",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-18T22:50:00+00:00",
-   "url": "https://doanhnghiepkinhtexanh.vn/lich-phat-song-vtv1-moi-nhat-hom-nay-18122026-a57712.html",
-   "news": "Lịch phát sóng VTV1 mới nhất hôm nay 18/12/2026"
+   "ts": "2026-12-19T23:20:00+00:00",
+   "url": "https://laodong.vn/kinh-doanh/du-bao-tang-truong-gdp-viet-nam-nam-2026-1819707.ldo",
+   "news": "Dự báo tăng trưởng GDP Việt Nam năm 2026"
   },
   {
-   "term": "xshg",
+   "term": "đại tướng quân đội nhân dân việt nam",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-18T23:00:00+00:00",
-   "url": "https://laodong.vn/ldt/tin-tuc/ket-qua-xo-so-tphcm-ngay-1412-1816969.ldo",
-   "news": "Kết quả xổ số TPHCM ngày 14.12"
+   "ts": "2026-12-19T23:20:00+00:00",
+   "url": "",
+   "news": ""
   },
   {
-   "term": "phạm nhật vượng",
+   "term": "windy",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-18T23:10:00+00:00",
-   "url": "https://vnexpress.net/vingroup-muon-lam-du-an-hon-18-000-ty-dong-tai-xa-dao-duy-nhat-ha-noi-5157710.html",
-   "news": "Vingroup muốn làm dự án hơn 18.000 tỷ đồng tại xã đảo duy nhất Hà Nội"
+   "ts": "2026-12-19T23:50:00+00:00",
+   "url": "https://www.axios.com/local/denver/2026/12/17/colorado-snow-storm-holiday-travel",
+   "news": "Colorado snowstorm could complicate Christmas travel"
   }
  ],
  "world": [
   {
-   "term": "jazz vs celtics",
+   "term": "texas tech vs miami fl",
+   "geo": "US",
+   "traffic": "50000+",
+   "score": 50000,
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia",
+   "news": "CFP First Round Preview: No. 10 Texas Tech at No. 7 Miami"
+  },
+  {
+   "term": "national lottery results",
+   "geo": "GB",
+   "traffic": "10000+",
+   "score": 10000,
+   "ts": "2026-12-19T23:50:00+00:00",
+   "url": "https://www.independent.co.uk/bulletin/news/national-lottery-results-winning-numbers-saturday-19-december-b3105777.html",
+   "news": "National Lottery results: Winning Lotto and Thunderball numbers for Saturday 19 December"
+  },
+  {
+   "term": "supreme court of the united states",
    "geo": "US",
    "traffic": "5000+",
    "score": 5000,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.nba.com/jazz/news/preview-utah-jazz-continue-road-trip-against-boston-celtics",
-   "news": "Preview: Utah Jazz Continue Road Trip Against Boston Celtics"
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+   "news": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry"
   },
   {
-   "term": "cavaliers vs pistons",
-   "geo": "US",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.fearthesword.com/cavs-injury-report/55625/cavs-at-pistons-preview-how-to-watch-odds-and-injury-report",
-   "news": "Cavs at Pistons: Preview, how to watch, odds, and injury report"
+   "term": "prince",
+   "geo": "GB",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-19T23:10:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+   "news": "Sydney to host William's environmental Earthshot Prize in 2027"
   },
   {
-   "term": "magic vs nets",
+   "term": "arkansas vs arizona",
    "geo": "US",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-brooklyn-nets-prediction-odds-6019943/",
-   "news": "Orlando Magic vs Brooklyn Nets Prediction, Picks & Odds | NBA Friday"
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://www.azdesertswarm.com/basketball/87253/arizona-wildcats-mens-basketball-arkansas-razorbacks-fan-discussion-game-chat-2026",
+   "news": "Arizona men’s basketball vs. Arkansas fan discussion"
   },
   {
-   "term": "canadiens vs sabres",
+   "term": "cooper kupp",
    "geo": "US",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-18-2026",
-   "news": "NHL On Tap: Dahlin eyes point in fifth straight for Sabres vs. Canadiens"
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
+   "news": "Sizing up Jaxon Smith-Njigba: Best WR season in NFL history? Receiving record?"
   },
   {
-   "term": "isobella perrie sullivan",
-   "geo": "GB",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-18T23:50:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq0747n8ypnpo",
-   "news": "Isobella Perrie Sullivan: Law student charged with being member of IRA"
-  },
-  {
-   "term": "coronation street",
+   "term": "dune 3 cast",
    "geo": "GB",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-18T23:50:00+00:00",
-   "url": "https://www.dailystar.co.uk/showbiz/coronation-streets-samia-longchambon-44-37992037",
-   "news": "Coronation Street's Samia Longchambon, 44, flaunts ageless figure in cheeky mini skirt"
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "news": "Review: With Dune Part III , we have a sci-fi trilogy for the ages"
   },
   {
-   "term": "warriors - raptors",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-18T23:20:00+00:00",
-   "url": "https://sports.yahoo.com/nba/articles/golden-state-blues-raptors-play-130000793.html",
-   "news": "Golden State Blues: The Raptors play their first game since the Kawhi Leonard news"
-  },
-  {
-   "term": "knicks - wizards",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-18T23:20:00+00:00",
-   "url": "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-washington-wizards-prediction-odds-6019978/",
-   "news": "New York Knicks vs Washington Wizards Prediction, Picks & Odds | NBA Friday"
-  },
-  {
-   "term": "chip lindsey",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-18T23:20:00+00:00",
-   "url": "https://sports.yahoo.com/college-football/articles/missouri-football-needs-oc-chip-233759000.html",
-   "news": "Missouri football needs new OC after Chip Lindsey hired as new ULM HC"
-  },
-  {
-   "term": "harrison ford",
+   "term": "seahawks",
    "geo": "GB",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-18T23:30:00+00:00",
-   "url": "https://www.imdb.com/news/ni66157628/?ref_=ttnw_art_perm",
-   "news": "Harrison Ford’s signed Raiders contract sells for nearly $25,000"
+   "ts": "2026-12-19T23:00:00+00:00",
+   "url": "https://www.bleedinggreennation.com/philadelphia-eagles-discussion/194199/eagles-vs-seahawks-live-chat",
+   "news": "Eagles vs. Seahawks live chat"
   },
   {
-   "term": "cfb games today",
+   "term": "chris evans",
+   "geo": "GB",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-19T23:00:00+00:00",
+   "url": "https://www.mensjournal.com/news/chris-evans-wife-who-is-alba-baptista-the-actress-married-to-the-avengers-doomsday-star",
+   "news": "Chris Evans Wife: Who Is Alba Baptista, the Actress Married to the 'Avengers: Doomsday' Star?"
+  },
+  {
+   "term": "nascar",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
-   "news": "2026 College Football Playoff and bowl game schedule: When and where to watch"
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://www.nascar.com/news-media/2026/12/19/cup-series-23xi-racing-retool-for-2027-season/",
+   "news": "23XI Racing retools ahead of 2027 season: ‘We needed to continue to get better’"
   },
   {
-   "term": "pingree",
+   "term": "xavier vs marquette",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-18T23:50:00+00:00",
-   "url": "https://www.pressherald.com/2026/12/17/pingree-nominee-would-be-1st-woman-to-lead-mdot/",
-   "news": "Pingree nominee would be 1st woman to lead MDOT"
+   "ts": "2026-12-19T23:40:00+00:00",
+   "url": "https://www.anonymouseagle.com/marquette-mens-basketball/41672/golden-eagles-big-east-game-preview-xavier-musketeers-nwoko-borovicanin",
+   "news": "Marquette Men’s Basketball Big East Preview Primer: vs Xavier"
   },
   {
-   "term": "raptors vs warriors",
+   "term": "ridley scott",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-19T23:40:00+00:00",
+   "url": "https://screenrant.com/man-in-the-high-castle-ridley-scott-perfect-sci-fi-series/",
+   "news": "All 40 Episodes Of Ridley Scott's 10/10 Sci-Fi Series Are Perfect From Start To Finish"
+  },
+  {
+   "term": "aj epenesa",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-19T23:50:00+00:00",
+   "url": "https://www.prideofdetroit.com/detroit-lions-news/185857/detroit-lions-elevate-2-from-practice-squad-make-ol-swap",
+   "news": "Detroit Lions elevate 2 from practice squad, make OL swap"
+  },
+  {
+   "term": "meghan, duchess of sussex",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-19T23:50:00+00:00",
+   "url": "https://people.com/meghan-markle-prince-harry-return-california-prince-archie-princess-lilibet-christmas-12392539",
+   "news": "Meghan Markle and Prince Harry Are Back in California with Archie and Lilibet for Christmas"
+  },
+  {
+   "term": "hornets vs trail blazers",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-18T23:30:00+00:00",
-   "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-toronto-raptors-prediction-odds-6019941/",
-   "news": "Golden State Warriors vs Toronto Raptors Prediction, Picks & Odds | NBA Friday"
+   "ts": "2026-12-19T23:10:00+00:00",
+   "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-charlotte-hornets-prediction-odds-6019939/",
+   "news": "Portland Trail Blazers vs Charlotte Hornets Prediction, Picks & Odds | NBA Saturday"
   },
   {
-   "term": "sentry",
+   "term": "free weekend games december 2026",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans",
-   "news": "‘Avengers: Doomsday’ Is Apocalyptic—Just Not the Way Marvel Intended"
+   "ts": "2026-12-19T23:10:00+00:00",
+   "url": "https://www.t3.com/tech/gaming/all-xbox-owners-get-six-free-games-to-play-no-xbox-game-pass-required-but-be-quick-they-wont-be-there-forever",
+   "news": "All Xbox owners get six free games to play, no Xbox Game Pass required – but be quick, they won't be there forever"
   },
   {
-   "term": "you can see everything where to watch",
+   "term": "avengers secret wars cast",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-19T23:10:00+00:00",
+   "url": "https://www.forbes.com/sites/paultassi/2026/12/19/why-ant-man-and-possibly-thor-dont-really-die-in-avengers-doomsday/",
+   "news": "Why Ant-Man And Possibly Thor Don’t Really Die In ‘Avengers: Doomsday’"
+  },
+  {
+   "term": "john higgins",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-19T23:10:00+00:00",
+   "url": "https://www.tntsports.co.uk/snooker/betvictor-scottish-open/2026/scottish-open-live-zhou-yuelong-and-pang-junxu-meet-in-first-semi-final-john-higgins-takes-on-wu-yize-later_lci50032576/liveevent.shtml",
+   "news": "Scottish Open LIVE - Zhou Yuelong and Pang Junxu meet in first semi-final; John Higgins takes on Wu Yize later"
+  },
+  {
+   "term": "serbia explosion russia",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-19T23:30:00+00:00",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "news": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+  },
+  {
+   "term": "coby white",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-18T23:50:00+00:00",
-   "url": "https://nextbestpicture.com/the-2026-austin-film-critics-association-afca-winners/",
-   "news": "The 2026 Austin Film Critics Association (AFCA) Winners"
-  },
-  {
-   "term": "jason momoa",
-   "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-18T23:50:00+00:00",
-   "url": "https://www.gq.com/story/jason-momoa-carhartt-birkin-bag",
-   "news": "Where Did Jason Momoa Get a Carhartt Birkin?"
-  },
-  {
-   "term": "denis villeneuve",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-18T23:30:00+00:00",
-   "url": "https://uk.news.yahoo.com/anya-taylor-joy-pitched-famous-222807410.html",
-   "news": "Anya Taylor-Joy Pitched a Famous ‘Dune’ Scene to Denis Villeneuve — and He Kept It"
-  },
-  {
-   "term": "narnia",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-18T23:30:00+00:00",
-   "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
-   "news": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?"
-  },
-  {
-   "term": "andrew scott",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.theatlantic.com/culture/2026/12/elsinore-andrew-scott-hamlet-analysis/689816/",
-   "news": "A Master Class in Reckoning With Death"
-  },
-  {
-   "term": "madison brooks",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-18T23:40:00+00:00",
-   "url": "https://www.foxnews.com/us/man-acquitted-late-lsu-student-alleged-rape-found-guilty-video-voyeurism",
-   "news": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism"
+   "ts": "2026-12-19T23:40:00+00:00",
+   "url": "https://sports.yahoo.com/nba/articles/nba-guard-turned-local-arena-174500549.html",
+   "news": "This NBA Guard Turned a Local Arena Into a Holiday Shopping Spree for Families"
   }
  ],
- "updated": "2026-12-19T00:06:39.785978+00:00"
+ "updated": "2026-12-20T00:06:32.500621+00:00"
 }
