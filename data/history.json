@@ -1,126 +1,6 @@
 {
  "items": [
   {
-   "hash": "5160fb510916a61592e6",
-   "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "6860711459d2f18f3fd7",
-   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "a767b0dbef2a4836d42d",
-   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "bc332c063db37e721c93",
-   "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "e1aef051de0a28d08d8d",
-   "title": "Tổng Bí thư, Chủ tịch nước chứng kiến Lễ trao các văn kiện hợp tác và hợp đồng thương mại Việt Nam-Hoa Kỳ",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "b55a7159ae9c2ba174ec",
-   "title": "Tin tức sáng 14-12: Từ 1-7-2027, thông báo trên VNeID có giá trị pháp lý như thông báo bằng văn bản giấy",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "e2bc516b70f2433dd9a2",
-   "title": "Meta dùng AI nhìn ảnh chụp não để dựng lại đoạn phim người đó đang xem, có cả tiếng và lời thoại",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "11d0ffad5d5c2b757041",
-   "title": "Google Play sắp mặc định xác minh mua bằng vân tay, khuôn mặt: vân tay của con cũng duyệt được",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "ab6b3134f3e52b38ac45",
-   "title": "iOS 28 Rumored to Revamp iPhone's Multitasking System",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "c98898739b3ef646c401",
-   "title": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "d99d06669f1799bcc127",
-   "title": "Bệnh viện Từ Dũ chữa bệnh cho hơn 800 thai nhi trong một thập niên",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "0b8f52ecdbe4216cefef",
-   "title": "Nguy cơ 'mất Tết' vì làm đẹp cấp tốc giá rẻ",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "d90149ac7b1e6f1a0754",
-   "title": "Trung Quốc: Động đất mạnh 5,8 làm rung chuyển tỉnh Cam Túc",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "64c8c98ff33895a555ea",
-   "title": "Thời tiết ngày 14/12: Không khí lạnh tăng cường gây mưa rét ở Đông Bắc Bộ",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "f1822dd4255e8eefac9f",
-   "title": "Startup có thể kết nối với nhà đầu tư qua nền tảng dữ liệu chung",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "d066c492cef064760a1e",
-   "title": "Samsung xem xét đầu tư 300 tỷ won vào doanh nghiệp thiết kế chip AI",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "96e569ac072a67aae900",
-   "title": "Kết quả vòng 11 V-League: Nam Định 'giải mã' hiện tượng SLNA, CAHN áp sát ngôi đầu",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "3f59ad288791323cbae9",
-   "title": "Arsenal hơn Man City 6 điểm, chiếm lợi thế lớn trong cuộc đua vô địch",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "1226166f72c179e9ca69",
-   "title": "Man Utd thua đội bét bảng Ngoại hạng Anh",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "de2fab9bb5a34fe11a6a",
-   "title": "Vinicius lập siêu phẩm trong trận thắng năm sao của Real",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "af2c0d563907c3d6dcc2",
-   "title": "Việt Nam 7 lần được vinh danh Điểm đến Di sản hàng đầu thế giới",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "23289a89485ce1a35fa8",
-   "title": "V-Culture Index: Thước đo sự phát triển văn hóa Việt Nam",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "48061e507ab277edb453",
-   "title": "Công bố sáng kiến Bản đồ phở toàn cầu; Ngày của Phở 2026 đón gần 150.000 lượt khách, hẹn gặp năm sau",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
-   "hash": "1d42d7736761cd620e61",
-   "title": "Bảy tuyến phố Hà Nội được xén vỉa hè để giảm ùn tắc",
-   "ts": "2026-12-14T00:06:09+00:00"
-  },
-  {
    "hash": "7e08ee8b56ce2d833311",
    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
    "ts": "2026-12-15T00:06:23+00:00"
@@ -1134,6 +1014,146 @@
    "hash": "6c55ef9773b6cf60a430",
    "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm dự chương trình Cầu truyền hình chính luận nghệ thuật đặc biệt “Niềm tin thắng lợi”",
    "ts": "2026-12-20T00:06:32+00:00"
+  },
+  {
+   "hash": "1625da157ffe95f221ef",
+   "title": "Nổ súng giữa cuộc tuần hành của 200.000 người ủng hộ Hezbollah",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "7efb77e99fabfe65ecf3",
+   "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "6f734331cd6458bfb407",
+   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "bf08d0743857e022fdfe",
+   "title": "Tổng thống Brazil Lula da Silva thay Bộ trưởng Ngoại giao",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "1ce8513cbce1e8d338f2",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "c7628b30842ff003a9a3",
+   "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "893623d239c9022a28ef",
+   "title": "Trung Quốc luôn coi trọng cao độ quan hệ với Việt Nam",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "c009e56891e5c63fbe71",
+   "title": "Phú Quốc - địa điểm tổ chức Tuần lễ Cấp cao APEC 2027",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "7c2802bacb7b12a91cb1",
+   "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "cbbbdea491beca031d75",
+   "title": "Lập Quỹ nhà ở cho người chưa đủ tiền mua nhà",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "0a757c66d852e54dec31",
+   "title": "OpenAI đã giải xong giả thuyết Birch và Swinnerton-Dyer, bài toán thiên niên kỷ tồn tại hơn 60 năm",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "993e6d97a589d915e732",
+   "title": "Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "ec5df69fa7cc5602da15",
+   "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "187cacd49841519618cf",
+   "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "19434fa164c212d89a67",
+   "title": "Faster transfusions could save thousands of crash victims. Drones and refrigerated cars are helping",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "8342c3797ab7d8801768",
+   "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "e1a3e5e7a82096b99fbf",
+   "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "7aee51e4ad41688f0e04",
+   "title": "Thời tiết hôm nay 21-12: Miền Bắc rét sâu dưới 5 độ C, miền Nam giảm nóng",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "e84cdb8ea07b9c8983fe",
+   "title": "Canada: Tấn công mạng nhằm vào chính quyền địa phương, 350.000 người bị ảnh hưởng",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "3d1405df531159799f2e",
+   "title": "Viettel xây trung tâm dữ liệu tại Campuchia",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "2865fad85f5cdce178cc",
+   "title": "Thụy Sĩ: Tin tặc đánh cắp dữ liệu cá nhân của lực lượng thực thi pháp luật",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "33381f14fd2052614125",
+   "title": "AI tìm ra thuật toán có tiềm năng phá mã Bitcoin",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "b83316dd03140a3aeac1",
+   "title": "Việt Nam là đội tuyển Đông Nam Á thăng tiến mạnh nhất năm 2026 trong bảng xếp hạng FIFA",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "6f15f15add21f2c7e377",
+   "title": "Arsenal đẩy Man Utd xuống bét bảng Ngoại hạng Anh",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "520b68b03def8531f71e",
+   "title": "Cầu thủ gốc Việt 'rực sáng' giúp đội nhà vượt mặt Bayern Munich",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "2153be96d1b612dddf3a",
+   "title": "Thắng đại diện Hàn Quốc, 'thần đồng bóng đá điện tử Việt Nam' lên ngôi vô địch",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "cf9c8e53202f055bef83",
+   "title": "Chủ tịch Quốc hội dự khai mạc Festival Hoa Đà Lạt năm 2026",
+   "ts": "2026-12-21T00:06:32+00:00"
+  },
+  {
+   "hash": "dba6c5dd6314f03bf587",
+   "title": "Tìm được người hát sử thi hiếm hoi là nữ",
+   "ts": "2026-12-21T00:06:32+00:00"
   }
  ]
 }
