@@ -1,156 +1,6 @@
 {
  "items": [
   {
-   "hash": "666a3bd575e49fb2df4d",
-   "title": "Pháo binh Israel bắn nhầm chốt LHQ tại Syria, 3 binh sỹ Nepal thiệt mạng",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "6077ea49a69be4e0f894",
-   "title": "Tàu chở dầu bị tấn công ngoài khơi Djibouti, 4 thủy thủ mất tích",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "d4cb6275314e74652f13",
-   "title": "Giá vàng thế giới giảm 90 USD/ounce do đồng USD tăng cao",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "da562cc07f079897f5e0",
-   "title": "TSMC nâng cao công suất sản xuất chip tại Mỹ",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "a0bc7c25b7d392998831",
-   "title": "Thành lập Hội đồng điều phối vùng Thủ đô",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "cc4f28d0636d9e53b5f4",
-   "title": "7 tuyến cao tốc kết nối sân bay Gia Bình",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "348a85602040a8a64e68",
-   "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "bf612b8b7763687cadbd",
-   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "30fb7590585f26e64a71",
-   "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "b788c3858623ef9f9f3d",
-   "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "02552003447f0715d4b2",
-   "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "d752b7e6f33649ba8ec6",
-   "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "10957dfb7a46d232e6ec",
-   "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "05d174351f00a65b6b7d",
-   "title": "UFS 5.0 is named CES Innovation Awards Honoree, Samsung details what makes it so fast",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "7ecf043e6e66437aca69",
-   "title": "Y tế thế giới đạt nhiều dấu mốc tích cực trong năm 2026",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "494774601b82cb6833f6",
-   "title": "Cơ chế 'cải lão hoàn đồng' của sứa bất tử",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "941ed812575772b8b414",
-   "title": "Thời tiết hôm nay 17-12: Miền Bắc rét đậm, miền Nam vẫn nắng nóng",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "86d60cd4cea3f2b09576",
-   "title": "Charting a comeback for one of Scotland's rarest birds",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "99f4568db17c6fef0712",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "b6b2b09a4eaee8289302",
-   "title": "Viettel làm mô hình AI hiểu sâu tiếng Việt",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "76e24bf05c3eeafec238",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "b4b4c2b0b6fc3ba23e49",
-   "title": "Meta ra mắt tính năng an toàn cho thanh thiếu niên sử dụng Instagram và Facebook",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "3d4ae6ae1ef114f0097c",
-   "title": "Việt Nam nhận tin không vui khi FIFA ra quyết định về số đội dự World Cup 2030",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "86c257b62965d7097189",
-   "title": "PSG lần thứ hai liên tiếp vô địch Liên lục địa",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "581b96e75936e3c7b181",
-   "title": "Công an TP HCM chia điểm khi trở lại Thống Nhất",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "99a6a326b868f8b388e3",
-   "title": "Nữ võ sĩ bị nghi ngờ giới tính thắng knock-out sau 2 năm vắng bóng",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "c94522473194867e248e",
-   "title": "Cháy lớn trong Khu du lịch Đại Nam, một người chết",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "cd9ff7e6222223585753",
-   "title": "Chủ tịch Công ty Nhật Nam không lý giải được việc sử dụng gần 5.000 tỷ đồng",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "50c28be126494bf835ae",
-   "title": "Thí điểm trường học xã hội chủ nghĩa trên cả nước từ năm 2027",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
-   "hash": "08846d31a6f52cd80f20",
-   "title": "Cây thông Noel từ hàng nghìn chai truyền dịch, vỏ lon",
-   "ts": "2026-12-17T00:06:14+00:00"
-  },
-  {
    "hash": "41ad406e12762b83ac10",
    "title": "Con gái ông Duterte bị phế truất chức Phó tổng thống Philippines",
    "ts": "2026-12-18T00:06:20+00:00"
@@ -1119,6 +969,176 @@
    "hash": "1fce84574f0a0a51570e",
    "title": "Điều chỉnh lộ trình đổi mới trường chuyên: Bảo đảm quyền lợi học sinh",
    "ts": "2026-12-23T00:06:20+00:00"
+  },
+  {
+   "hash": "d9f751c06bde04e556f6",
+   "title": "Nga tuyên bố ngừng bắn 48 giờ tại Ukraine nhân dịp Giáng sinh",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "2d860a303df9a7d5dd17",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "7cafa23c7d37f2f1b53c",
+   "title": "Liên hợp quốc bổ nhiệm bà Catherine Pollard làm quyền Tổng Thư ký",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "dbb544f1d3e3ff9ea4d7",
+   "title": "Finland shoots down flying object in latest security scare",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "9198185e3f818307348f",
+   "title": "Mỹ-Trung Quốc gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "5f1d78fe3019c02b139c",
+   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "67c0eaebdb46656effeb",
+   "title": "Lạm phát tháng 11 của Mỹ tăng lên mức cao nhất kể từ năm 2023",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "8d1dd7db5c81337cab91",
+   "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "82e08d9ba919bbbea43b",
+   "title": "Sau 6 tháng, quy tập hơn 1.300 hài cốt liệt sỹ tại Công viên Lê Thị Riêng",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "c53f06a900095b737285",
+   "title": "Sẽ rà soát người có quá nhiều tài khoản ngân hàng, nghi liên quan lừa đảo",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "a99e0bdb48aedcb5b2db",
+   "title": "Thuế nhập khẩu nhiều linh kiện xe máy điện về 0% đến hết 2029",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "3097c9fe404f6a82f949",
+   "title": "Trao quyền xét, bổ nhiệm giáo sư, phó giáo sư cho cơ sở giáo dục đại học",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "b4c2a294dc3ba0c06e44",
+   "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "fdf14dff122303d2618e",
+   "title": "OpenAI, Anthropic và Meta tăng tốc trong cuộc đua giành thị phần Voice AI",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "10b83147cf450ac66021",
+   "title": "OPPO Watch 5 ra mắt tại Việt Nam: mặt vuông 25 g, UltraBurn đốt mỡ, giá từ 3,99 triệu",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "0e5dbaa64abe1560d2eb",
+   "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "fce16cd5342a49a19708",
+   "title": "Galaxy S27 is nearly matching the Pro in Geekbench",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "88b3a83b3cae41e13aee",
+   "title": "Samsung is reportedly pulling back from Chinese OLED panels",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "0072d345e94118057adf",
+   "title": "Hai đột phá điều trị ung thư năm 2026 tại Mỹ",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "65dd7d1437b6f87321e6",
+   "title": "Ăn đồ nướng rồi dùng luôn chậu than để sưởi ấm trong phòng, hai vợ chồng nguy kịch",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "161ed48cca4f95f6ec6c",
+   "title": "31 người ở phía Nam tử vong vì bệnh dại, cao nhất cả nước",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "4b9449ef7115d7262556",
+   "title": "Voyager 1 gửi lại dữ liệu khoa học sau hơn một tháng gián đoạn",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "3af6e70a8bf3ed32d6ea",
+   "title": "Thời tiết hôm nay 24-12: Không khí lạnh mạnh tràn về, miền Bắc rét đậm, miền Nam vẫn nóng",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "b8a19581cc6617d94b7d",
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "61049f4a50e83e72e314",
+   "title": "Bolivia chạy đua với thời gian giải cứu 34 thợ mỏ mắc kẹt hơn 30 giờ do lũ quét",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "fe1521fd96be0a9580ad",
+   "title": "Anglo’s Chile Mine Faces Open-Ended Halt Over Safety Failings",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "25f29953b50bfc622669",
+   "title": "Hội nghị toàn quốc nhân rộng mô hình Bình dân học vụ số",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "af8a0fe9a69be8c0d612",
+   "title": "Tấn công mạng tại Cộng hòa Séc và Pháp",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "fc27de5f72954255f153",
+   "title": "Ronaldo ghi bàn giúp Al Nassr đoạt Siêu cúp Saudi Arabia 2026",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "c78baa42509f85a857d9",
+   "title": "Nga muốn gia nhập AFC, cuộc đua giành vé dự World Cup ở châu Á sẽ ra sao?",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "800d11c9588d51e29135",
+   "title": "Kenya phạt tù ít nhất 5 năm người tiếp tay cho VĐV dùng doping",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "783842bba1f4d8c54b12",
+   "title": "Quả bóng vàng Việt Nam 2026: Lê Giang Patrik có cạnh tranh được với Đình Bắc?",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "25e76a53798113513d20",
+   "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+   "ts": "2026-12-24T00:06:22+00:00"
+  },
+  {
+   "hash": "98d8d5796206c7d712c5",
+   "title": "Trường đại học được bổ nhiệm giáo sư, phó giáo sư theo vị trí việc làm",
+   "ts": "2026-12-24T00:06:22+00:00"
   }
  ]
 }
