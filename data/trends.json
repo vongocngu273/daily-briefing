@@ -1,277 +1,277 @@
 {
  "vn": [
   {
-   "term": "24 tháng 12",
+   "term": "thời tiết",
    "geo": "VN",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-12-23T23:20:00+00:00",
-   "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-24-12-ty-thuan-hoa-dau-it-bien-dong-c64a1821661.html",
-   "news": "Tử vi 12 con giáp hôm nay 24/12: Tý thuận hòa, Dậu ít biến động"
+   "traffic": "200000+",
+   "score": 200000,
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://tuoitre.vn/thoi-tiet-hom-nay-25-12-bac-bo-ret-dam-9-do-c-tphcm-kha-nang-co-mua-trai-mua-100261224195653944.htm",
+   "news": "Thời tiết hôm nay 25-12: Bắc Bộ rét đậm 9 độ C, TP.HCM khả năng có mưa trái mùa"
   },
   {
-   "term": "việt nam",
+   "term": "y tế",
+   "geo": "VN",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://vnexpress.net/nguoi-phu-nu-tu-vong-sau-hut-mo-bung-tai-benh-vien-ha-thanh-5159878.html",
+   "news": "Người phụ nữ tử vong sau hút mỡ bụng tại Bệnh viện Hà Thành"
+  },
+  {
+   "term": "날씨",
+   "geo": "VN",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.yna.co.kr/view/AKR20261225010100056",
+   "news": "제주 흐린 가운데 2㎜ 안팎 비…중산간에 밤부터 눈"
+  },
+  {
+   "term": "weather",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-23T23:20:00+00:00",
-   "url": "https://cafef.vn/viet-nam-don-thanh-cong-quai-vat-bien-dai-gan-400m-lon-bac-nhat-the-gioi-188261223134029097.chn",
-   "news": "Việt Nam đón thành công \"quái vật biển\" dài gần 400m, lớn bậc nhất thế giới"
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
+   "news": "Texans vs. Eagles Injury Report"
   },
   {
-   "term": "giá xăng dầu hôm nay",
-   "geo": "VN",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-23T23:50:00+00:00",
-   "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-hom-nay-2312-1821501.ldo",
-   "news": "Giá xăng dầu bán lẻ hôm nay 23.12"
-  },
-  {
-   "term": "tin tức",
+   "term": "bảo hiểm",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-23T23:00:00+00:00",
-   "url": "https://tuoitre.vn/mua-lu-do-el-nino-gay-tham-hoa-hang-chuc-nguoi-chet-o-nam-my-100261223065443139.htm",
-   "news": "Mưa lũ do El Nino gây thảm họa, hàng chục người chết ở Nam Mỹ"
+   "ts": "2026-12-24T23:30:00+00:00",
+   "url": "https://dantri.com.vn/tam-diem/bao-hiem-xe-may-bat-buoc-de-bao-ve-ai-20261224160708810.htm",
+   "news": "Bảo hiểm xe máy bắt buộc để bảo vệ ai?"
   },
   {
-   "term": "tên lửa",
+   "term": "vietlott power 6/55",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-23T23:40:00+00:00",
-   "url": "https://vnexpress.net/vi-sao-cu-bat-kep-starship-duoc-vi-nhu-chen-thanh-nganh-ten-lua-5159230.html",
-   "news": "Vì sao cú bắt kép Starship được ví như 'Chén Thánh' ngành tên lửa?"
+   "ts": "2026-12-24T23:30:00+00:00",
+   "url": "https://laodong.vn/ban-doc/ket-qua-xo-so-vietlott-ngay-2412-power-655-va-max-3d-pro-1822265.ldo",
+   "news": "Kết quả xổ số Vietlott ngày 24.12: Power 6/55 và Max 3D Pro"
   },
   {
-   "term": "câu lạc bộ bóng đá barcelona",
+   "term": "câu lạc bộ bóng đá arsenal",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:00:00+00:00",
-   "url": "https://www.24h.com.vn/bong-da/fifa-trao-vu-khi-moi-cho-barca-doi-thu-dung-mo-cuop-sao-tre-tu-lo-la-masia-c48a1821436.html",
-   "news": "FIFA trao \"vũ khí” mới cho Barca, đối thủ đừng mơ cướp sao trẻ từ lò La Masia"
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://bongda.com.vn/arteta-bac-kha-nang-de-mosquera-roi-arsenal-o-phien-cho-dong-d860020.html",
+   "news": "Arteta bác khả năng để Mosquera rời Arsenal ở phiên chợ đông"
   },
   {
-   "term": "hôm nay là ngày gì",
+   "term": "mike penders",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:10:00+00:00",
-   "url": "https://thanhnien.vn/lich-am-hom-nay-24122026-ngay-nham-than-thang-canh-ty-nam-binh-ngo-185261223113358752.htm",
-   "news": "Lịch âm hôm nay 24.12.2026: Ngày Nhâm Thân, tháng Canh Tý, năm Bính Ngọ"
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
+   "news": "Chelsea goalkeeper Mike Penders re-signs until 2033"
   },
   {
-   "term": "lời chúc giáng sinh",
+   "term": "погода",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:10:00+00:00",
-   "url": "https://thanhnien.vn/loi-chuc-mung-giang-sinh-2026-ngan-gon-y-nghia-cho-moi-nguoi-va-chinh-minh-185261223131708294.htm",
-   "news": "Lời chúc mừng Giáng sinh 2026 ngắn gọn, ý nghĩa dành cho cả chính mình"
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://gorkiv.by/primety-na-22-dekabrya-chto-mozhno-i-chego-nelzya-delat-v-etot-den/",
+   "news": "Приметы на 22 декабря: что можно и чего нельзя делать в этот день"
   },
   {
-   "term": "câu lạc bộ bóng đá real madrid",
+   "term": "windy",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://www.24h.com.vn/bong-da/real-madrid-doanh-thu-cao-nhat-the-gioi-3-nam-lien-tiep-du-trang-tay-c48a1821617.html",
-   "news": "Real Madrid doanh thu cao nhất thế giới 3 năm liên tiếp dù trắng tay"
-  },
-  {
-   "term": "merry christmas song",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-23T23:50:00+00:00",
-   "url": "https://people.com/the-carpenters-merry-christmas-darling-choir-teacher-12385855",
-   "news": "How the Carpenters Turned Their Choir Teacher’s Decades-Old Lyrics into the Holiday Classic ‘Merry Christmas, Darling’"
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.wistv.com/2026/12/23/first-alert-weather-days-heavy-rain-storms-continue-this-afternoon/",
+   "news": "FIRST ALERT WEATHER DAYS for more rain for Thursday"
   }
  ],
  "world": [
   {
-   "term": "spurs vs nets",
-   "geo": "US",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://www.netsdaily.com/nets-game-previews/118045/brooklyn-nets-san-antonio-spurs-preview-score-victor-wembanyama",
-   "news": "Nets vs. Spurs preview: A tall task before Christmas"
-  },
-  {
-   "term": "jazz vs knicks",
-   "geo": "US",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-new-york-knicks-36460276",
-   "news": "Utah Jazz @ New York Knicks Odds"
-  },
-  {
-   "term": "rockets vs 76ers",
-   "geo": "US",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets",
-   "news": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets"
-  },
-  {
-   "term": "stanford vs oregon state",
-   "geo": "US",
-   "traffic": "10000+",
-   "score": 10000,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-stanford-oregon-state-145848143.html",
-   "news": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Stanford-Oregon State"
-  },
-  {
-   "term": "trail blazers vs celtics",
-   "geo": "US",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-12-23T23:40:00+00:00",
-   "url": "https://www.bostonglobe.com/2026/12/23/sports/celtics-trail-blazers-preview-december-23/",
-   "news": "Trail Blazers at Celtics preview: Jayson Tatum has an opportunity to set a Celtics’ record"
-  },
-  {
-   "term": "bulls vs heat",
-   "geo": "US",
-   "traffic": "5000+",
-   "score": 5000,
-   "ts": "2026-12-23T23:50:00+00:00",
-   "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-miami-heat-prediction-odds-6020017/",
-   "news": "Chicago Bulls vs Miami Heat Prediction, Picks & Odds | NBA Wednesday"
-  },
-  {
-   "term": "travis barker and kourtney kardashian",
+   "term": "christine baranski",
    "geo": "US",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-23T23:40:00+00:00",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-travis-barker-help-193557114.html",
-   "news": "Kourtney Kardashian and Travis Barker Help Alabama Barker Celebrate Early 21st Birthday: ‘Always Be My Baby Girl’"
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://adigitalboom.com/culture/christine-baranski-movies-and-tv-shows/",
+   "news": "Christine Baranski Movies and TV Shows: Where to Watch"
   },
   {
-   "term": "jade chan blind one eye",
+   "term": "karl anthony towns",
+   "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+   "news": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension"
+  },
+  {
+   "term": "tanner mckee",
+   "geo": "US",
+   "traffic": "2000+",
+   "score": 2000,
+   "ts": "2026-12-24T23:50:00+00:00",
+   "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
+   "news": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season"
+  },
+  {
+   "term": "kate beckinsale",
+   "geo": "GB",
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-24T23:10:00+00:00",
+   "url": "https://www.thesun.co.uk/tvandshowbiz/41500713/kate-beckinsale-rocks-platform-boots-airport-fashion-photos/",
+   "news": "Kate Beckinsale shows off chic airport style in platform boots and mini-dress"
+  },
+  {
+   "term": "christmas songs",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://abc7ny.com/post/nyc-powder-attack-suspect-linked-2-incidents-manhattan/20189504/",
-   "news": "NYC powder attack suspect linked to 2 incidents in Manhattan"
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "news": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
   },
   {
-   "term": "home alone streaming",
+   "term": "kat",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://www.imdb.com/news/ni66164397/?ref_=ttnw_art_perm",
-   "news": "Home Alone is the No. 1 holiday movie ever on Disney+, Disney says"
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
+   "news": "Josh Hart calls for Knicks to reflect as New York falls to .500"
   },
   {
-   "term": "ryan gosling",
+   "term": "new york weather storm",
    "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-23T23:10:00+00:00",
-   "url": "https://www.digitalspy.com/movies/a74785337/ryan-gosling-avengers-secret-wars/",
-   "news": "Ryan Gosling set to make MCU debut as Ghost Rider in Avengers: Secret Wars"
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+   "news": "Thousands of US flights delayed by Christmas Eve storm"
   },
   {
-   "term": "brittany bell",
+   "term": "christmas 2026 eve",
    "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-23T23:10:00+00:00",
-   "url": "https://people.com/why-arent-nick-cannons-kids-golden-powerful-rise-shown-new-reality-series-12392308",
-   "news": "Why Aren’t Nick Cannon and Brittany Bell’s Kids Golden, Powerful and Rise Shown in His New Reality Series?"
+   "traffic": "1000+",
+   "score": 1000,
+   "ts": "2026-12-24T23:50:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
+   "news": "Final and biggest supermoon of 2026 brightens night sky around the world"
   },
   {
-   "term": "emily blunt",
+   "term": "bob woodward",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html",
+   "news": "Opinion | Bob Woodward’s Secrets"
+  },
+  {
+   "term": "texas vs georgia",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://www.espn.ph/nba/game/_/gameId/401937115/jazz-lakers",
+   "news": "Jazz 120-119 Lakers (11 Dec, 2026) Final Score"
+  },
+  {
+   "term": "shah rukh khan",
    "geo": "GB",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-23T23:20:00+00:00",
-   "url": "https://faroutmagazine.co.uk/how-emily-blunt-learned-to-overcome-one-of-actings-greatest-challenges/",
-   "news": "‘Sunshine Cleaning’: How Emily Blunt learned to overcome one of acting’s greatest challenges"
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
+   "news": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation"
   },
   {
-   "term": "utsa football coach",
+   "term": "amazon driver saves christmas surprise",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-23T23:50:00+00:00",
-   "url": "https://sports.yahoo.com/college-football/articles/utsas-jess-loepp-leans-stability-230151777.html",
-   "news": "UTSA's Jess Loepp leans on stability in interim head coaching role"
+   "ts": "2026-12-24T23:20:00+00:00",
+   "url": "https://people.com/dad-thanks-amazon-delivery-driver-saving-christmas-gift-almost-spoiled-exclusive-12403548",
+   "news": "Dad Thanks Amazon Delivery Driver for Saving Christmas After Daughter’s Gift Is Almost Spoiled with Packaging (Exclusive)"
   },
   {
-   "term": "walnut whip",
+   "term": "police dog auction backlash nebraska",
+   "geo": "US",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-24T23:30:00+00:00",
+   "url": "https://ruralradio.com/kneb-am/news/retired-k9-lucy-pulled-from-auction-block-after-city-miscommunication/",
+   "news": "KNEB-AM 960 AM – 100.3 FM - Retired K9 Lucy Pulled From Auction Block After City Miscommunication"
+  },
+  {
+   "term": "traffic",
+   "geo": "US",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.kxly.com/news/power-outages-knock-out-i-90-traffic-cameras-between-north-bend-and-easton/article_60624c37-ee96-466c-bb7f-60f4a4f860f8.html",
+   "news": "Power outages knock out I-90 traffic cameras between North Bend and Easton"
+  },
+  {
+   "term": "sam allardyce",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.espn.co.uk/football/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
+   "news": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'"
+  },
+  {
+   "term": "countdown to christmas",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-24T23:50:00+00:00",
+   "url": "https://www.cnn.com/2026/12/21/science/ursids-cold-moon-2026",
+   "news": "The Ursid meteor shower and cold moon offer one final celestial show of 2026"
+  },
+  {
+   "term": "glen hansard",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:20:00+00:00",
-   "url": "https://metro.co.uk/2026/12/23/nestle-issues-urgent-chocolate-warning-brits-ahead-christmas-29861073/",
-   "news": "Nestlé issues urgent chocolate warning for Brits ahead of Christmas"
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
+   "news": "Glen Hansard's legacy commemorated in annual Christmas busk"
   },
   {
-   "term": "katie holmes",
+   "term": "inbetweeners",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/tom-cruise-katie-holmes-daughter-112609466.html",
-   "news": "Tom Cruise and Katie Holmes' daughter Suri embraces city life in rare subway photos"
+   "ts": "2026-12-24T23:40:00+00:00",
+   "url": "https://www.digitalspy.com/movies/a74746776/the-inbetweeners-movie-greg-davies-return-netflix/",
+   "news": "The Inbetweeners star confirms return for new Netflix movie"
   },
   {
-   "term": "paul giamatti",
+   "term": "countdown",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:30:00+00:00",
-   "url": "https://english.elpais.com/culture/2026-12-20/paul-giamatti-older-men-are-more-interesting-than-younger-men.html",
-   "news": "Paul Giamatti: ‘Older men are more interesting than younger men’"
+   "ts": "2026-12-24T23:50:00+00:00",
+   "url": "https://www.cafc.co.uk/news/match-preview-charlton-v-southampton-2",
+   "news": "MATCH PREVIEW | Charlton v Southampton"
   },
   {
-   "term": "facundo herrera",
+   "term": "louis page",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-23T23:40:00+00:00",
-   "url": "https://www.liverpoolfc.com/news/liverpool-arsenal-and-man-united-eyeing-move-for-facundo-herrera",
-   "news": "Liverpool, Arsenal and Man United eyeing move for Facundo Herrera"
-  },
-  {
-   "term": "kourtney kardashian",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-23T23:50:00+00:00",
-   "url": "https://wwd.com/beauty-industry-news/wellness/quality-group-acquires-kourtney-kardashian-barkers-lemme-1239487996/",
-   "news": "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Deal"
-  },
-  {
-   "term": "jonathan majors",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-23T23:50:00+00:00",
-   "url": "https://www.tmz.com/2026/12/23/jonathan-majors-supports-avengers-doomsday/",
-   "news": "Jonathan Majors Plans to See 'Avengers: Doomsday' Despite Marvel Firing"
-  },
-  {
-   "term": "marine le pen",
-   "geo": "GB",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-23T23:50:00+00:00",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html",
-   "news": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité"
+   "ts": "2026-12-24T23:50:00+00:00",
+   "url": "https://www.teamtalk.com/manchester-united/louis-page-transfer-close-jason-wilcox-parting-gift-exclusive",
+   "news": "Man Utd to sign off first January transfer with deal close for teenage sensation in Wilcox's parting gift to club"
   }
  ],
- "updated": "2026-12-24T00:06:22.614292+00:00"
+ "updated": "2026-12-25T00:06:55.767593+00:00"
 }
