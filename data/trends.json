@@ -1,277 +1,277 @@
 {
  "vn": [
   {
-   "term": "thời tiết",
+   "term": "giá dầu",
    "geo": "VN",
-   "traffic": "200000+",
-   "score": 200000,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://tuoitre.vn/thoi-tiet-hom-nay-25-12-bac-bo-ret-dam-9-do-c-tphcm-kha-nang-co-mua-trai-mua-100261224195653944.htm",
-   "news": "Thời tiết hôm nay 25-12: Bắc Bộ rét đậm 9 độ C, TP.HCM khả năng có mưa trái mùa"
+   "traffic": "5000+",
+   "score": 5000,
+   "ts": "2026-12-25T22:00:00+00:00",
+   "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-sang-nay-2512-1822577.ldo",
+   "news": "Giá xăng dầu bán lẻ sáng nay 25.12"
   },
   {
-   "term": "y tế",
-   "geo": "VN",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://vnexpress.net/nguoi-phu-nu-tu-vong-sau-hut-mo-bung-tai-benh-vien-ha-thanh-5159878.html",
-   "news": "Người phụ nữ tử vong sau hút mỡ bụng tại Bệnh viện Hà Thành"
-  },
-  {
-   "term": "날씨",
+   "term": "vietlott power 6 55",
    "geo": "VN",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.yna.co.kr/view/AKR20261225010100056",
-   "news": "제주 흐린 가운데 2㎜ 안팎 비…중산간에 밤부터 눈"
+   "ts": "2026-12-25T22:50:00+00:00",
+   "url": "https://laodong.vn/ban-doc/ket-qua-vietlott-hom-nay-2512-mega-645-va-max-3d-1822900.ldo",
+   "news": "Kết quả Vietlott hôm nay 25.12: Mega 6/45 và Max 3D"
   },
   {
-   "term": "weather",
+   "term": "câu lạc bộ bóng đá manchester united",
    "geo": "VN",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-   "news": "Texans vs. Eagles Injury Report"
+   "ts": "2026-12-25T23:20:00+00:00",
+   "url": "https://www.24h.com.vn/bong-da/mu-chien-thuat-doc-la-quyet-lam-goi-nottingham-forest-dua-tru-hang-c48a1821795.html",
+   "news": "MU chiến thuật độc lạ, quyết \"làm gỏi” Nottingham Forest đua trụ hạng"
   },
   {
-   "term": "bảo hiểm",
+   "term": "hoa hậu việt nam",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-24T23:30:00+00:00",
-   "url": "https://dantri.com.vn/tam-diem/bao-hiem-xe-may-bat-buoc-de-bao-ve-ai-20261224160708810.htm",
-   "news": "Bảo hiểm xe máy bắt buộc để bảo vệ ai?"
+   "ts": "2026-12-25T22:50:00+00:00",
+   "url": "https://2sao.vn/18-tuoi-dang-quang-hoa-hau-10-nam-sau-lam-nen-lich-su-nhan-sac-viet-cua-ky-duyen-5144249.html",
+   "news": "18 tuổi đăng quang hoa hậu, 10 năm sau làm nên lịch sử nhan sắc Việt, mỹ nhân này nay là 'nàng thơ' của Trấn Thành"
   },
   {
-   "term": "vietlott power 6/55",
+   "term": "joão félix",
    "geo": "VN",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-24T23:30:00+00:00",
-   "url": "https://laodong.vn/ban-doc/ket-qua-xo-so-vietlott-ngay-2412-power-655-va-max-3d-pro-1822265.ldo",
-   "news": "Kết quả xổ số Vietlott ngày 24.12: Power 6/55 và Max 3D Pro"
+   "ts": "2026-12-25T23:10:00+00:00",
+   "url": "https://bongda.com.vn/al-nassr-hua-chot-vu-joao-felix-rat-som-chelsea-cho-tien-d860126.html",
+   "news": "Al Nassr hứa chốt vụ Joao Felix \"rất sớm\", Chelsea chờ tiền"
   },
   {
-   "term": "câu lạc bộ bóng đá arsenal",
+   "term": "giải vô địch bóng đá u-19 việt nam",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://bongda.com.vn/arteta-bac-kha-nang-de-mosquera-roi-arsenal-o-phien-cho-dong-d860020.html",
-   "news": "Arteta bác khả năng để Mosquera rời Arsenal ở phiên chợ đông"
-  },
-  {
-   "term": "mike penders",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
-   "news": "Chelsea goalkeeper Mike Penders re-signs until 2033"
-  },
-  {
-   "term": "погода",
-   "geo": "VN",
-   "traffic": "100+",
-   "score": 100,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://gorkiv.by/primety-na-22-dekabrya-chto-mozhno-i-chego-nelzya-delat-v-etot-den/",
-   "news": "Приметы на 22 декабря: что можно и чего нельзя делать в этот день"
+   "ts": "2026-12-25T22:00:00+00:00",
+   "url": "https://vff.org.vn/bang-xep-hang-sau-luot-5-vong-loai-giai-bong-da-vo-dich-u19-quoc-gia-cup-modern-2026-27/",
+   "news": "BẢNG XẾP HẠNG SAU LƯỢT 5 VÒNG LOẠI GIẢI BÓNG ĐÁ VÔ ĐỊCH U19 QUỐC GIA – CÚP MODERN 2026/27"
   },
   {
    "term": "windy",
    "geo": "VN",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.wistv.com/2026/12/23/first-alert-weather-days-heavy-rain-storms-continue-this-afternoon/",
-   "news": "FIRST ALERT WEATHER DAYS for more rain for Thursday"
+   "ts": "2026-12-25T23:00:00+00:00",
+   "url": "https://oilcity.news/weather-2/2026/12/25/casper-to-see-dry-windy-christmas-before-snowy-saturday-night/",
+   "news": "Casper to see dry, windy Christmas before snowy Saturday night"
+  },
+  {
+   "term": "cầu",
+   "geo": "VN",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-25T23:20:00+00:00",
+   "url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html",
+   "news": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd"
+  },
+  {
+   "term": "park hang-seo",
+   "geo": "VN",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "https://dantri.com.vn/the-thao/bao-han-quoc-khen-ngoi-ky-tich-chua-tung-co-cua-hlv-kim-sang-sik-o-viet-nam-20261225225446282.htm",
+   "news": "Báo Hàn Quốc khen ngợi kỳ tích chưa từng có của HLV Kim Sang Sik ở Việt Nam"
+  },
+  {
+   "term": "lễ cưới",
+   "geo": "VN",
+   "traffic": "100+",
+   "score": 100,
+   "ts": "2026-12-25T23:40:00+00:00",
+   "url": "https://www.24h.com.vn/giai-tri/dan-sao-du-dam-cuoi-thiec-cua-tran-thanh-hari-won-c731a1822248.html",
+   "news": "Dàn sao dự đám cưới thiếc của Trấn Thành - Hari Won"
   }
  ],
  "world": [
   {
-   "term": "christine baranski",
+   "term": "flights canceled",
+   "geo": "US",
+   "traffic": "500000+",
+   "score": 500000,
+   "ts": "2026-12-25T23:20:00+00:00",
+   "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+   "news": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers"
+  },
+  {
+   "term": "tyrese maxey",
    "geo": "US",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://adigitalboom.com/culture/christine-baranski-movies-and-tv-shows/",
-   "news": "Christine Baranski Movies and TV Shows: Where to Watch"
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "https://sports.yahoo.com/nba/articles/sixers-nick-nurse-addresses-tyrese-182025394.html",
+   "news": "Sixers' Nick Nurse addresses Tyrese Maxey-Anfernee Simons lineups"
   },
   {
-   "term": "karl anthony towns",
+   "term": "nfl officiating packers vs bears",
    "geo": "US",
    "traffic": "2000+",
    "score": 2000,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
-   "news": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension"
+   "ts": "2026-12-25T23:50:00+00:00",
+   "url": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome",
+   "news": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome"
   },
   {
-   "term": "tanner mckee",
-   "geo": "US",
-   "traffic": "2000+",
-   "score": 2000,
-   "ts": "2026-12-24T23:50:00+00:00",
-   "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-   "news": "Eagles place Saquon Barkley on IR, ending RB's injury-plagued season"
-  },
-  {
-   "term": "kate beckinsale",
-   "geo": "GB",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-24T23:10:00+00:00",
-   "url": "https://www.thesun.co.uk/tvandshowbiz/41500713/kate-beckinsale-rocks-platform-boots-airport-fashion-photos/",
-   "news": "Kate Beckinsale shows off chic airport style in platform boots and mini-dress"
-  },
-  {
-   "term": "christmas songs",
+   "term": "glen powell",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-   "news": "Astronauts conduct Christmas Eve spacewalk to repair ISS"
+   "ts": "2026-12-26T00:00:00+00:00",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/glen-powell-suits-captain-america-174001996.html",
+   "news": "Glen Powell Suits Up As New Captain America For Post-Avengers: Secret Wars MCU Reboot In New Marvel Art"
   },
   {
-   "term": "kat",
+   "term": "jean smart",
    "geo": "US",
    "traffic": "1000+",
    "score": 1000,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-   "news": "Josh Hart calls for Knicks to reflect as New York falls to .500"
+   "ts": "2026-12-26T00:00:00+00:00",
+   "url": "https://ew.com/inside-the-real-life-romances-of-designing-women-12339221",
+   "news": "Inside the real-life love stories behind ‘Designing Women’"
   },
   {
-   "term": "new york weather storm",
-   "geo": "GB",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-   "news": "Thousands of US flights delayed by Christmas Eve storm"
-  },
-  {
-   "term": "christmas 2026 eve",
-   "geo": "GB",
-   "traffic": "1000+",
-   "score": 1000,
-   "ts": "2026-12-24T23:50:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
-   "news": "Final and biggest supermoon of 2026 brightens night sky around the world"
-  },
-  {
-   "term": "bob woodward",
+   "term": "club américa",
    "geo": "US",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://www.nytimes.com/2026/12/19/opinion/bob-woodward-secrets.html",
-   "news": "Opinion | Bob Woodward’s Secrets"
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17672431/america-remonta-bolsa-valores-bicampeonato-femenil",
+   "news": "América, remonta en la bolsa con el bicampeonato femenil"
   },
   {
-   "term": "texas vs georgia",
-   "geo": "US",
-   "traffic": "500+",
-   "score": 500,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://www.espn.ph/nba/game/_/gameId/401937115/jazz-lakers",
-   "news": "Jazz 120-119 Lakers (11 Dec, 2026) Final Score"
-  },
-  {
-   "term": "shah rukh khan",
+   "term": "dj moore",
    "geo": "GB",
    "traffic": "500+",
    "score": 500,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
-   "news": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation"
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "https://bleacherreport.com/articles/25549010-dj-moore-injured-latest-update-bills-wr-after-exiting-vs-broncos",
+   "news": "DJ Moore Injured, Latest Update on Bills WR After Exiting vs. Broncos"
   },
   {
-   "term": "amazon driver saves christmas surprise",
+   "term": "zach allen",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-25T23:50:00+00:00",
+   "url": "https://www.espn.com/nfl/story/_/id/50850330/broncos-dt-zach-allen-all-pro-underrated-quarterback-hits",
+   "news": "The underrated All-Pro: No one torments quarterbacks like Broncos DT Zach Allen"
+  },
+  {
+   "term": "lottery",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-25T23:50:00+00:00",
+   "url": "https://www.newsday.com/long-island/nassau/suffolk-lottery-scratch-off-winner-n58fo995",
+   "news": "Long Islander wins $5 million in New York Lottery scratch-off"
+  },
+  {
+   "term": "mardi gras 2027",
+   "geo": "US",
+   "traffic": "500+",
+   "score": 500,
+   "ts": "2026-12-26T00:00:00+00:00",
+   "url": "https://www.wwltv.com/article/entertainment/events/mardi-gras/new-orleans-2027-mardi-gras-parade-schedule/289-4f9ae16a-571b-4567-b24d-e235ff31303a",
+   "news": "New Orleans 2027 Mardi Gras parade schedule"
+  },
+  {
+   "term": "lakers vs 76ers match player stats",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-25T23:10:00+00:00",
+   "url": "https://www.espn.co.uk/nba/game/_/gameId/401909099",
+   "news": "76ers vs. Lakers (25 Dec, 2026) Live Score"
+  },
+  {
+   "term": "la lakers",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-25T23:10:00+00:00",
+   "url": "https://www.marca.com/en/basketball/nba/los-angeles-lakers/2026/12/25/luka-doncic-shows-his-class-with-heartwarming-gesture-towards-lakers-employees-on-christmas.html",
+   "news": "Luka Doncic shows his class with heartwarming gesture towards Lakers employees on Christmas"
+  },
+  {
+   "term": "kate hudson",
    "geo": "US",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-24T23:20:00+00:00",
-   "url": "https://people.com/dad-thanks-amazon-delivery-driver-saving-christmas-gift-almost-spoiled-exclusive-12403548",
-   "news": "Dad Thanks Amazon Delivery Driver for Saving Christmas After Daughter’s Gift Is Almost Spoiled with Packaging (Exclusive)"
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "https://people.com/inside-kate-hudson-family-christmas-traditions-exclusive-12403250",
+   "news": "Inside Kate Hudson’s Family Christmas Traditions: ‘We Always Get a Little Naked’ (Exclusive)"
   },
   {
-   "term": "police dog auction backlash nebraska",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-24T23:30:00+00:00",
-   "url": "https://ruralradio.com/kneb-am/news/retired-k9-lucy-pulled-from-auction-block-after-city-miscommunication/",
-   "news": "KNEB-AM 960 AM – 100.3 FM - Retired K9 Lucy Pulled From Auction Block After City Miscommunication"
-  },
-  {
-   "term": "traffic",
-   "geo": "US",
-   "traffic": "200+",
-   "score": 200,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.kxly.com/news/power-outages-knock-out-i-90-traffic-cameras-between-north-bend-and-easton/article_60624c37-ee96-466c-bb7f-60f4a4f860f8.html",
-   "news": "Power outages knock out I-90 traffic cameras between North Bend and Easton"
-  },
-  {
-   "term": "sam allardyce",
+   "term": "whoopi goldberg",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.espn.co.uk/football/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
-   "news": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'"
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "https://www.tmz.com/2026/12/24/jenifer-lewis-duped-50k-con-man/",
+   "news": "Actress Jenifer Lewis Explains Getting Duped Out of $50K by Alleged Con Man"
   },
   {
-   "term": "countdown to christmas",
+   "term": "jake weatherald",
    "geo": "GB",
    "traffic": "200+",
    "score": 200,
-   "ts": "2026-12-24T23:50:00+00:00",
-   "url": "https://www.cnn.com/2026/12/21/science/ursids-cold-moon-2026",
-   "news": "The Ursid meteor shower and cold moon offer one final celestial show of 2026"
+   "ts": "2026-12-25T23:50:00+00:00",
+   "url": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain",
+   "news": "Australia make four changes for Boxing Day Test with Pat Cummins back as captain"
   },
   {
-   "term": "glen hansard",
+   "term": "ryan gosling",
+   "geo": "GB",
+   "traffic": "200+",
+   "score": 200,
+   "ts": "2026-12-25T23:50:00+00:00",
+   "url": "https://www.digitalspy.com/movies/a74785337/ryan-gosling-avengers-secret-wars/",
+   "news": "Ryan Gosling set to make MCU debut as Ghost Rider in Avengers: Secret Wars"
+  },
+  {
+   "term": "emma heming willis",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
-   "news": "Glen Hansard's legacy commemorated in annual Christmas busk"
+   "ts": "2026-12-25T23:10:00+00:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+   "news": "Bruce Willis' wife calls for US dementia registry"
   },
   {
-   "term": "inbetweeners",
+   "term": "simon pegg",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-24T23:40:00+00:00",
-   "url": "https://www.digitalspy.com/movies/a74746776/the-inbetweeners-movie-greg-davies-return-netflix/",
-   "news": "The Inbetweeners star confirms return for new Netflix movie"
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "",
+   "news": ""
   },
   {
-   "term": "countdown",
+   "term": "dar e nijaat episode 41",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-24T23:50:00+00:00",
-   "url": "https://www.cafc.co.uk/news/match-preview-charlton-v-southampton-2",
-   "news": "MATCH PREVIEW | Charlton v Southampton"
+   "ts": "2026-12-25T23:30:00+00:00",
+   "url": "https://gulfnews.com/entertainment/pakistani-cinema/dar-e-nijaat-why-were-new-episodes-delayed-and-when-will-the-pakistani-dramas-finale-air-1.500788196",
+   "news": "Dar-e-Nijaat: Why were new episodes delayed and when will the Pakistani drama's finale air?"
   },
   {
-   "term": "louis page",
+   "term": "jaylen brown",
    "geo": "GB",
    "traffic": "100+",
    "score": 100,
-   "ts": "2026-12-24T23:50:00+00:00",
-   "url": "https://www.teamtalk.com/manchester-united/louis-page-transfer-close-jason-wilcox-parting-gift-exclusive",
-   "news": "Man Utd to sign off first January transfer with deal close for teenage sensation in Wilcox's parting gift to club"
+   "ts": "2026-12-25T23:40:00+00:00",
+   "url": "https://frontofficesports.com/article/jaylen-browns-anta-deal-adds-to-nba-sneaker-shake-up/",
+   "news": "Jaylen Brown’s Anta Deal Adds to NBA Sneaker Shake-Up"
   }
  ],
- "updated": "2026-12-25T00:06:55.767593+00:00"
+ "updated": "2026-12-26T00:06:19.895705+00:00"
 }
