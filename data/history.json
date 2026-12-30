@@ -1,196 +1,6 @@
 {
  "items": [
   {
-   "hash": "7fa1b4cd1987295e6da5",
-   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "13359d6f6ef5e349fceb",
-   "title": "What we know about Ukraine's new ballistic missile",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "ff1f56a5cc13680d17d0",
-   "title": "Triều Tiên cảnh báo 'toàn bộ lãnh thổ Nhật Bản có thể trở thành mục tiêu'",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "0caa675ce8356da57512",
-   "title": "Serbia cập nhật số người thiệt mạng trong vụ nổ tại nhà máy quốc phòng",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "5ce08f27c75f669493b2",
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "89a52024fc82100842e9",
-   "title": "Xung đột tại Trung Đông: Nhiều tàu chở dầu bị tấn công tại Vùng Vịnh",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "06c46711e444450661d2",
-   "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "34459ad892307a6ac924",
-   "title": "EAEU thông qua kế hoạch phát triển thị trường khí đốt chung đến năm 2030",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "c03fef47b17598115b40",
-   "title": "Chuyển giao Khu Di tích Chủ tịch Hồ Chí Minh tại Phủ Chủ tịch về Văn phòng Chính phủ quản lý",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "4187c6af3d825d53f146",
-   "title": "Sản xuất, buôn bán hàng giả bị phạt gấp đôi, tới 400 triệu đồng",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "9634ac3f193856170dbb",
-   "title": "Tăng cường bảo đảm an ninh, trật tự dịp Tết Dương lịch, Tết Nguyên đán Đinh Mùi",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "af8a4f4c4be0cef880b4",
-   "title": "Ông Lê Quốc Minh tái đắc cử Chủ tịch Hội Nhà báo Việt Nam",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "8cae6b8791a1f9a489b8",
-   "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "cd573d348346249f032d",
-   "title": "Tác nhân Anthropic phá quy tắc, che dấu vết trong thử nghiệm",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "cfb37d14c0ebe5d59acb",
-   "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "114a1cefc2d4df40b656",
-   "title": "Arc Browser for Mac and Windows Shuts Down Today",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "c977e8547b22ea3e42c5",
-   "title": "Apple phát hành iOS 27.3.1 vá lỗ hổng có thể đã bị khai thác, người dùng iPhone nên cập nhật sớm",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "f249a9cec2edefde3d81",
-   "title": "Exynos 2700 chính thức ra mắt: Samsung hứa gì cho Galaxy S27?",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "6c1ca4e53755977f0124",
-   "title": "Redmi Note 18 Pro Max arrives with a 10,080mAh battery",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "cddd7fce4ef94746bcac",
-   "title": "Samsung Galaxy Watch6, Watch7, and Watch Ultra are receiving stable One UI 9 Watch update",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "bdac3016c228e160e6f7",
-   "title": "SpaceX lập kỳ tích lần đầu bắt thành công cả hai tầng tên lửa Starship",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "900a396dd1f0b4facbf7",
-   "title": "Gần 200 người ngộ độc sau ăn bánh mì, bánh bao, nhiều bệnh nhân sốt cao",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "75682ae87f2646bd17f6",
-   "title": "Tranh cãi FDA cho phép thử nghiệm tiêm chlorine dioxide vào khối u",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "bd54693597b32be101ac",
-   "title": "Florida chimpanzee becomes the first to receive a lifesaving pacemaker",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "93bf9e8ed11c31d7aa45",
-   "title": "Tiếp diễn lở đất nghiêm trọng tại Peru, ít nhất 23 người thiệt mạng",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "bcdaa938e64732ce1c54",
-   "title": "Severe weather threatens busy US holiday travel",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "8a94031e62a8f1ddfef2",
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "6a44ee6287bbbd880c52",
-   "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "dc42847fdbaba3610587",
-   "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "2f2e10784f2e67f3f271",
-   "title": "Tin tức sáng 23-12: TP.HCM đã chuyển đổi 100% hệ thống thông tin hiện có sang điện toán đám mây",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "bf7db130bf3c5e10d6fc",
-   "title": "34/34 địa phương đã triển khai hệ thống dữ liệu quản lý thương mại điện tử",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "36162ab6958b7b030f7c",
-   "title": "Cơ quan trao đổi học thuật lớn nhất thế giới bị tấn công mạng",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "14dfda7240e58bf868f3",
-   "title": "Argentina tuyên án tù 6 người liên quan cái chết của huyền thoại Diego Maradona",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "7004db40df60ab39970b",
-   "title": "HAGL thoát nhóm cuối bảng V-League",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "5c603e81304a98644385",
-   "title": "Võ sĩ quê Hải Phòng khiến làng MMA nể phục khi thắng đẹp trong thế bị chấn thương",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "4ffe12327ed063baa4aa",
-   "title": "Giới trọng tài Tây Ban Nha nổi giận với Mourinho",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "caf5801efc95a9eaca5d",
-   "title": "Hà Nội cấm xe ôm công nghệ chạy xăng vào vùng phát thải thấp",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
-   "hash": "1fce84574f0a0a51570e",
-   "title": "Điều chỉnh lộ trình đổi mới trường chuyên: Bảo đảm quyền lợi học sinh",
-   "ts": "2026-12-23T00:06:20+00:00"
-  },
-  {
    "hash": "d9f751c06bde04e556f6",
    "title": "Nga tuyên bố ngừng bắn 48 giờ tại Ukraine nhân dịp Giáng sinh",
    "ts": "2026-12-24T00:06:22+00:00"
@@ -1029,6 +839,146 @@
    "hash": "c1e91ddcd342f732970f",
    "title": "'Bị AI thay thế' thành Từ của năm 2026 tại Nhật Bản",
    "ts": "2026-12-29T00:11:41+00:00"
+  },
+  {
+   "hash": "ae5e9a9cafc3c19f5075",
+   "title": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "c2ff8a1139da2168856e",
+   "title": "Phần Lan chi 85 triệu USD mua radar chống drone sau vụ tên lửa Nga xâm nhập",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "ce3f7d787ca5eeb4a82c",
+   "title": "Tin tặc đánh cắp mã nguồn của hai mô hình AI Gemini",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "19c16e83cf4f307e8c68",
+   "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "7203686c5cde3a2293ae",
+   "title": "Thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "be7c92eb53418ae2c097",
+   "title": "Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "0da38b1b8606af91c014",
+   "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "06f9b8b552a522a5b47a",
+   "title": "Anthropic dừng thử nghiệm thu thập dữ liệu người dùng do lo ngại quyền riêng tư",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "c9bef0077f8f347df075",
+   "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "343aa5cc299d0401bfe2",
+   "title": "Honor X6f launches with a screen on the back and a 7,000 mAh battery",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "10ea40a6d59bb211e554",
+   "title": "Oppo Reno17 series launches January 7. Here are some camera samples.",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "edcac53959d5dcc888e2",
+   "title": "The Motorola Razr Flex 27 gets prematurely listed on eBay",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "a3381eeab0223890f7ae",
+   "title": "Bệnh viện 'mong manh' trước nguy cơ bị tấn công mạng",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "85e439b565bac20470fb",
+   "title": "Measles surges toward 10,000 US cases",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "9a2648d69cc8dfdba029",
+   "title": "ISS bước vào giai đoạn cuối sửa chữa hệ thống làm mát",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "51de31cc5ce52dc754ee",
+   "title": "Giải mã đới đứt gãy sông Ba và di sản địa chất Phú Yên",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "805347d5c20f1be382fd",
+   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "7e89ce7dcd4806689fab",
+   "title": "Thời tiết ngày 30/12: Bắc Bộ và Bắc Trung Bộ tiếp tục rét, Nam Bộ ngày nắng",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "9ea2771cbd601847bd28",
+   "title": "Hai sinh viên hack thành công ăng-ten Starlink",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "17f4ccd45789eee941b0",
+   "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "aa806471245e57313d1d",
+   "title": "Thu Vinh thắng Đình Bắc ở giải VĐV tiêu biểu Việt Nam 2026",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "603d163f11646407fb31",
+   "title": "Nữ Đại kiện tướng Việt Nam đánh bại người thách thức ngôi Nữ hoàng cờ vua",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "7caae556970b6cc04274",
+   "title": "Anthony Davis going to Warriors, Draymond Green to Wizards in blockbuster trade, AP source says",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "f04c841fbd27ebdfb430",
+   "title": "Haaland gây thất vọng trong trận hòa Everton, Man City có nguy cơ bị Arsenal bỏ xa 6 điểm",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "1a7d39f87067e0652a32",
+   "title": "Triển lãm về đạo học tại Văn Miếu-Quốc Tử Giám đón khách xuyên Tết",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "e000491a428e5314db52",
+   "title": "Tàu hơi nước 66 tuổi trước ngày đón khách trở lại",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "ead4ad89f1176bfcea48",
+   "title": "Bị phạt 12,5 triệu đồng vì tung tin Sa Pa có tuyết",
+   "ts": "2026-12-30T00:06:35+00:00"
+  },
+  {
+   "hash": "439154063cc8bae3afb3",
+   "title": "Nhiều hoạt động đặc sắc tại Lễ hội Văn hóa Sông nước Cần Thơ",
+   "ts": "2026-12-30T00:06:35+00:00"
   }
  ]
 }
