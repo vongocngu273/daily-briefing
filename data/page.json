@@ -1,6 +1,6 @@
 {
  "updated_at": "07:06",
- "date_str": "Thứ Tư, 30/12/2026",
+ "date_str": "Thứ Năm, 31/12/2026",
  "weather": {
   "location": "TP.HCM (Bình Chánh & Nội thành)",
   "slots": [
@@ -8,45 +8,45 @@
     "key": "morning",
     "label": "Sáng",
     "hours": "07:00–09:00",
-    "temp_min": 24,
-    "temp_max": 28,
-    "code": 2,
-    "condition": "Có mây",
+    "temp_min": 25,
+    "temp_max": 29,
+    "code": 3,
+    "condition": "Nhiều mây, u ám",
     "rain_prob": 0,
     "rain_mm": 0.0,
-    "uv_max": 3.1,
-    "gust_max": 17
+    "uv_max": 3.2,
+    "gust_max": 16
    },
    {
     "key": "noon",
     "label": "Trưa",
     "hours": "11:00–14:00",
-    "temp_min": 31,
-    "temp_max": 33,
-    "code": 3,
-    "condition": "Nhiều mây, u ám",
-    "rain_prob": 19,
+    "temp_min": 32,
+    "temp_max": 34,
+    "code": 2,
+    "condition": "Có mây",
+    "rain_prob": 0,
     "rain_mm": 0.0,
     "uv_max": 7.4,
-    "gust_max": 19
+    "gust_max": 23
    },
    {
     "key": "evening",
     "label": "Chiều tối",
     "hours": "17:00–20:00",
     "temp_min": 28,
-    "temp_max": 31,
-    "code": 51,
-    "condition": "Mưa phùn nhẹ",
-    "rain_prob": 45,
-    "rain_mm": 0.4,
-    "uv_max": 0.7,
-    "gust_max": 17
+    "temp_max": 33,
+    "code": 3,
+    "condition": "Nhiều mây, u ám",
+    "rain_prob": 0,
+    "rain_mm": 0.0,
+    "uv_max": 1.2,
+    "gust_max": 20
    }
   ],
   "advice": [
    "Nên mặc áo khoác chống nắng (UV tới 7,4)",
-   "Không khí kém (AQI 151), nên đeo khẩu trang khi ra đường"
+   "Không khí kém (AQI 173), nên đeo khẩu trang khi ra đường"
   ],
   "ok": true,
   "sunrise": "06:11",
@@ -55,9 +55,9 @@
  },
  "air": {
   "ok": true,
-  "aqi_now": 105,
-  "aqi_max": 151,
-  "pm25": 47.0,
+  "aqi_now": 98,
+  "aqi_max": 173,
+  "pm25": 58.3,
   "label": "Kém",
   "tone": "alert"
  },
@@ -66,19 +66,24 @@
   "ok": true,
   "extremes": [
    {
+    "kind": "Thấp",
+    "time": "01:26",
+    "height": 0.5
+   },
+   {
     "kind": "Cao",
-    "time": "05:10",
-    "height": 1.6
+    "time": "06:49",
+    "height": 1.3
    },
    {
     "kind": "Thấp",
-    "time": "12:05",
-    "height": -0.4
+    "time": "12:47",
+    "height": 0.2
    },
    {
     "kind": "Cao",
-    "time": "19:16",
-    "height": 2.1
+    "time": "19:54",
+    "height": 1.9
    }
   ]
  },
@@ -87,65 +92,65 @@
   {
    "symbol": "^DJI",
    "name": "Dow Jones",
-   "close": 50455.94140625,
-   "change_pct": -0.05146489631343893,
-   "date": "29/12"
+   "close": 49962.51171875,
+   "change_pct": -0.977941692787202,
+   "date": "30/12"
   },
   {
    "symbol": "^GSPC",
    "name": "S&P 500",
-   "close": 7393.39990234375,
-   "change_pct": -0.344661209837982,
-   "date": "29/12"
+   "close": 7331.43994140625,
+   "change_pct": -0.8380442253347928,
+   "date": "30/12"
   },
   {
    "symbol": "^IXIC",
    "name": "Nasdaq",
-   "close": 24936.33203125,
-   "change_pct": -0.6149659169185335,
-   "date": "29/12"
+   "close": 24729.818359375,
+   "change_pct": -0.8281560201641666,
+   "date": "30/12"
   },
   {
    "symbol": "^N225",
    "name": "Nikkei 225",
-   "close": 59947.26953125,
-   "change_pct": -0.4942639856886556,
-   "date": "28/12"
+   "close": 60755.80859375,
+   "change_pct": 1.3487504415501619,
+   "date": "29/12"
   },
   {
    "symbol": "^VNINDEX",
    "name": "VN-Index",
-   "close": 1571.66,
-   "change_pct": 0.9454442688864071,
-   "date": "29/12"
+   "close": 1574.46,
+   "change_pct": 0.17815558072356327,
+   "date": "30/12"
   },
   {
    "symbol": "GC=F",
    "name": "Vàng (USD/oz)",
-   "close": 3553.800048828125,
-   "change_pct": -1.3682675332887302,
-   "date": "29/12"
+   "close": 3534.5,
+   "change_pct": -0.8332852134771491,
+   "date": "30/12"
   },
   {
    "symbol": "BZ=F",
    "name": "Dầu Brent (USD/thùng)",
-   "close": 86.77999877929688,
-   "change_pct": -3.738217071038675,
-   "date": "29/12"
+   "close": 85.45999908447266,
+   "change_pct": -4.375073897218733,
+   "date": "30/12"
   },
   {
    "symbol": "VND=X",
    "name": "USD/VND",
-   "close": 25970.0,
-   "change_pct": -0.07695267410542517,
-   "date": "29/12"
+   "close": 25950.0,
+   "change_pct": -0.07701193685021178,
+   "date": "30/12"
   },
   {
    "symbol": "BTC-USD",
    "name": "Bitcoin (USD)",
-   "close": 48107.80859375,
-   "change_pct": -1.7506833639568034,
-   "date": "30/12"
+   "close": 49924.37890625,
+   "change_pct": 3.9374965233919204,
+   "date": "31/12"
   }
  ],
  "sjc_url": "https://sjc.com.vn/gia-vang-online",
@@ -159,132 +164,240 @@
      "label": "Địa chính trị quốc tế",
      "items": [
       {
-       "cid": 1,
+       "cid": 26,
        "category": "geopolitics",
        "severity": "high",
-       "title": "HĐBA Liên Hợp Quốc họp khẩn sau vụ Mỹ không kích Cuba",
-       "summary": "Hội đồng Bảo an Liên Hợp Quốc đã tổ chức phiên họp khẩn sau khi Mỹ tiến hành các đợt không kích nhằm vào Cuba.",
-       "developments": "Tại phiên họp khẩn, Nga và Trung Quốc đã lên tiếng chỉ trích mạnh mẽ hành động quân sự của Washington. Phía Mỹ đưa ra các giải thích nhằm bảo vệ cho cuộc tấn công mục tiêu tại Cuba.",
-       "context": "Cuộc họp diễn ra sau khi quan hệ Washington và La Habana leo thang căng thẳng nghiêm trọng do các đợt không kích gần đây.",
-       "why_it_matters": "Tình hình bất ổn tại khu vực Caribe có nguy cơ làm gia tăng chia rẽ ngoại giao và ảnh hưởng đến an ninh toàn cầu.",
+       "title": "Nga và Mỹ nhất trí đàm phán hòa bình về Ukraine tại UAE",
+       "summary": "Tổng thống Nga và Mỹ điện đàm nhất trí tổ chức vòng đàm phán mới về Ukraine tại Abu Dhabi vào tháng 1 năm 2027.",
+       "developments": "Trong cuộc điện đàm, hai bên thống nhất cử các đặc phái viên đại diện đàm phán tại UAE vào tháng 1/2027. Cuộc trao đổi cũng đề cập tới tình hình căng thẳng gần đây tại Cuba.",
+       "context": "Mỹ và Nga đang tìm kiếm tiến trình ngoại giao mới trong bối cảnh cuộc xung đột tại Ukraine bước sang giai đoạn gia tăng tập kích.",
+       "why_it_matters": "Tiến trình đàm phán giữa các cường quốc có thể tác động lớn đến an ninh và cục diện kinh tế toàn cầu.",
        "is_update": true,
-       "url": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html",
-       "source": "VnExpress",
-       "published": "2026-12-29T23:49:16+00:00",
+       "url": "https://www.vietnamplus.vn/lanh-dao-nga-my-dien-dam-ve-van-de-ukraine-post1157609.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T22:51:03+00:00",
        "ai": true,
        "num": 1,
-       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/LHQ-1798585485-4746-1798585864.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=84x1hfM07Xs2G3wQ8JUNIQ",
+       "image": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc7aOOzQ6AMgdaNihoJ4TSdtBFB7rZW-hHHw_xQk1iScdrpzg_O2Cwud0mzzaNcORDOe9jJmBEJswL4gx6GEY2OU/ttxvn_yuri-ushakov-dam-phan-nga-ukraine-29.jpg.avif",
+       "fresh": ""
+      },
+      {
+       "cid": 219,
+       "category": "geopolitics",
+       "severity": "high",
+       "title": "Chủ tịch Cuba tuyên bố không đầu hàng sau đòn tập kích của Mỹ",
+       "summary": "Chủ tịch Miguel Diaz-Canel khẳng định Cuba sẽ không bao giờ đầu hàng hay quỳ gối sau cuộc không kích của lực lượng Mỹ vào Havana.",
+       "developments": "Lãnh đạo Cuba đưa ra tuyên bố đanh thép sau khi quân đội Mỹ tập kích một cơ sở tại cảng Havana. Hành động này diễn ra trong bối cảnh quan hệ hai nước rơi vào căng thẳng nghiêm trọng.",
+       "context": "Cuộc tấn công của Mỹ vào Havana gây làn sóng phản đối từ nhiều quốc gia và làm gia tăng nguy cơ bất ổn tại khu vực Caribe.",
+       "why_it_matters": "Biến động địa chính trị tại Mỹ La-tinh có thể ảnh hưởng đến quan hệ quốc tế và tính ổn định của thị trường năng lượng.",
+       "is_update": true,
+       "url": "https://vnexpress.net/chu-tich-cuba-chung-toi-khong-bao-gio-dau-hang-5162018.html",
+       "source": "VnExpress",
+       "published": "2026-12-30T14:54:18+00:00",
+       "ai": true,
+       "num": 2,
+       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/haygoszxcaa6hci-jfif-179864335-1921-7569-1798643359.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=C9dtJjI7DBM0S_vE_nGpGA",
+       "fresh": ""
+      },
+      {
+       "cid": 169,
+       "category": "geopolitics",
+       "severity": "medium",
+       "title": "Nga và Ukraine tiến hành trao đổi 700 tù binh tại Belarus",
+       "summary": "Nga và Ukraine hoàn tất bàn giao 700 tù binh tại Belarus ngay trước thời điểm thực thi lệnh ngừng bắn dịp Năm Mới.",
+       "developments": "Mỗi bên đã bàn giao 350 quân nhân tại địa điểm trung gian ở Belarus. Sự kiện diễn ra trong bối cảnh hai bên chuẩn bị bước vào đợt ngừng bắn ngắn hạn.",
+       "context": "Đây là một trong những đợt trao đổi tù binh quy mô lớn giữa hai nước nhằm giảm bớt căng thẳng nhân đạo trước thềm năm mới.",
+       "why_it_matters": "Động thái thể hiện nỗ lực duy trì kênh giao thiệp nhân đạo dù xung đột quân sự vẫn diễn biến phức tạp.",
+       "is_update": true,
+       "url": "https://www.vietnamplus.vn/nga-va-ukraine-trao-doi-700-tu-binh-truoc-them-nam-moi-post1157606.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T16:15:31+00:00",
+       "ai": true,
+       "num": 3,
+       "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6hX17mLmCQ2_TETrJuQM8b7DCrL8Np7D89Qb8dD-w_3rT577DIlyJl9J2PhhZIZ5kg/ttxvn-trao-doi-tu-binh.jpg.avif",
        "fresh": ""
       },
       {
        "cid": 2,
        "category": "geopolitics",
        "severity": "medium",
-       "title": "Phần Lan chi 85 triệu USD mua radar chống drone sau sự cố tên lửa Nga",
-       "summary": "Phần Lan quyết định chi 85 triệu USD mua sắm các hệ thống radar chống drone sau sự cố tên lửa Nga xâm phạm không phận.",
-       "developments": "Hợp đồng mua sắm radar mới của Helsinki diễn ra cùng lúc với động thái bổ sung hệ thống radar thụ động ở biên giới phía đông của Ba Lan.",
-       "context": "Quyết định được đưa ra sau khi tên lửa của Nga đi vào không phận Phần Lan tuần trước, sự việc mà phía Nga giải thích là sự cố ngoài ý muốn.",
-       "why_it_matters": "Động thái này phản ánh xu hướng tăng cường lá chắn phòng thủ tại sườn phía đông của các nước thành viên NATO.",
-       "is_update": true,
-       "url": "https://tuoitre.vn/phan-lan-chi-85-trieu-usd-mua-radar-chong-drone-sau-vu-ten-lua-nga-xam-nhap-100261230064019015.htm",
-       "source": "Tuổi Trẻ",
-       "published": "2026-12-29T23:48:00+00:00",
+       "title": "Mỹ chính thức công bố chiến lược an ninh không gian mới",
+       "summary": "Bộ Quốc phòng Mỹ công bố chiến lược an ninh không gian mới, tập trung vào năng lực tiến công và tác chiến trên không gian.",
+       "developments": "Văn kiện mới đánh dấu sự chuyển dịch quan trọng khi đề cập trực tiếp đến năng lực tiến công quân sự ngoài không gian. Mỹ cũng nhấn mạnh cạnh tranh công nghệ với các đối thủ lớn.",
+       "context": "Chiến lược này thay thế văn kiện cuối năm 2025, phản ánh sự gia tăng cạnh tranh địa chính trị ở tầm cao mới.",
+       "why_it_matters": "Sự thay đổi chính sách quân sự vũ trụ của Mỹ có thể châm ngòi cho cuộc đua vũ trang mới ngoài không gian.",
+       "is_update": false,
+       "url": "https://www.vietnamplus.vn/my-cong-bo-chien-luoc-an-ninh-khong-gian-moi-post1157617.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T23:45:35+00:00",
        "ai": true,
-       "num": 2,
-       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/62da07d4ec2621f9e487865de617b4c3-1798587370509858571650-21-0-1289-2028-crop-1798587502067531417601.png",
+       "num": 4,
+       "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6iKNMm2rI81BJq6XzmwkaR1LQtIkPLxdZo9OXgHdGXWnpLfZkZogUN30K6Cj4-uy3C8DAPiB7_rytBr-BsebU-3g7Ouhbd0Jwy3WDbBpH81xVaW3IEvuypaY2nPH5dd8Ig/ttxvn_nasa-thuc-hien-su-menh-dua-con-nguoi-len-mat-trang-sau-hon-50-nam-8677100.jpg.avif",
        "fresh": ""
       }
      ],
      "first": 1,
-     "last": 2
+     "last": 4
     },
     {
      "key": "economy",
      "label": "Kinh tế – Tài chính toàn cầu",
      "items": [
       {
-       "cid": 185,
+       "cid": 37,
        "category": "economy",
        "severity": "high",
-       "title": "Tin tặc xâm nhập đám mây đánh cắp mã nguồn hai mô hình AI Gemini",
-       "summary": "Google xác nhận tin tặc đã xâm nhập môi trường thử nghiệm trên đám mây và đánh cắp mã nguồn của hai mô hình trí tuệ nhân tạo Gemini.",
-       "developments": "Vụ xâm nhập xảy ra vào dịp Giáng sinh nhằm vào mã nguồn của hai mô hình là Gemini 4 Hydrogen và Gemini 4 Carbon.",
-       "context": "Vụ việc diễn ra trong bối cảnh các tập đoàn công nghệ lớn trên thế giới liên tục trở thành mục tiêu của các cuộc tấn công mạng quy mô lớn.",
-       "why_it_matters": "Sự cố dấy lên lo ngại nghiêm trọng về an toàn tài sản trí tuệ và bảo mật dữ liệu trong cuộc đua phát triển AI toàn cầu.",
+       "title": "Thị trường M&A toàn cầu năm 2026 đạt kỷ kỷ lục 5200 tỷ USD",
+       "summary": "Hoạt động sáp nhập và mua lại toàn cầu bùng nổ trong năm 2026 với tổng giá trị đạt 5.200 tỷ USD nhờ sóng công nghệ.",
+       "developments": "Lĩnh vực trí tuệ nhân tạo, bán dẫn và năng lượng trở thành tâm điểm hút dòng vốn M&A. Hoạt động IPO toàn cầu cũng huy động kỷ kỷ lục 410,3 tỷ USD.",
+       "context": "Sự bùng nổ của dòng vốn công nghệ đã thúc đẩy các tập đoàn tích cực tái cấu trúc và mở rộng quy mô.",
+       "why_it_matters": "Xu hướng M&A mạnh mẽ mở ra cơ hội thu hút vốn đầu tư gián tiếp và hợp tác công nghệ cho các doanh nghiệp Việt Nam.",
        "is_update": false,
-       "url": "https://www.vietnamplus.vn/tin-tac-danh-cap-ma-nguon-cua-hai-mo-hinh-ai-gemini-post1157401.vnp",
+       "url": "https://www.vietnamplus.vn/ai-ban-dan-va-nang-luong-tro-thanh-tam-diem-cac-thuong-vu-ma-toan-cau-post1157600.vnp",
        "source": "VietnamPlus",
-       "published": "2026-12-29T16:02:15+00:00",
+       "published": "2026-12-30T22:20:04+00:00",
        "ai": true,
-       "num": 3,
-       "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFRv1NlxnWFPby6QC_CWkQh-LU4wcFMg46sNwOnY4FNYL/ttxvn-google.jpg.avif",
+       "num": 5,
+       "image": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY13A1MMs63cWIDRE8cFT5zkA/ipo.jpg.avif",
        "fresh": ""
       },
       {
-       "cid": 109,
+       "cid": 74,
        "category": "economy",
        "severity": "medium",
-       "title": "Lãnh đạo các hãng AI hàng đầu thế giới sắp điều trần trước Quốc hội Mỹ",
-       "summary": "Lãnh đạo các tập đoàn công nghệ AI hàng đầu dự kiến sẽ ra điều trần trước Quốc hội Mỹ vào tháng 2 tới do lo ngại về an ninh.",
-       "developments": "Cuộc điều trần dự kiến có sự tham gia của các nhân vật chủ chốt như Elon Musk và Sam Altman khi các nhà lập pháp tìm cách siết chặt quản lý AI.",
-       "context": "Quốc hội Mỹ đang thúc đẩy các dự luật mới nhằm thiết lập quy định kiểm soát và tiêu chuẩn an toàn cho ngành công nghiệp trí tuệ nhân tạo.",
-       "why_it_matters": "Kết quả phiên điều trần có thể định hình lại khung pháp lý quản trị AI toàn cầu và ảnh hưởng tới tốc độ ứng dụng công nghệ của các nước.",
+       "title": "Biên bản họp của Fed phát tín hiệu có thể tăng thêm lãi suất",
+       "summary": "Biên bản cuộc họp tháng 12 của Fed cho thấy các quan chức lo ngại lạm phát và sẵn sàng tăng lãi suất trong thời gian tới.",
+       "developments": "Hầu hết các quan chức Cục Dự trữ Liên bang Mỹ ủng hộ định hướng thắt chặt tiền tệ nhằm kiểm soát áp lực tăng giá. Thị trường tài chính lập tức phản ứng bằng đà giảm của chứng khoán.",
+       "context": "Lạm phát dai dẳng tại Mỹ buộc ngân hàng trung ương phải duy trì chính sách tiền tệ nghiêm ngặt hơn dự kiến.",
+       "why_it_matters": "Khả năng Fed tăng lãi suất có thể làm gia tăng áp lực lên tỷ giá USD/VND và chi phí vay vốn ngoại của doanh nghiệp.",
        "is_update": false,
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPak94RURJMWtpakc2VlVJZS1aMWpXSjVxb0ZGWWVjaXEzWUtkN2RsUjkweC1sbVJpWC1VVXI3bzJ6OVZpeG02SWxyaTZpMFg2LU8ySFFNN0t2Tm9qRl9IdHdobDVGdHpYYmdaUzNmQVZNQWlMRmJrTk53ZVNFVEhELWxIQjlVbkt4VjMySXk1SEhDQkZkTjVqM3JOY1NjcXFkcS02UmxycUxnekpJbUpPbWt6TnlmTjhJN3FV?oc=5",
-       "source": "AP News",
-       "published": "2026-12-29T19:03:00+00:00",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-30T20:50:41+00:00",
        "ai": true,
-       "num": 4,
+       "num": 6,
        "image": "",
+       "fresh": ""
+      },
+      {
+       "cid": 57,
+       "category": "economy",
+       "severity": "medium",
+       "title": "Snap chấp nhận nộp 500 triệu USD dàn xếp các vụ kiện ở Mỹ",
+       "summary": "Công ty chủ quản Snapchat đồng ý chi 500 triệu USD và cải tổ nền tảng nhằm giải quyết cáo buộc gây nghiện cho giới trẻ.",
+       "developments": "Snap thỏa thuận với hàng chục bang tại Mỹ để khép lại các đơn kiện về tính năng gây nghiện đối với thanh thiếu niên. Công ty cam kết thiết lập giới hạn thời gian sử dụng màn hình hàng ngày.",
+       "context": "Các nền tảng mạng xã hội lớn tại Mỹ đang đối mặt với sức ép pháp lý ngày càng tăng từ giới lập pháp và phụ huynh.",
+       "why_it_matters": "Tiền lệ pháp lý này thúc đẩy các tiêu chuẩn quản lý mạng xã hội an toàn hơn cho người dùng trẻ tuổi trên toàn cầu.",
+       "is_update": false,
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-30T21:36:49+00:00",
+       "ai": true,
+       "num": 7,
+       "image": "",
+       "fresh": ""
+      },
+      {
+       "cid": 148,
+       "category": "economy",
+       "severity": "low",
+       "title": "Giới đầu tư chuyển hướng săn tìm doanh nghiệp ứng dụng thành công AI",
+       "summary": "Sau cơn sốt hạ tầng, các nhà đầu tư dần ưu tiên những doanh nghiệp biết ứng dụng AI để giảm chi phí và tăng lợi nhuận.",
+       "developments": "Dòng vốn đầu tư đang dịch chuyển từ các nhà sản xuất chip sang các công ty dịch vụ tích hợp công nghệ AI. Việc tối ưu hóa năng suất trở thành thước đo quan trọng để định giá doanh nghiệp.",
+       "context": "Thị trường tài chính bắt đầu đòi hỏi kết quả kinh doanh thực tế thay vì chỉ dừng lại ở các kỳ vọng công nghệ.",
+       "why_it_matters": "Doanh nghiệp Việt Nam cần đẩy nhanh ứng dụng AI vào vận hành để nâng cao sức cạnh tranh và thu hút dòng vốn quốc tế.",
+       "is_update": false,
+       "url": "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html",
+       "source": "VnExpress",
+       "published": "2026-12-30T17:02:00+00:00",
+       "ai": true,
+       "num": 8,
+       "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/dsc00678-jpg-1798625229-6232-1798625682.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q7kQyZ0JtJUGrHnz940RAg",
        "fresh": ""
       }
      ],
-     "first": 3,
-     "last": 4
+     "first": 5,
+     "last": 8
     },
     {
      "key": "domestic",
      "label": "Thời sự trong nước",
      "items": [
       {
-       "cid": 277,
+       "cid": 357,
        "category": "domestic",
        "severity": "high",
-       "title": "Thu ngân sách nhà nước Việt Nam lần đầu vượt mốc ba triệu tỷ đồng",
-       "summary": "Thu ngân sách nhà nước cả năm 2026 ước đạt hơn 3,13 triệu tỷ đồng, vượt gần 24% so với dự toán đề ra.",
-       "developments": "Theo Bộ Tài chính, tổng thu ngân sách cả năm tăng trưởng 18,3% so với năm trước, tạo nguồn lực vững chắc cho các nhiệm vụ phát triển.",
-       "context": "Kết quả thu khả quan phản ánh sự phục hồi tích cực của nền kinh tế và nỗ lực quản lý tài chính công xuyên suốt năm qua.",
-       "why_it_matters": "Nguồn thu kỷ lục tạo dư địa tài khóa dồi dào để Chính phủ đẩy mạnh đầu tư công và thực hiện các chính sách an sinh xã hội.",
+       "title": "TPHCM thu hút gần 22 tỷ USD vốn FDI trong năm 2026",
+       "summary": "Tổng vốn đầu tư trực tiếp nước ngoài vào TP.HCM năm 2026 đạt gần 22 tỷ USD, đạt gấp đôi so với kế hoạch ban đầu.",
+       "developments": "Kết quả thu hút FDI vượt bậc đã góp phần đưa tốc độ tăng trưởng GRDP của thành phố đạt mức 10,12%. Đây là điểm sáng lớn trong bức tranh kinh tế cả nước năm qua.",
+       "context": "TP.HCM liên tục cải thiện môi trường đầu tư và hạ tầng kỹ thuật để đón dòng vốn chất lượng cao từ quốc tế.",
+       "why_it_matters": "Thành công này khẳng định vị thế đầu tàu kinh tế của TP.HCM và tạo đà tăng trưởng tích cực cho cả nước bước sang năm 2027.",
        "is_update": false,
-       "url": "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html",
+       "url": "https://vnexpress.net/tp-hcm-thu-hut-gan-22-ty-usd-von-fdi-nam-2026-5161884.html",
        "source": "VnExpress",
-       "published": "2026-12-29T13:27:50+00:00",
+       "published": "2026-12-30T11:22:57+00:00",
        "ai": true,
-       "num": 5,
-       "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/wm1-wm1-huy6982-1798548398-8172-1798548417.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vS4prvOdg844Vj8x0uCzvw",
+       "num": 9,
+       "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/2aobor6x7bynkhz1lx5ofaltufbgcn-3283-8916-1798621763.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lj8jvAQygGdu8MGMvKjNHA",
        "fresh": ""
       },
       {
-       "cid": 153,
+       "cid": 529,
        "category": "domestic",
        "severity": "medium",
-       "title": "Xuất khẩu rau quả của Việt Nam lần đầu tiên vượt mốc 10 tỷ USD",
-       "summary": "Kim ngạch xuất khẩu rau quả của Việt Nam lần đầu tiên trong lịch sử vượt mốc 10 tỷ USD nhờ sức mua tăng mạnh từ các thị trường lớn.",
-       "developments": "Cả mười thị trường lớn nhất đều ghi nhận mức tăng trưởng thu mua đột biến, nổi bật nhất là Trung Quốc, Mỹ, Hà Lan và Đức.",
-       "context": "Ngành nông nghiệp Việt Nam tiếp tục mở rộng thị phần xuất khẩu nông sản chất lượng cao sang các thị trường khó tính trong năm 2026.",
-       "why_it_matters": "Thành tựu này củng cố vị thế của nông sản Việt Nam trên thương trường quốc tế và mang lại nguồn thu ngoại tệ quan trọng cho đất nước.",
+       "title": "Bà Mai Kiều Liên thôi giữ chức Tổng giám đốc công ty Vinamilk",
+       "summary": "Bà Mai Kiều Liên sẽ chính thức rời vị trí Tổng giám đốc Vinamilk từ tháng 1 năm 2027 sau hơn 34 năm điều hành.",
+       "developments": "Việc thay đổi nhân sự cấp cao đánh dấu bước chuyển giao thế hệ lãnh đạo tại doanh nghiệp sữa lớn nhất Việt Nam. Quyết định có hiệu lực chính thức từ ngày 21/1/2027.",
+       "context": "Bà Mai Kiều Liên được xem là người có công lớn đưa Vinamilk trở thành thương hiệu quốc gia và vươn tầm quốc tế.",
+       "why_it_matters": "Sự thay đổi người đứng đầu Vinamilk thu hút sự chú ý lớn từ giới đầu tư và thị trường chứng khoán trong nước.",
        "is_update": false,
-       "url": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
-       "source": "VnExpress",
-       "published": "2026-12-29T17:01:00+00:00",
+       "url": "https://www.bbc.com/vietnamese/articles/c6jrrygdgz23o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Tiếng Việt",
+       "published": "2026-12-30T04:58:21+00:00",
        "ai": true,
-       "num": 6,
-       "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/img-1798532114-4788-1798532568.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ei_jnPb04ratZqwC78oHRQ",
+       "num": 10,
+       "image": "https://ichef.bbci.co.uk/ace/ws/480/cpsprodpb/e945/live/84c85180-03f8-11f2-ab2d-b3a3434c66a4.jpg",
+       "fresh": ""
+      },
+      {
+       "cid": 215,
+       "category": "domestic",
+       "severity": "medium",
+       "title": "Hà Nội thí điểm vùng phát thải thấp trong khu vực Vành đai 1",
+       "summary": "Thủ đô Hà Nội tiếp tục điều chỉnh giao thông và triển khai thí điểm vùng phát thải thấp nhằm siết chặt phương tiện hóa thạch.",
+       "developments": "Chính quyền thành phố áp dụng quy định hạn chế phương tiện giao thông gây ô nhiễm và phân luồng phù hợp tại khu vực trung tâm. Xe tải lưu thông vào vùng phát thải thấp cũng phải đăng ký cấp phép.",
+       "context": "Đây là bước đi chiến lược nằm trong đề án cải thiện chất lượng không khí và giảm ô nhiễm môi trường thủ đô.",
+       "why_it_matters": "Chính sách ảnh hưởng trực tiếp đến thói quen di chuyển và hoạt động vận tải hàng hóa của người dân, doanh nghiệp trên địa bàn.",
+       "is_update": false,
+       "url": "https://www.vietnamplus.vn/ha-noi-dieu-chinh-giao-thong-de-thi-diem-vung-phat-thai-thap-trong-vanh-dai-1-post1157597.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T14:59:41+00:00",
+       "ai": true,
+       "num": 11,
+       "image": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc0gQ7_ZUjgmGCecpqDCwgTxZJdoEdBCeRQVAXSgMNmPxT577DIlyJl9J2PhhZIZ5kg/vung-khi-thai-thap-1311.jpg.avif",
+       "fresh": ""
+      },
+      {
+       "cid": 15,
+       "category": "domestic",
+       "severity": "low",
+       "title": "Hà Nội miễn phí vé xe buýt và tàu điện dịp lễ Tết 2027",
+       "summary": "Thành phố Hà Nội quyết định miễn tiền vé xe buýt trợ giá và đường sắt đô thị cho người dân trong các dịp nghỉ lễ năm 2027.",
+       "developments": "Chính sách miễn phí áp dụng cho hệ thống xe buýt trợ giá và hai tuyến đường sắt Cát Linh - Hà Đông, Nhổn - ga Hà Nội. Quyết định nhằm khuyến khích người dân sử dụng phương tiện giao thông công cộng.",
+       "context": "Hà Nội đang đẩy mạnh các giải pháp giảm ùn tắc giao thông và ô nhiễm môi trường trong các dịp cao điểm Tết.",
+       "why_it_matters": "Quy định giúp tiết kiệm chi phí đi lại cho người dân và góp phần hình thành thói quen giao thông xanh tại thủ đô.",
+       "is_update": false,
+       "url": "https://www.vietnamplus.vn/ha-noi-mien-tien-ve-xe-buyt-duong-sat-do-thi-trong-dip-nghi-le-tet-nam-2027-post1157612.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T23:09:11+00:00",
+       "ai": true,
+       "num": 12,
+       "image": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36TWdH1JUE3duhewDOEkJxsXkcThcWMJOWm_xwakPCitVfxQjg3lI9L1srrMubQukXQOpKvFuYfVPm7vUWF231LqyphvjdBd_zLNHpJyzYa5XfBNyX2xyu_q0aAzqFYvG-w/vna-potal-ha-noi-mien-tien-ve-xe-buyt-duong-sat-do-thi-trong-dip-nghi-le-tet-nam.jpg.avif",
        "fresh": ""
       }
      ],
-     "first": 5,
-     "last": 6
+     "first": 9,
+     "last": 12
     }
    ]
   },
@@ -297,248 +410,248 @@
      "label": "Công nghệ – AI",
      "items": [
       {
-       "cid": 30,
+       "cid": 49,
        "category": "tech_ai",
-       "severity": "medium",
-       "title": "Quốc hội Mỹ triệu tập các lãnh đạo tập đoàn công nghệ điều trần về AI",
-       "summary": "Các lãnh đạo công nghệ hàng đầu như Elon Musk và Sam Altman sẽ phải ra điều trần trước Quốc hội Mỹ nhằm phục vụ dự thảo quản lý AI.",
-       "developments": "Hạ viện Mỹ lên kế hoạch mời lãnh đạo của Tesla, OpenAI, Meta và Anthropic tham gia phiên điều trần về rủi ro và tác động của trí tuệ nhân tạo.",
-       "context": "Các nghị sĩ Mỹ thuộc đảng Dân chủ đang thúc đẩy các khuôn khổ pháp lý chặt chẽ hơn để giám sát sự bùng nổ của AI tạo sinh.",
-       "why_it_matters": "Quy định mới từ chính phủ Mỹ có thể định hình tiêu chuẩn an toàn công nghệ trên quy mô toàn cầu, tác động đến cả doanh nghiệp phần mềm tại Việt Nam.",
+       "severity": "high",
+       "title": "Các ứng dụng AI Mỹ và Trung Quốc cạnh tranh gay gắt tại Việt Nam",
+       "summary": "Ứng dụng AI Trung Quốc đang bám đuổi sát sao các đối thủ Mỹ về số lượt tải tại Việt Nam trong năm 2026.",
+       "developments": "Dữ liệu năm 2026 cho thấy các công cụ trí tuệ nhân tạo từ Trung Quốc có lượng tải xuống áp sát phần mềm Mỹ tại thị trường Việt Nam. Tuy nhiên, các nhà phát triển Trung Quốc vẫn gặp nhiều thách thức trong việc thuyết phục người dùng trả phí và sử dụng thường xuyên.",
+       "context": "Việt Nam đang trở thành thị trường tiềm năng đối với các sản phẩm AI cá nhân hóa và công cụ hỗ trợ công việc.",
+       "why_it_matters": "Sự cạnh tranh này giúp người dùng Việt Nam có thêm nhiều lựa chọn công nghệ AI, đồng thời thúc đẩy các nền tảng nâng cao chất lượng dịch vụ.",
        "is_update": false,
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-       "source": "Reuters",
-       "published": "2026-12-29T22:50:13+00:00",
+       "url": "https://vnexpress.net/ai-my-trung-quoc-trong-cuoc-dua-thu-hut-nguoi-dung-viet-5161131.html",
+       "source": "VnExpress",
+       "published": "2026-12-30T22:00:00+00:00",
        "ai": true,
-       "num": 7,
-       "image": "",
+       "num": 13,
+       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-lq-07978-1798467004-4453-1798467757.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zmMGqOoBv2Ak5RUseq8BzQ",
        "fresh": ""
       },
       {
-       "cid": 33,
+       "cid": 60,
        "category": "tech_ai",
        "severity": "medium",
-       "title": "Anthropic dừng thu thập dữ liệu thiết bị người dùng sau làn sóng phản đối",
-       "summary": "Anthropic thông báo gỡ bỏ tính năng quét thiết bị người dùng trên ứng dụng Claude cho máy tính sau phản ứng gay gắt về quyền riêng tư.",
-       "developments": "Tính năng phát hiện gian lận ẩn trên ứng dụng máy tính của Claude đã âm thầm thu thập lượng lớn dữ liệu thiết bị mà không thông báo trước.",
-       "context": "Anthropic đang nỗ lực ngăn chặn tình trạng lạm dụng mô hình AI trái phép, nhưng vấp phải chỉ trích mạnh mẽ từ cộng đồng người dùng và chuyên gia công nghệ.",
-       "why_it_matters": "Sự việc nhắc nhở người dùng và doanh nghiệp cần cẩn trọng hơn với quyền riêng tư dữ liệu khi cài đặt các phần mềm trợ lý AI trên máy tính.",
+       "title": "Snap đồng ý chi 350 triệu USD để dàn xếp các cáo buộc tại Mỹ",
+       "summary": "Công ty chủ quản Snapchat đạt thỏa thuận dàn xếp các vụ kiện liên quan đến tác hại với giới trẻ.",
+       "developments": "Snap thỏa thuận trả khoảng 350 triệu USD cho 38 bang cùng một số vùng lãnh thổ tại Mỹ. Ngoài khoản tiền phạt, công ty cam kết bổ sung giới hạn thời gian sử dụng và chặn thông báo ban đêm đối với thanh thiếu niên.",
+       "context": "Các nền tảng mạng xã hội lớn tại Mỹ đang đối mặt với đợt giám sát pháp lý gắt gao về nguy cơ gây nghiện ở trẻ em.",
+       "why_it_matters": "Thỏa thuận này tạo tiền lệ quan trọng cho việc quản lý an toàn trên mạng xã hội đối với người dùng nhỏ tuổi trên toàn thế giới.",
        "is_update": false,
-       "url": "https://www.vietnamplus.vn/anthropic-dung-thu-nghiem-thu-thap-du-lieu-nguoi-dung-do-lo-ngai-quyen-rieng-tu-post1157405.vnp",
-       "source": "VietnamPlus",
-       "published": "2026-12-29T22:49:14+00:00",
+       "url": "https://www.gsmarena.com/snapchats_350_million_settlement_brings_teen_time_limits_and_nighttime_restrictions-news-76124.php",
+       "source": "GSMArena",
+       "published": "2026-12-30T21:31:02+00:00",
        "ai": true,
-       "num": 8,
-       "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6tzz6DC3Bv64N9Joj-bY6vW5BS0jPfd441BDIFUiX4gY/vnp-anthropic.png.avif",
+       "num": 14,
+       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/snapchat-settlement/-184x111/gsmarena_000.jpg",
        "fresh": ""
       }
      ],
-     "first": 7,
-     "last": 8
+     "first": 13,
+     "last": 14
     },
     {
      "key": "mobile",
      "label": "Điện thoại – Mobile",
      "items": [
       {
-       "cid": 143,
+       "cid": 175,
+       "category": "mobile",
+       "severity": "high",
+       "title": "Samsung dự kiến ra mắt thế hệ Galaxy S27 vào ngày 17 tháng 2",
+       "summary": "Tập đoàn công nghệ Samsung được cho là đã ấn định thời điểm tổ chức sự kiện Unpacked đầu năm 2027.",
+       "developments": "Báo cáo mới tiết lộ sự kiện Samsung Unpacked ra mắt dòng điện thoại flagship Galaxy S27 sẽ diễn ra vào ngày 17/2/2027. Đây là sự kiện quan trọng nhất năm của hãng nhằm giới thiệu các mẫu điện thoại cao cấp thế hệ mới.",
+       "context": "Dòng Galaxy S luôn là đối thủ cạnh tranh trực tiếp với iPhone của Apple trên thị trường smartphone cao cấp.",
+       "why_it_matters": "Sự kiện thu hút sự chú ý lớn từ cộng đồng công nghệ và người tiêu dùng Việt Nam yêu thích các sản phẩm Samsung.",
+       "is_update": false,
+       "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+       "source": "GSMArena",
+       "published": "2026-12-30T16:01:01+00:00",
+       "ai": true,
+       "num": 15,
+       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-unpacked-february/-184x111/gsmarena_000.jpg",
+       "fresh": ""
+      },
+      {
+       "cid": 159,
        "category": "mobile",
        "severity": "medium",
-       "title": "Samsung cập nhật tính năng hỗ trợ thính lực chuẩn y tế cho Galaxy Buds",
-       "summary": "Samsung bắt đầu tung bản cập nhật được cơ quan y tế Mỹ phê duyệt, biến tai nghe không dây Galaxy Buds thành thiết bị trợ thính.",
-       "developments": "Bản cập nhật được gửi tới người dùng Galaxy Buds 3 Pro và Buds 4 Pro tại Mỹ, bổ sung chế độ cải thiện khả năng nghe và bảo vệ thính lực dài hạn.",
-       "context": "Cơ quan Quản lý Thực phẩm và Dược phẩm Mỹ (FDA) gần đây đã nới lỏng quy định cho phép tai nghe tiêu dùng hỗ trợ các tính năng trợ thính cơ bản.",
-       "why_it_matters": "Tính năng này giúp người suy giảm thính lực tiếp cận giải pháp hỗ trợ chi phí thấp mà không cần thiết bị y tế đắt đỏ.",
+       "title": "Samsung Galaxy S28 Ultra được dự đoán nâng cấp mạnh camera ống kính tele",
+       "summary": "Nguồn tin rò rỉ cho thấy Samsung sẽ cải tiến vượt bậc khả năng thu phóng trên dòng máy S28 Ultra.",
+       "developments": "Mặc dù thế hệ Galaxy S27 Ultra sắp tới có thể chỉ cải thiện nhẹ camera thu phóng, báo cáo mới xác nhận dòng Galaxy S28 Ultra tiếp theo sẽ nhận nâng cấp lớn cho ống kính tele. Động thái này nhằm lấy lại vị thế dẫn đầu về chụp ảnh từ xa.",
+       "context": "Samsung từng nhận nhiều ý kiến trái chiều khi điều chỉnh thông số camera tele trên các thế hệ Galaxy S gần đây.",
+       "why_it_matters": "Nâng cấp hứa hẹn mang tới chất lượng hình ảnh thu phóng tốt hơn cho người dùng yêu thích chụp ảnh trên di động.",
        "is_update": false,
-       "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+       "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
        "source": "9to5Google",
-       "published": "2026-12-29T17:10:00+00:00",
+       "published": "2026-12-30T16:35:00+00:00",
        "ai": true,
-       "num": 9,
-       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-buds-4-pro-1.jpg?quality=82&strip=all&w=1600",
+       "num": 16,
+       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/S26-Ultra-camera.jpg?quality=82&strip=all&w=1600",
        "fresh": ""
       },
       {
-       "cid": 388,
+       "cid": 120,
        "category": "mobile",
        "severity": "medium",
-       "title": "Honor trình làng mẫu điện thoại X6f sở hữu màn hình phụ kèm pin khủng",
-       "summary": "Honor chính thức giới thiệu mẫu smartphone giá rẻ X6f với điểm nhấn là màn hình phụ 2 inch ở mặt lưng và viên pin 7.000 mAh.",
-       "developments": "Chiếc điện thoại vừa được mở bán tại Kazakhstan, trang bị màn hình nhỏ độc đáo nằm ngay trong cụm camera sau cùng viên pin dung lượng lớn.",
-       "context": "Honor liên tục đẩy mạnh các thiết kế pin siêu lớn và tính năng hiển thị độc lạ để tạo ưu thế cạnh tranh ở phân khúc phổ thông.",
-       "why_it_matters": "Thiết bị cho thấy xu hướng đưa công nghệ màn hình phụ và dung lượng pin lớn xuống dòng máy phổ thông đang ngày càng phổ biến.",
+       "title": "Samsung xác nhận lỗi đo chỉ số HRV trên dòng đồng hồ Galaxy Watch",
+       "summary": "Lỗi phần mềm trên hệ điều hành One UI 9 khiến kết quả đo biến thiên nhịp tim bị sai lệch.",
+       "developments": "Samsung xác nhận một sự cố phần mềm trên One UI 9 làm sai lệch chỉ số biến thiên nhịp tim (HRV) trên Galaxy Watch. Hãng khuyến cáo người dùng tạm thời không tin tưởng dữ liệu này và cho biết bản cập nhật sửa lỗi sẽ sớm được phát hành.",
+       "context": "Chỉ số HRV là tính năng theo dõi sức khỏe quan trọng trên các thiết bị đeo thông minh hiện nay.",
+       "why_it_matters": "Thông tin giúp người dùng Galaxy Watch tại Việt Nam nắm bắt sự cố và tránh lo lắng trước các chỉ số sức khỏe bất thường.",
        "is_update": false,
-       "url": "https://www.gsmarena.com/honor_x6f_launches_with_a_screen_on_the_back_and_a_7000_mah_battery-news-76094.php",
-       "source": "GSMArena",
-       "published": "2026-12-29T10:54:02+00:00",
+       "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+       "source": "9to5Google",
+       "published": "2026-12-30T18:12:12+00:00",
        "ai": true,
-       "num": 10,
-       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-x6f-official/-184x111/gsmarena_000.jpg",
+       "num": 17,
+       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-watch-9-11.jpg?quality=82&strip=all&w=1600",
        "fresh": ""
       },
       {
-       "cid": 421,
+       "cid": 415,
        "category": "mobile",
        "severity": "low",
-       "title": "Oppo chốt lịch ra mắt dòng điện thoại Reno17 vào đầu tháng 1 tới",
-       "summary": "Oppo thông báo sẽ chính thức phát hành dòng điện thoại thông minh Reno17 tại thị trường Ấn Độ vào ngày 7 tháng 1 năm 2027.",
-       "developments": "Sự kiện ra mắt bao gồm các phiên bản Reno17 tiêu chuẩn và Reno17c, tập trung nâng cấp mạnh mẽ vào cảm biến và thuật toán xử lý ảnh chụp.",
-       "context": "Dòng Reno là sản phẩm chủ lực tầm trung - cận cao cấp của Oppo tại các thị trường châu Á với doanh số lớn.",
-       "why_it_matters": "Dòng Reno mới thường sớm được đưa về phân phối chính hãng tại Việt Nam sau khi ra mắt tại các thị trường quốc tế.",
+       "title": "Honor chính thức mở bán máy tính bảng X10 Note sở hữu pin 9.000 mAh",
+       "summary": "Mẫu máy tính bảng mới của Honor sở hữu màn hình 7,5 inch cùng dung lượng pin ấn tượng.",
+       "developments": "Honor chính thức mở bán thiết bị Tablet X10 Note tại thị trường Trung Quốc đúng như kế hoạch cuối năm. Máy trang bị màn hình 7,5 inch kèm viên pin 9.000 mAh dù được đặt tên theo dòng máy tính bảng.",
+       "context": "Phân khúc máy tính bảng cỡ nhỏ và phablet đang nhận được sự quan tâm trở lại từ các nhà sản xuất.",
+       "why_it_matters": "Sản phẩm cung cấp thêm lựa chọn thiết bị giải trí màn hình lớn với thời lượng pin dồi dào cho người dùng.",
        "is_update": false,
-       "url": "https://www.gsmarena.com/oppo_reno17_series_launches_january_7_here_are_some_camera_samples-news-76091.php",
+       "url": "https://www.gsmarena.com/honor_tablet_x10_note_is_official_with_a_75_inch_display_and_a_9000_mah_battery-news-76109.php",
        "source": "GSMArena",
-       "published": "2026-12-29T09:24:38+00:00",
+       "published": "2026-12-30T09:47:02+00:00",
        "ai": true,
-       "num": 11,
-       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/oppo-reno17-camera/-184x111/gsmarena_000.jpg",
-       "fresh": ""
-      },
-      {
-       "cid": 110,
-       "category": "mobile",
-       "severity": "low",
-       "title": "Điện thoại gập Motorola Razr Flex 27 bất ngờ xuất hiện sớm trên mạng",
-       "summary": "Mẫu điện thoại màn hình gập bản rộng đầu tiên của Motorola đã bị lộ diện và niêm yết bán trên eBay Italy trước ngày ra mắt chính thức.",
-       "developments": "Chiếc Motorola Razr Flex 27 dự kiến trình làng tại triển lãm CES 2027 nhưng đã bất ngờ xuất hiện thông số và hình ảnh thực tế trên trang đấu giá.",
-       "context": "Motorola đang đẩy mạnh phân khúc smartphone gập để cạnh tranh thị phần với dòng Galaxy Z Fold và Z Flip của Samsung.",
-       "why_it_matters": "Thị trường điện thoại gập đầu năm 2027 tiếp tục nóng lên với nhiều kiểu dáng bản rộng mới lạ từ các hãng lớn.",
-       "is_update": false,
-       "url": "https://www.gsmarena.com/the_motorola_razr_flex_27_gets_prematurely_listed_on_ebay-news-76102.php",
-       "source": "GSMArena",
-       "published": "2026-12-29T19:02:02+00:00",
-       "ai": true,
-       "num": 12,
-       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-ebay/-184x111/gsmarena_000.jpg",
+       "num": 18,
+       "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-tablet-x10-note-ofic/-184x111/gsmarena_00.jpg",
        "fresh": ""
       }
      ],
-     "first": 9,
-     "last": 12
+     "first": 15,
+     "last": 18
     },
     {
      "key": "science_health",
      "label": "Khoa học – Y tế",
      "items": [
       {
-       "cid": 51,
+       "cid": 14,
        "category": "science_health",
        "severity": "high",
-       "title": "Cảnh báo lỗ hổng an toàn thông tin tại các bệnh viện Việt Nam",
-       "summary": "Các chuyên gia cảnh báo hệ thống bệnh viện dễ bị mã độc tấn công làm ngưng trệ cấp cứu trong bối cảnh dữ liệu y tế ngày càng tập trung.",
-       "developments": "Mã độc tống tiền có thể vô hiệu hóa quy trình tiếp nhận và quản lý bệnh án điện tử, ảnh hưởng trực tiếp đến tính mạng bệnh nhân.",
-       "context": "Ngành y tế đang đẩy mạnh chuyển đổi số và liên thông dữ liệu hồ sơ bệnh án toàn quốc nhưng đầu tư cho an toàn thông tin còn hạn chế.",
-       "why_it_matters": "Các cơ sở khám chữa bệnh tại Việt Nam cần khẩn trương rà soát hệ thống và sao lưu dữ liệu để ngăn ngừa sự cố an ninh mạng gây hậu quả nghiêm trọng.",
+       "title": "Israel ứng dụng trí tuệ nhân tạo đột phá trong công nghệ điều trị ung thư",
+       "summary": "Hệ thống ADVA X3 giúp giảm tới 80% chi phí sản xuất và rút ngắn đáng kể thời gian điều trị ung thư.",
+       "developments": "Các nhà khoa học Israel phát triển hệ thống ADVA X3 tích hợp cảm biến và AI nhằm tự động hóa quy trình điều trị ung thư. Công nghệ mới giúp hạ chi phí sản xuất tới 80% và rút ngắn thời gian chuẩn bị tế bào điều trị từ nhiều tuần xuống còn vài ngày.",
+       "context": "Liệu pháp tế bào trong điều trị ung thư hiện nay có giá thành rất cao và quy trình phức tạp.",
+       "why_it_matters": "Đột phá này mở ra cơ hội tiếp cận các phương pháp chữa ung thư tiên tiến với chi phí rẻ hơn cho bệnh nhân trên toàn thế giới.",
        "is_update": false,
-       "url": "https://vnexpress.net/benh-vien-mong-manh-truoc-nguy-co-bi-tan-cong-mang-5161475.html",
-       "source": "VnExpress",
-       "published": "2026-12-29T22:00:00+00:00",
+       "url": "https://www.vietnamplus.vn/israel-phat-trien-cong-nghe-mo-rong-tiep-can-dieu-tri-ung-thu-post1157613.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T23:09:41+00:00",
        "ai": true,
-       "num": 13,
-       "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/233a4874-1798532473-7200-1798532663.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=e9Zx9QkfltrfVx_QuQXqhA",
+       "num": 19,
+       "image": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2OzK6LUtvS7cABrJ9-eyXabrL0SDAaDPkhfVwVBvDK-M/0809-te-bao-ung-thu.jpg.avif",
        "fresh": ""
       },
       {
-       "cid": 71,
+       "cid": 17,
+       "category": "science_health",
+       "severity": "high",
+       "title": "Bác sĩ cảnh báo thói quen ăn uống kém lành mạnh ở người trẻ",
+       "summary": "Ca bệnh ung thư trực tràng ở thiếu niên 17 tuổi gióng lên hồi chuông cảnh báo về sức khỏe người trẻ.",
+       "developments": "Một bệnh nhân 17 tuổi tại Việt Nam bị ung thư trực tràng tái phát và di căn sau một năm phẫu thuật kết hợp hóa trị. Ca bệnh khiến các bác sĩ đưa ra cảnh báo khẩn cấp về thói quen sinh hoạt và ăn uống thiếu lành mạnh của giới trẻ.",
+       "context": "Tỷ lệ mắc các bệnh lý ung thư đường tiêu hóa đang có xu hướng trẻ hóa trong những năm gần đây.",
+       "why_it_matters": "Lời cảnh báo giúp nâng cao nhận thức cộng đồng về việc chủ động điều chỉnh chế độ ăn uống và đi khám sức khỏe định kỳ.",
+       "is_update": false,
+       "url": "https://vnexpress.net/thieu-nien-17-tuoi-ung-thu-truc-trang-bac-si-canh-bao-thoi-quen-an-uong-o-nguoi-tre-5161217.html",
+       "source": "VnExpress",
+       "published": "2026-12-30T23:02:00+00:00",
+       "ai": true,
+       "num": 20,
+       "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/screenshot-at-1798507531-1946-1798507832.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c0j358z_ICb5x7QtRaPj7A",
+       "fresh": ""
+      },
+      {
+       "cid": 338,
        "category": "science_health",
        "severity": "medium",
-       "title": "Dịch sởi bùng phát mạnh tại Mỹ khi số ca nhiễm tiến sát mốc kỷ lục",
-       "summary": "Dịch bệnh sởi tại Mỹ đang gia tăng nhanh chóng và có nguy cơ vượt ngưỡng 10.000 ca mắc do tỷ lệ tiêm phòng sụt giảm.",
-       "developments": "Số ca mắc sởi mới liên tục tăng cao tại nhiều bang, đẩy tổng số người nhiễm tiến sát mức kỷ lục và gây quá tải tại các cơ sở nhi khoa.",
-       "context": "Sởi là bệnh truyền nhiễm có tốc độ lây lan rất cao, dễ gây biến chứng nguy hiểm ở trẻ nhỏ khi tỷ lệ miễn dịch cộng đồng suy yếu.",
-       "why_it_matters": "Tình hình dịch bệnh quốc tế gia tăng là lời cảnh báo để y tế dự phòng trong nước tăng cường kiểm soát và đẩy mạnh bao phủ tiêm chủng cho trẻ nhỏ.",
+       "title": "Giải thích nguyên nhân một số người mệt mỏi nhiều sau khi tiêm vắc xin",
+       "summary": "Mức độ phản ứng phụ sau tiêm vắc xin phụ thuộc vào cách hệ miễn dịch của mỗi cá nhân phản ứng.",
+       "developments": "Các chuyên gia y tế giải thích hiện tượng sốt, đau nhức và mệt mỏi ở mỗi người sau tiêm vắc xin có sự khác biệt rõ rệt. Nguyên nhân xuất phát từ đáp ứng miễn dịch riêng biệt của từng cơ thể đối với mũi tiêm.",
+       "context": "Phản ứng sau tiêm là chủ đề thường gặp khiến nhiều người lo lắng khi thực hiện tiêm chủng.",
+       "why_it_matters": "Thông tin giúp người dân hiểu rõ cơ chế bảo vệ của vắc xin và yên tâm hơn khi gặp các tác dụng phụ thông thường.",
        "is_update": false,
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
-       "source": "AP News",
-       "published": "2026-12-29T21:13:00+00:00",
+       "url": "https://vnexpress.net/vi-sao-mot-so-nguoi-met-nhieu-sau-khi-tiem-vaccine-5161947.html",
+       "source": "VnExpress",
+       "published": "2026-12-30T12:00:00+00:00",
        "ai": true,
-       "num": 14,
-       "image": "",
+       "num": 21,
+       "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/medium-vecteezy-sick-influenza-3911-1545-1798624125.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=8rLwvEyA-uz-EFbUGBF3Rg",
        "fresh": ""
       },
       {
-       "cid": 34,
+       "cid": 410,
        "category": "science_health",
-       "severity": "low",
-       "title": "Phi hành gia ISS bước vào giai đoạn cuối sửa chữa hệ thống làm mát",
-       "summary": "Các phi hành gia trên Trạm Vũ trụ Quốc tế đã thực hiện chuyến đi bộ ngoài không gian để hoàn tất việc sửa chữa hệ thống làm mát bị sự cố.",
-       "developments": "Hai phi hành gia thuộc NASA và Cơ quan Vũ trụ Canada đã ra ngoài không gian để thay thế và khắc phục cụm máy bơm điều hòa nhiệt độ.",
-       "context": "Hệ thống làm mát giữ vai trò sinh tồn trọng yếu nhằm ổn định nhiệt độ cho các khoang sinh hoạt và thiết bị nghiên cứu trên trạm ISS.",
-       "why_it_matters": "Việc hoàn tất sửa chữa đảm bảo môi trường vận hành an toàn cho trạm vũ trụ quốc tế trong các chu kỳ hoạt động tiếp theo.",
+       "severity": "medium",
+       "title": "Phát hiện hội chứng di truyền gây vô sinh từ biểu hiện mất khứu giác",
+       "summary": "Nam bệnh nhân đi khám do mất khứu giác bất ngờ được chẩn đoán mắc hội chứng di truyền ảnh hưởng sinh sản.",
+       "developments": "Một nam bệnh nhân 27 tuổi đến khám vì mất khứu giác đã được các bác sĩ phát hiện mắc hội chứng di truyền hiếm gặp. Bệnh lý này gây thiếu hụt hormone sinh dục và trực tiếp ảnh hưởng tới khả năng sinh sản.",
+       "context": "Một số triệu chứng tưởng chừng không liên quan lại có thể là dấu hiệu cảnh báo của rối loạn nội tiết nghiêm trọng.",
+       "why_it_matters": "Trường hợp này nhắc nhở người dân không nên chủ quan trước các bất thường về khứu giác hay giác quan trên cơ thể.",
        "is_update": false,
-       "url": "https://www.vietnamplus.vn/iss-buoc-vao-giai-doan-cuoi-sua-chua-he-thong-lam-mat-post1157404.vnp",
-       "source": "VietnamPlus",
-       "published": "2026-12-29T22:46:09+00:00",
+       "url": "https://vnexpress.net/mat-khuu-giac-phat-hien-benh-ly-gay-vo-sinh-5161840.html",
+       "source": "VnExpress",
+       "published": "2026-12-30T10:00:00+00:00",
        "ai": true,
-       "num": 15,
-       "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFVhUelx5PKcPHpeo9Xv5O487rwqiTf1XER6BGktEJl54/ttxvn-iss.jpg.avif",
-       "fresh": ""
-      },
-      {
-       "cid": 41,
-       "category": "science_health",
-       "severity": "low",
-       "title": "Nghiên cứu đới đứt gãy sông Ba hé lộ di sản địa chất độc đáo",
-       "summary": "Các nhà khoa học công bố kết quả nghiên cứu đới đứt gãy sông Ba giúp làm sáng tỏ lịch sử kiến tạo và giá trị địa chất tại Phú Yên.",
-       "developments": "Công trình giải mã quá trình hình thành các hồ nước cổ và đồng bằng Tuy Hòa, cung cấp cơ sở khoa học để xây dựng hồ sơ công viên địa chất toàn cầu.",
-       "context": "Tỉnh Phú Yên đang hoàn thiện các tiêu chí để đưa công viên địa chất địa phương gia nhập mạng lưới Công viên địa chất toàn cầu UNESCO.",
-       "why_it_matters": "Nghiên cứu góp phần bảo tồn tài nguyên thiên nhiên và mở rộng tiềm năng phát triển du lịch khoa học bền vững tại miền Trung.",
-       "is_update": false,
-       "url": "https://www.vietnamplus.vn/giai-ma-doi-dut-gay-song-ba-va-di-san-dia-chat-phu-yen-post1157066.vnp",
-       "source": "VietnamPlus",
-       "published": "2026-12-29T22:35:00+00:00",
-       "ai": true,
-       "num": 16,
-       "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb_gR9yLp5Rlga6H7uREYYyGESnN9Dr9yupgRUfTykBFS-lJDvwt_Qv1AGqZMNa2euQ/ttxvn_cong-vien-dia-chat-phu-yen.jpg.avif",
+       "num": 22,
+       "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/c2169-still002-1798614534-2296-1798614585.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=cQBwzxna_W7OnRBy-YVYeg",
        "fresh": ""
       }
      ],
-     "first": 13,
-     "last": 16
+     "first": 19,
+     "last": 22
     },
     {
      "key": "environment",
      "label": "Môi trường – Khí hậu",
      "items": [
       {
-       "cid": 3,
+       "cid": 5,
        "category": "environment",
        "severity": "high",
-       "title": "Bão lớn càn quét nước Mỹ khiến bốn người chết và mất điện diện rộng",
-       "summary": "Đợt bão mùa đông dữ dội tấn công bờ đông nước Mỹ khiến ít nhất bốn người thiệt mạng và hơn nửa triệu hộ dân mất điện.",
-       "developments": "Mưa bão lớn gây ngập lụt nghiêm trọng các tuyến đường huyết mạch, quật đổ hạ tầng điện lực trong khi bờ tây nước Mỹ đang chuẩn bị đón đợt bão tiếp theo.",
-       "context": "Thời tiết cực đoan liên tiếp đổ bộ vào nước Mỹ trong tuần qua làm tê liệt giao thông hàng không và gián đoạn đời sống của hàng triệu người.",
-       "why_it_matters": "Hiện tượng bão lũ dồn dập phản ánh sự gia tăng của các hình thái thời tiết cực đoan toàn cầu dưới tác động của biến đổi khí hậu.",
+       "title": "Bắc Bộ chuẩn bị đón đợt không khí lạnh mạnh từ đêm 31 tháng 12",
+       "summary": "Đợt không khí lạnh sẽ tràn xuống miền Bắc từ đêm giao thừa và tiếp tục lan sang Trung Bộ.",
+       "developments": "Khoảng đêm 31/12 và ngày 1/1/2027, không khí lạnh sẽ ảnh hưởng đến khu vực Đông Bắc Bộ, sau đó lan ra toàn Bắc Bộ và Bắc Trung Bộ. Thời tiết chuyển rét, vùng núi cao có khả năng xuất hiện rét đậm.",
+       "context": "Đợt rét diễn ra đúng thời điểm người dân cả nước bước vào kỳ nghỉ đón năm mới 2027.",
+       "why_it_matters": "Người dân vùng núi và miền Bắc cần chủ động các biện pháp giữ ấm và bảo vệ sức khỏe trong dịp Tết Dương lịch.",
        "is_update": false,
-       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-       "source": "BBC",
-       "published": "2026-12-29T23:46:29+00:00",
+       "url": "https://www.vietnamplus.vn/tu-dem-3112-khong-khi-lanh-tran-xuong-bac-bo-post1157616.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T23:31:59+00:00",
        "ai": true,
-       "num": 17,
-       "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+       "num": 23,
+       "image": "https://media.vietnamplus.vn/images/XYcVGR54G-FLXrshPLIAl-XN7qUqXVqzk4vOdpmeU43ngtZ4DVg0ZnNr7yDPlsnAO68Kok39VxEegRpLRCZeeA/ttxvn-khong-khi-lanh-2512.jpg.avif",
        "fresh": ""
       },
       {
-       "cid": 18,
+       "cid": 59,
        "category": "environment",
-       "severity": "medium",
-       "title": "Miền Bắc tiếp tục rét đậm trong khi Nam Bộ duy trì nắng ấm cuối năm",
-       "summary": "Bắc Bộ và Bắc Trung Bộ tiếp tục chìm trong khối không khí rét sâu, trong khi khu vực Nam Bộ duy trì hình thái ngày nắng ráo dịp cuối năm.",
-       "developments": "Theo dự báo, ngày và đêm 30/12, các tỉnh phía Bắc duy trì nền nhiệt thấp; khu vực cao nguyên và Nam Bộ tiếp tục nắng ráo đến Tết Dương lịch.",
-       "context": "Miền Bắc đang trải qua đợt rét đậm kéo dài của mùa đông, ảnh hưởng đáng kể đến sinh hoạt và hoạt động sản xuất nông nghiệp.",
-       "why_it_matters": "Người dân các tỉnh vùng cao cần chủ động các biện pháp giữ ấm cho cây trồng, vật nuôi và phòng ngừa bệnh hô hấp cho người già, trẻ nhỏ.",
+       "severity": "high",
+       "title": "Bão lớn gây ngập lụt nghiêm trọng và làm gián đoạn giao thông tại California",
+       "summary": "Trận bão mùa đông dữ dội tiếp tục càn quét bang California gây ngập đường và chìm nhiều phương tiện.",
+       "developments": "Bão lớn kèm mưa dầm và gió mạnh đã gây ngập lụt nghiêm trọng tại nhiều tuyến phố ở California, làm nhiều xe hơi bị nhấn chìm. Cơ quan khí tượng cảnh báo mưa tuyết và thời tiết xấu có thể kéo dài qua dịp năm mới.",
+       "context": "Trận bão bùng phát nối tiếp đợt thời tiết khắc nghiệt quét qua vùng Đông Bắc Mỹ trước đó.",
+       "why_it_matters": "Thiên tai gây ảnh hưởng lớn đến đời sống, lịch trình di chuyển và hoạt động chào đón năm mới của cộng đồng tại Mỹ.",
        "is_update": true,
-       "url": "https://www.vietnamplus.vn/thoi-tiet-ngay-3012-bac-bo-va-bac-trung-bo-tiep-tuc-ret-nam-bo-ngay-nang-post1157408.vnp",
-       "source": "VietnamPlus",
-       "published": "2026-12-29T23:06:12+00:00",
+       "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC",
+       "published": "2026-12-30T21:31:57+00:00",
        "ai": true,
-       "num": 18,
-       "image": "https://media.vietnamplus.vn/images/XYcVGR54G-FLXrshPLIAl6ZDDPiZzvH3FdzrOntE99pEHEwo_30tZNbzN-jBJYyXwBfPIdmDmL_Nsox_jKwmRg/ttxvn-khong-khi-lanh-tang-cuong-1404.jpg.avif",
+       "num": 24,
+       "image": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/df2e/live/02b13f50-0497-11f2-857b-116d6e26972c.jpg",
        "fresh": ""
       }
      ],
-     "first": 17,
-     "last": 18
+     "first": 23,
+     "last": 24
     }
    ]
   },
@@ -551,908 +664,798 @@
      "label": "An ninh mạng – Dữ liệu cá nhân & Chuyển đổi số",
      "items": [
       {
-       "cid": 344,
+       "cid": 232,
        "category": "cyber_digital",
-       "severity": "medium",
-       "title": "Hai sinh viên phát hiện lỗ hổng kiểm soát thiết bị thu sóng Starlink",
-       "summary": "Hai sinh viên tại Áo đã tìm ra lỗ hổng bảo mật cho phép giành quyền kiểm soát ăng-ten thu nhận tín hiệu vệ tinh Starlink mà không cần tiếp cận trực tiếp.",
-       "developments": "Các nhà nghiên cứu phát hiện lỗ hổng trong phần cứng và phần mềm điều khiển ăng-ten của SpaceX, từ đó giành quyền truy cập thiết bị từ xa.",
-       "context": "Starlink là mạng lưới vệ tinh viễn thông quỹ đạo thấp do SpaceX vận hành, cung cấp dịch vụ Internet vệ tinh trên toàn cầu.",
-       "why_it_matters": "Phát hiện này cảnh báo các nguy cơ bảo mật trong chuỗi thiết bị đầu cuối Internet vệ tinh, lĩnh vực đang mở rộng nhanh chóng.",
+       "severity": "high",
+       "title": "Pháp đối mặt với làn sóng tấn công mạng quy mô lớn",
+       "summary": "Pháp vừa đưa ra cảnh báo về làn sóng tấn công mạng nghiêm trọng có sự hỗ trợ của công nghệ trí tuệ nhân tạo.",
+       "developments": "Cổng thông tin bầu cử và trang web Quốc hội Pháp đã bị tấn công khiến hệ thống phải tạm ngừng hoạt động. Cơ quan chức năng ghi nhận cường độ tấn công gia tăng chưa từng có.",
+       "context": "Sự cố xảy ra trong bối cảnh các mối đe dọa an ninh mạng gia tăng mạnh mẽ trên phạm vi toàn cầu.",
+       "why_it_matters": "Sự việc cho thấy nguy cơ mất an toàn thông tin từ AI, nhắc nhở Việt Nam cần nâng cao phòng thủ hệ thống hạ tầng số.",
        "is_update": false,
-       "url": "https://vnexpress.net/hai-sinh-vien-hack-thanh-cong-ang-ten-starlink-5161534.html",
-       "source": "VnExpress",
-       "published": "2026-12-29T12:00:00+00:00",
+       "url": "https://www.vietnamplus.vn/phap-doi-mat-voi-lan-song-tan-cong-mang-voi-cuong-do-chua-tung-co-post1157593.vnp",
+       "source": "VietnamPlus",
+       "published": "2026-12-30T14:38:24+00:00",
        "ai": true,
-       "num": 19,
-       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/csmstarlinkhackgeorgfelberjoha-4860-1653-1798538106.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=uJQ7Syp9VxCEbwPIXtx0WQ",
-       "fresh": ""
-      },
-      {
-       "cid": 100,
-       "category": "cyber_digital",
-       "severity": "medium",
-       "title": "Triều Tiên bị cáo buộc đánh cắp gần bảy tỷ USD tài sản ảo",
-       "summary": "Hàn Quốc cho biết các tin tặc Triều Tiên đã đánh cắp lượng tài sản ảo trị giá khoảng 6,9 tỷ USD trong năm 2026.",
-       "developments": "Cơ quan chức năng Seoul đưa ra báo cáo chi tiết về quy mô các vụ tấn công mạng nhằm vào thị trường tiền mã hóa và tài sản kỹ thuật số trong năm qua.",
-       "context": "Hoạt động mạng của Triều Tiên thường xuyên bị các cơ quan an ninh quốc tế theo dõi do liên quan đến các chiến dịch tài chính phi pháp.",
-       "why_it_matters": "Quy mô thiệt hại kỷ lục gióng lên hồi chuông cảnh báo về an toàn an ninh mạng cho các sàn giao dịch và người sở hữu tài sản số.",
-       "is_update": false,
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
-       "source": "Reuters",
-       "published": "2026-12-29T19:27:18+00:00",
-       "ai": true,
-       "num": 20,
-       "image": "",
+       "num": 25,
+       "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb-k0aG_L2FBvmOeWNoqWzYfkUpXtybwtJasGdW4C7JV-p09rG_5wsyA3cseXkCDO-g/ttxvn_sebastien-lecornu.jpg.avif",
        "fresh": ""
       }
      ],
-     "first": 19,
-     "last": 20
+     "first": 25,
+     "last": 25
     },
     {
      "key": "sports",
      "label": "Thể thao",
      "items": [
       {
-       "cid": 338,
+       "cid": 32,
        "category": "sports",
        "severity": "medium",
-       "title": "Trịnh Thu Vinh giành danh hiệu Vận động viên tiêu biểu Việt Nam 2026",
-       "summary": "Vận động viên bắn súng Trịnh Thu Vinh đã giành chiến thắng sít sao trước cầu thủ bóng đá Nguyễn Đình Bắc trong cuộc bình chọn thể thao toàn quốc.",
-       "developments": "Trịnh Thu Vinh vượt qua tiền đạo Nguyễn Đình Bắc ở những lá phiếu quyết định để đứng đầu cuộc bầu chọn Vận động viên tiêu biểu Việt Nam năm 2026.",
-       "context": "Cuộc bình chọn thường niên tôn vinh những gương mặt thể thao có đóng góp và thành tích xuất sắc nhất của thể thao nước nhà trong năm.",
-       "why_it_matters": "Kết quả ghi nhận thành tích nổi bật của bắn súng Việt Nam và tôn vinh nỗ lực của các cá nhân tiêu biểu trong năm qua.",
+       "title": "Liverpool lội ngược dòng đánh bại Aston Villa tại Ngoại hạng Anh",
+       "summary": "Bị dẫn trước hai bàn, Liverpool đã xuất sắc lội ngược dòng thắng Aston Villa với tỷ số năm hai.",
+       "developments": "Aston Villa sớm vươn lên dẫn trước hai bàn nhưng tấm thẻ đỏ trong trận đấu đã khiến họ đánh mất lợi thế. Liverpool tận dụng thời cơ bùng nổ để ghi liên tiếp năm bàn thắng thuyết phục.",
+       "context": "Chiến thắng giúp Liverpool củng cố vị trí trong nhóm dẫn đầu tại Giải ngoại hạng Anh mùa này.",
+       "why_it_matters": "Màn trình diễn ngoạn mục này thu hút sự quan tâm lớn từ người hâm mộ bóng đá Anh tại Việt Nam.",
        "is_update": false,
-       "url": "https://vnexpress.net/thu-vinh-thang-dinh-bac-o-giai-vdv-tieu-bieu-viet-nam-2026-5161577.html",
-       "source": "VnExpress",
-       "published": "2026-12-29T12:04:12+00:00",
-       "ai": true,
-       "num": 21,
-       "image": "https://vcdn1-thethao.vnecdn.net/2026/12/29/05-1798551893-5092-1798551957.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=QQXwt7uo4jkVHvXm2cqEDA",
-       "fresh": ""
-      },
-      {
-       "cid": 20,
-       "category": "sports",
-       "severity": "medium",
-       "title": "Kỳ thủ Kim Phụng hạ đối thủ Vaishali tại Giải cờ chớp thế giới",
-       "summary": "Nữ Đại kiện tướng Võ Thị Kim Phụng thi đấu xuất sắc để vượt qua kỳ thủ Vaishali Rameshbabu ngay tại ván một Giải cờ chớp thế giới.",
-       "developments": "Tại ván một Giải cờ chớp thế giới, Kim Phụng đã tạo bất ngờ lớn khi giành chiến thắng trước đối thủ nặng ký người Ấn Độ Vaishali Rameshbabu.",
-       "context": "Vaishali Rameshbabu là người thách thức ngôi Nữ hoàng cờ vua năm 2026, được đánh giá rất cao trước thềm giải đấu.",
-       "why_it_matters": "Chiến thắng mở màn ấn tượng khẳng định bản lĩnh của các kỳ thủ Việt Nam tại đấu trường thể thao trí tuệ đẳng cấp quốc tế.",
-       "is_update": true,
-       "url": "https://tuoitre.vn/nu-dai-kien-tuong-viet-nam-danh-bai-nguoi-thach-thuc-ngoi-nu-hoang-co-vua-10026122923451297.htm",
+       "url": "https://tuoitre.vn/liverpool-nguoc-dong-kho-tin-truoc-aston-villa-10026123105265022.htm",
        "source": "Tuổi Trẻ",
-       "published": "2026-12-29T23:05:00+00:00",
+       "published": "2026-12-30T22:31:00+00:00",
        "ai": true,
-       "num": 22,
-       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/82055439521159126423414358265990048478579953n11zon-1798559714497986607844-0-0-1280-2048-crop-17985625876021649148171.jpg",
+       "num": 26,
+       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/liverpool-aston-villa-mac-allister-1-1798669140730535834021-0-0-644-1032-crop-17986691622041645113053.jpg",
        "fresh": ""
       },
       {
-       "cid": 68,
+       "cid": 27,
        "category": "sports",
        "severity": "medium",
-       "title": "Anthony Davis gia nhập Warriors sau thương vụ trao đổi bom tấn tại NBA",
-       "summary": "Ngôi sao Anthony Davis chuyển sang khoác áo Golden State Warriors, trong khi Draymond Green tới Washington Wizards ở thương vụ trao đổi chấn động NBA.",
-       "developments": "Theo nguồn tin từ AP, thỏa thuận trao đổi cầu thủ lớn giữa các đội bóng đã chính thức đưa Anthony Davis về Warriors và chia tay công thần Draymond Green.",
-       "context": "Vụ chuyển nhượng đánh dấu sự kết thúc của một kỷ nguyên vàng tại Warriors sau khi Klay Thompson cũng đã rời đi trước đó.",
-       "why_it_matters": "Biến động nhân sự quy mô lớn này làm thay đổi đáng kể cục diện cạnh tranh và tương quan lực lượng tại giải bóng rổ nhà nghề Mỹ.",
+       "title": "Musetti đánh bại Djokovic tại giải quần vợt Six Kings Slam",
+       "summary": "Tay vợt Lorenzo Musetti xuất sắc đánh bại Novak Djokovic để giành chức vô địch cùng tiền thưởng sáu triệu USD.",
+       "developments": "Musetti đã có trận đấu thăng hoa khi vượt qua huyền thoại Djokovic ở trận chung kết Six Kings Slam 2026. Chiến thắng này giúp anh nhận về khoản tiền thưởng kỷ lục hơn một trăm năm mươi tỷ đồng.",
+       "context": "Six Kings Slam là giải đấu biểu diễn quy tụ những ngôi sao hàng đầu thế giới với mức thưởng rất cao.",
+       "why_it_matters": "Kết quả bất ngờ này tạo nên cú sốc lớn cho cộng đồng người hâm mộ quần vợt quốc tế và Việt Nam.",
        "is_update": false,
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB?oc=5",
-       "source": "AP News",
-       "published": "2026-12-29T21:19:00+00:00",
-       "ai": true,
-       "num": 23,
-       "image": "",
-       "fresh": ""
-      },
-      {
-       "cid": 14,
-       "category": "sports",
-       "severity": "low",
-       "title": "Man City bị Everton cầm hòa không bàn thắng tại Ngoại hạng Anh",
-       "summary": "Manchester City tiếp tục chuỗi trận thất thường khi để Everton cầm hòa 0-0 trên sân khách ở vòng 18 Giải ngoại hạng Anh.",
-       "developments": "Dù tạo ra nhiều cơ hội, hàng công của Manchester City bao gồm tiền đạo Erling Haaland đã không thể xuyên thủng mành lưới đối phương suốt 90 phút thi đấu.",
-       "context": "Trận hòa không bàn thắng khiến đoàn quân của HLV Pep Guardiola đứng trước nguy cơ bị đội đầu bảng Arsenal nới rộng khoảng cách lên sáu điểm.",
-       "why_it_matters": "Cú sảy chân khiến cuộc đua vô địch giải Ngoại hạng Anh mùa này tiếp tục có những diễn biến khó lường.",
-       "is_update": false,
-       "url": "https://tuoitre.vn/haaland-gay-that-vong-trong-tran-hoa-everton-man-city-co-nguy-co-bi-arsenal-bo-xa-6-diem-100261230054406385.htm",
+       "url": "https://tuoitre.vn/tay-vot-hang-27-the-gioi-danh-bai-djokovic-bo-tui-6-trieu-usd-100261231053550674.htm",
        "source": "Tuổi Trẻ",
-       "published": "2026-12-29T23:10:00+00:00",
+       "published": "2026-12-30T22:50:00+00:00",
        "ai": true,
-       "num": 24,
-       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/tai-xuong-1-1798582929733921192623-62-302-324-721-crop-17985859150732004356804.jpeg",
+       "num": 27,
+       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/tennismusettisixkings26getty-17986698081111862108738-1-0-762-1218-crop-17986698195701266208870.jpg",
        "fresh": ""
       }
      ],
-     "first": 21,
-     "last": 24
+     "first": 26,
+     "last": 27
     },
     {
      "key": "culture_society",
      "label": "Văn hóa – Xã hội",
      "items": [
       {
-       "cid": 27,
+       "cid": 174,
        "category": "culture_society",
        "severity": "medium",
-       "title": "Triển lãm đạo học tại Văn Miếu mở cửa phục vụ khách xuyên Tết",
-       "summary": "Triển lãm mang chủ đề Mạch nguồn đạo học tại di tích Văn Miếu - Quốc Tử Giám sẽ mở cửa phục vụ nhân dân xuyên suốt kỳ nghỉ Tết.",
-       "developments": "Không gian trưng bày kết hợp di sản và tinh thần hiếu học truyền thống vào nghệ thuật đương đại, mang đến trải nghiệm chiêm nghiệm về tri thức và hành trình tu dưỡng.",
-       "context": "Văn Miếu - Quốc Tử Giám là biểu tượng giáo dục và văn hóa tiêu biểu của thủ đô Hà Nội, thường thu hút lượng lớn du khách mỗi dịp đầu xuân.",
-       "why_it_matters": "Hoạt động góp phần bảo tồn giá trị văn hóa truyền thống, đồng thời tạo điểm đến văn hóa ý nghĩa cho người dân trong kỳ nghỉ Tết.",
-       "is_update": false,
-       "url": "https://www.vietnamplus.vn/trien-lam-ve-dao-hoc-tai-van-mieu-quoc-tu-giam-don-khach-xuyen-tet-post1157371.vnp",
-       "source": "VietnamPlus",
-       "published": "2026-12-29T23:00:00+00:00",
-       "ai": true,
-       "num": 25,
-       "image": "https://media.vietnamplus.vn/images/_oouAPyqAYT_A5VL0XA6pGjZX-MFY21tDnSvzNntv2kgXMleWoBhHKUvERMq4fPlwEic1F2rPzdGIsEoi7wCVPXF0JPutjsIS3pXz37bi3Q/2aobormtrqprwmikdospmcyzb5eprkl1vyf8qopu7.jpg.avif",
-       "fresh": ""
-      },
-      {
-       "cid": 294,
-       "category": "culture_society",
-       "severity": "medium",
-       "title": "Tàu hơi nước chạy qua đèo Hải Vân sắp đón khách trở lại",
-       "summary": "Sau quá trình chạy thử nghiệm, đoàn tàu hơi nước Revolution Express trên tuyến đường sắt qua đèo Hải Vân dự kiến đón khách vào đầu năm 2027.",
-       "developments": "Đoàn tàu 66 tuổi đã hoàn thành các đợt vận hành kỹ thuật trên tuyến đường sắt 120 năm tuổi và đang hoàn tất những khâu chuẩn bị cuối cùng.",
-       "context": "Tuyến đường sắt răng cưa và đèo dốc uốn lượn qua đèo Hải Vân được đánh giá là một trong những cung đường ngắm cảnh đẹp nhất Việt Nam.",
-       "why_it_matters": "Dự án phục dựng tàu hơi nước không chỉ gìn giữ ký ức lịch sử ngành đường sắt mà còn tạo sản phẩm du lịch trải nghiệm độc đáo cho miền Trung.",
-       "is_update": false,
-       "url": "https://vnexpress.net/tau-hoi-nuoc-66-tuoi-truoc-ngay-don-khach-tro-lai-5161396.html",
-       "source": "VnExpress",
-       "published": "2026-12-29T13:00:00+00:00",
-       "ai": true,
-       "num": 26,
-       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/3_1798517872-1798530435.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5ZXOfhPiZfvWIvWAfhhFhg",
-       "fresh": ""
-      },
-      {
-       "cid": 330,
-       "category": "culture_society",
-       "severity": "medium",
-       "title": "Xử phạt cá nhân dùng AI bịa đặt tin tuyết rơi ở Sa Pa",
-       "summary": "Cơ quan chức năng đã xử phạt 12,5 triệu đồng đối với một nam thanh niên đăng tải hình ảnh do AI chỉnh sửa gây hiểu lầm Sa Pa có tuyết.",
-       "developments": "Người đàn ông 29 tuổi đã sử dụng công cụ AI chỉnh sửa hình ảnh rồi đăng lên mạng xã hội, thu hút lượng tương tác lớn và gây hoang mang dư luận.",
-       "context": "Thời điểm cuối năm, thông tin về hiện tượng băng giá và tuyết rơi tại vùng núi phía Bắc thường thu hút sự quan tâm lớn của du khách.",
-       "why_it_matters": "Vụ việc là lời cảnh báo về việc lạm dụng trí tuệ nhân tạo để phát tán tin giả trên không gian mạng và trách nhiệm pháp lý đi kèm.",
-       "is_update": false,
-       "url": "https://vnexpress.net/bi-phat-12-5-trieu-dong-vi-tung-tin-sa-pa-co-tuyet-5161571.html",
-       "source": "VnExpress",
-       "published": "2026-12-29T12:10:55+00:00",
-       "ai": true,
-       "num": 27,
-       "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/anh-kem-bai-viet-1798541847-5039-1798541961.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j7kma1Kkd8QtSNW-WJqLAw",
-       "fresh": ""
-      },
-      {
-       "cid": 11,
-       "category": "culture_society",
-       "severity": "low",
-       "title": "Cần Thơ tổ chức Lễ hội Văn hóa Sông nước đón chào năm mới",
-       "summary": "Thành phố Cần Thơ tổ chức Lễ hội Văn hóa Sông nước gắn với chuỗi hoạt động văn hóa, nghệ thuật phong phú để chào đón năm mới 2027.",
-       "developments": "Lễ hội mang đến nhiều tiết mục trình diễn đặc sắc như nhạc nước, Flyboard, bắn pháo hoa nghệ thuật và biểu diễn thiết bị bay không người lái ánh sáng.",
-       "context": "Sự kiện được tổ chức nhằm tôn vinh nét đẹp văn hóa miền sông nước đồng bằng sông Cửu Long và kích cầu du lịch địa phương dịp lễ hội.",
-       "why_it_matters": "Chương trình tạo không gian vui chơi giải trí sôi nổi cho người dân địa phương và du khách trong thời khắc chuyển giao năm mới.",
-       "is_update": false,
-       "url": "https://www.vietnamplus.vn/nhieu-hoat-dong-dac-sac-tai-le-hoi-van-hoa-song-nuoc-can-tho-post1157409.vnp",
-       "source": "VietnamPlus",
-       "published": "2026-12-29T23:13:24+00:00",
+       "title": "Khai mạc Lễ hội Văn hóa sông nước Cần Thơ hoành tráng",
+       "summary": "Lễ hội Văn hóa sông nước Cần Thơ năm 2026 chính thức khai mạc với các chương trình nghệ thuật và trình diễn ánh sáng.",
+       "developments": "Đêm khai mạc mang đến cho khán giả không gian nghệ thuật mãn nhãn với sân khấu nổi trên sông và màn trình diễn drone light. Hàng trăm tàu thuyền di chuyển tấp nập tạo nên không khí vô cùng sôi động.",
+       "context": "Sự kiện được tổ chức nhằm tôn vinh nét đẹp văn hóa miền sông nước Mê Kông và thu hút khách du lịch.",
+       "why_it_matters": "Lễ hội góp phần quảng bá hình ảnh du lịch đặc sắc của đồng bằng sông Cửu Long tới du khách trong và ngoài nước.",
+       "is_update": true,
+       "url": "https://tuoitre.vn/man-nhan-dem-khai-mac-le-hoi-van-hoa-song-nuoc-can-tho-100261230224812789.htm",
+       "source": "Tuổi Trẻ",
+       "published": "2026-12-30T16:02:00+00:00",
        "ai": true,
        "num": 28,
-       "image": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1ebaw2o7QIS9sBLxtAPzVqsNuCUoB-FdfG-lvGbLi7HZX/le-hoi-avatar.jpg.avif",
+       "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/img4952-17986451580502031502848-157-0-1757-2560-crop-17986453850791664064462.jpg",
        "fresh": ""
       }
      ],
-     "first": 25,
+     "first": 28,
      "last": 28
     }
    ]
   }
  ],
  "takeaways": [
-  "Thu ngân sách Việt Nam lần đầu vượt mốc ba triệu tỷ đồng",
-  "Xuất khẩu rau quả của Việt Nam lần đầu vượt mốc 10 tỷ USD",
-  "Miền Bắc tiếp tục rét đậm, Nam Bộ duy trì nắng ấm cuối năm"
+  "Nga và Mỹ nhất trí đàm phán hòa bình về Ukraine tại UAE.",
+  "TP.HCM thu hút gần 22 tỷ USD vốn FDI năm 2026.",
+  "Bắc Bộ chuẩn bị đón đợt không khí lạnh mạnh từ đêm 31 tháng 12."
  ],
  "total_items": 28,
  "ai_degraded": false,
- "weekday": 2,
- "weekday_name": "Thứ Tư",
- "weekday_short": "T4",
- "serial": "30·12",
+ "weekday": 3,
+ "weekday_name": "Thứ Năm",
+ "weekday_short": "T5",
+ "serial": "31·12",
  "year": "2026",
- "date_compact": "20261230",
+ "date_compact": "20261231",
  "site_url": "https://vongocngu273.github.io/daily-briefing/",
  "ai_url": "https://ban-tin-ai.vongocngu273.workers.dev",
  "live": {
   "hot": [
    {
-    "title": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
-    "url": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html",
+    "title": "Tổng thống Trump - Putin điện đàm về Cuba, Ukraine",
+    "url": "https://vnexpress.net/tong-thong-trump-putin-dien-dam-ve-cuba-ukraine-5162058.html",
     "source": "VnExpress",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/LHQ-1798585485-4746-1798585864.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=84x1hfM07Xs2G3wQ8JUNIQ",
-    "ts": "2026-12-29T23:49:16+00:00",
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/AFP-20241107-36LU69L-v1-HighRe-1504-6086-1798672967.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O8pXqU4KhMpoo5BUKgjHZQ",
+    "ts": "2026-12-30T23:46:00+00:00",
     "sources": 2,
-    "score": 4.95,
-    "time": "06:49"
+    "score": 4.94,
+    "time": "06:46"
    },
    {
-    "title": "Tổng thống Nga điện đàm với Chủ tịch Cuba",
-    "url": "https://vnexpress.net/tong-thong-nga-dien-dam-voi-chu-tich-cuba-5161605.html",
-    "source": "VnExpress",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/Putin-1798560364-1707-1798560379.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=jZS_OXvD30-8UXEO6ysgtw",
-    "ts": "2026-12-29T17:13:46+00:00",
-    "sources": 2,
-    "score": 3.85,
-    "time": "00:13"
-   },
-   {
-    "title": "Nhiều hoạt động đặc sắc tại Lễ hội Văn hóa Sông nước Cần Thơ",
-    "url": "https://www.vietnamplus.vn/nhieu-hoat-dong-dac-sac-tai-le-hoi-van-hoa-song-nuoc-can-tho-post1157409.vnp",
+    "title": "Từ đêm 31/12, không khí lạnh tràn xuống Bắc Bộ",
+    "url": "https://www.vietnamplus.vn/tu-dem-3112-khong-khi-lanh-tran-xuong-bac-bo-post1157616.vnp",
     "source": "VietnamPlus",
-    "image": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1ebaw2o7QIS9sBLxtAPzVqsNuCUoB-FdfG-lvGbLi7HZX/le-hoi-avatar.jpg.avif",
-    "ts": "2026-12-29T23:13:24+00:00",
-    "sources": 1,
-    "score": 3.85,
-    "time": "06:13"
-   },
-   {
-    "title": "Bà Mai Kiều Liên rời ghế CEO Vinamilk",
-    "url": "https://vnexpress.net/ba-mai-kieu-lien-roi-ghe-ceo-vinamilk-5161603.html",
-    "source": "VnExpress",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/ba-lien-1798557438-7184-1798557678.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MSxbLxof4CMsDtsEhITzJA",
-    "ts": "2026-12-29T15:26:06+00:00",
+    "image": "https://media.vietnamplus.vn/images/XYcVGR54G-FLXrshPLIAl-XN7qUqXVqzk4vOdpmeU43ngtZ4DVg0ZnNr7yDPlsnAO68Kok39VxEegRpLRCZeeA/ttxvn-khong-khi-lanh-2512.jpg.avif",
+    "ts": "2026-12-30T23:31:59+00:00",
     "sources": 2,
-    "score": 3.55,
-    "time": "22:26"
+    "score": 4.9,
+    "time": "06:31"
    },
    {
-    "title": "Chủ tịch Novaland có thể bị bán giải chấp hơn 5 triệu cổ phiếu",
-    "url": "https://vnexpress.net/chu-tich-novaland-co-the-bi-ban-giai-chap-hon-5-trieu-co-phieu-5161597.html",
-    "source": "VnExpress",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/img-jpg-1798552966-8862-1798553122.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LcLrjKEiG8YzUWbbvX3MUQ",
-    "ts": "2026-12-29T14:43:37+00:00",
-    "sources": 2,
-    "score": 3.44,
-    "time": "21:43"
-   },
-   {
-    "title": "Thủ tướng: Không chạy theo phong trào làm sân bay, cảng biển, khu thương mại tự do",
-    "url": "https://tuoitre.vn/thu-tuong-khong-chay-theo-phong-trao-lam-san-bay-cang-bien-khu-thuong-mai-tu-do-10026122920351663.htm",
+    "title": "Đồng đội của Neymar thiệt mạng sau khi nhảy xuống biển cứu con 11 tháng tuổi",
+    "url": "https://tuoitre.vn/dong-doi-cua-neymar-thiet-mang-sau-khi-nhay-xuong-bien-cuu-con-11-thang-tuoi-100261230235508221.htm",
     "source": "Tuổi Trẻ",
-    "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/a-ttg-le-minh-hung-phat-bieu-chi-dao-2-17985508513541185050171-432-1123-1195-2344-crop-1798555195310939207258.jpg",
-    "ts": "2026-12-29T14:34:00+00:00",
+    "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/diogenes-thu-mon-santos-neymar-17986494373901391754089-263-0-956-1109-crop-1798649584899857227208.jpeg",
+    "ts": "2026-12-30T17:55:00+00:00",
     "sources": 2,
-    "score": 3.41,
-    "time": "21:34"
+    "score": 3.97,
+    "time": "00:55"
+   },
+   {
+    "title": "Rashford giúp Man Utd thắng hai trận liên tiếp",
+    "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-5162057.html",
+    "source": "VnExpress",
+    "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/ap26364704876137-1798669409-6099-1798669433.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fyn7DOzrFXQt-oCWocT4HA",
+    "ts": "2026-12-30T22:24:47+00:00",
+    "sources": 1,
+    "score": 3.72,
+    "time": "05:24"
+   },
+   {
+    "title": "Nga và Ukraine trao đổi 700 tù binh trước thềm Năm mới",
+    "url": "https://www.vietnamplus.vn/nga-va-ukraine-trao-doi-700-tu-binh-truoc-them-nam-moi-post1157606.vnp",
+    "source": "VietnamPlus",
+    "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6hX17mLmCQ2_TETrJuQM8b7DCrL8Np7D89Qb8dD-w_3rT577DIlyJl9J2PhhZIZ5kg/ttxvn-trao-doi-tu-binh.jpg.avif",
+    "ts": "2026-12-30T16:15:31+00:00",
+    "sources": 2,
+    "score": 3.69,
+    "time": "23:15"
+   },
+   {
+    "title": "Man United nối dài mạch thắng, bứt khỏi nhóm rớt hạng",
+    "url": "https://tuoitre.vn/man-united-noi-dai-mach-thang-but-khoi-nhom-rot-hang-100261231043731709.htm",
+    "source": "Tuổi Trẻ",
+    "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/man-united-sunderland-bruno-fernandes-2-1798666255585787100432-11-0-588-924-crop-1798666283994911971501.jpg",
+    "ts": "2026-12-30T22:05:00+00:00",
+    "sources": 1,
+    "score": 3.66,
+    "time": "05:05"
    }
   ],
   "latest": [
    {
-    "title": "Trang CES năm nay có 4 màu cho anh em lựa chọn",
-    "url": "https://tinhte.vn/thread/trang-ces-nam-nay-co-4-mau-cho-anh-em-lua-chon.4205038/",
+    "title": "Quả dứa từng đắt tới mức người ta thuê một tối để khoe giàu",
+    "url": "https://tinhte.vn/thread/qua-dua-tung-dat-toi-muc-nguoi-ta-thue-mot-toi-de-khoe-giau.4205138/",
     "source": "Tinh tế",
     "image": "",
-    "ts": "2026-12-30T00:09:45+00:00",
+    "ts": "2026-12-31T00:11:06+00:00",
     "sources": 1,
     "score": 0.0,
-    "time": "07:09"
+    "time": "07:11"
    },
    {
-    "title": "Phần Lan chi 85 triệu USD mua radar chống drone sau vụ tên lửa Nga xâm nhập",
-    "url": "https://tuoitre.vn/phan-lan-chi-85-trieu-usd-mua-radar-chong-drone-sau-vu-ten-lua-nga-xam-nhap-100261230064019015.htm",
+    "title": "Truyền thông nhà nước Iran phát video dọa ám sát ông Trump",
+    "url": "https://vnexpress.net/truyen-thong-nha-nuoc-iran-phat-video-doa-am-sat-ong-trump-5162062.html",
+    "source": "VnExpress",
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/anh1-1798673406-9467-1798673622.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=rv0qasm8ZJLvY2W5dtHjig",
+    "ts": "2026-12-31T00:06:31+00:00",
+    "sources": 1,
+    "score": 0.0,
+    "time": "07:06"
+   },
+   {
+    "title": "Viettel bay thử nghiệm máy bay trực thăng VT-H1",
+    "url": "https://vnexpress.net/viettel-bay-thu-nghiem-may-bay-truc-thang-vt-h1-5162040.html",
+    "source": "VnExpress",
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/vt-jpeg-1798673444-3060-1798673687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vtakYcA3hhOooqZWE4uG8Q",
+    "ts": "2026-12-31T00:00:00+00:00",
+    "sources": 1,
+    "score": 0.0,
+    "time": "07:00"
+   },
+   {
+    "title": "Thế giới ăn gì để cầu may mắn trong dịp năm mới?",
+    "url": "https://tuoitre.vn/the-gioi-an-gi-de-cau-may-man-trong-dip-nam-moi-100261230100353311.htm",
     "source": "Tuổi Trẻ",
-    "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/62da07d4ec2621f9e487865de617b4c3-1798587370509858571650-21-0-1289-2028-crop-1798587502067531417601.png",
-    "ts": "2026-12-29T23:48:00+00:00",
+    "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/171212124606-08-new-years-food-cotechino-17985988708991418147863-0-0-822-1316-crop-1798674247702287242752.jpg",
+    "ts": "2026-12-30T23:51:00+00:00",
     "sources": 1,
     "score": 0.0,
-    "time": "06:48"
+    "time": "06:51"
    },
    {
-    "title": "Câu hỏi trị giá 100 tỷ USD của ngành công nghiệp robot",
-    "url": "https://www.vietnamplus.vn/cau-hoi-tri-gia-100-ty-usd-cua-nganh-cong-nghiep-robot-post1157412.vnp",
+    "title": "Vì sao 'Happy New Year' là ca khúc không thể thiếu mỗi dịp năm mới?",
+    "url": "https://tuoitre.vn/vi-sao-happy-new-year-la-ca-khuc-khong-the-thieu-moi-dip-nam-moi-100261230215311863.htm",
+    "source": "Tuổi Trẻ",
+    "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/17986420023591928720536-38-0-438-640-crop-17986421929791764361422.jpg",
+    "ts": "2026-12-30T23:47:00+00:00",
+    "sources": 1,
+    "score": 0.0,
+    "time": "06:47"
+   },
+   {
+    "title": "Mỹ công bố chiến lược an ninh không gian mới",
+    "url": "https://www.vietnamplus.vn/my-cong-bo-chien-luoc-an-ninh-khong-gian-moi-post1157617.vnp",
     "source": "VietnamPlus",
-    "image": "https://media.vietnamplus.vn/images/p7jz2IXCDf4qDN7sD57Ipe6l0yHtU3kWTQrrjQuuR1tkdv4Azlb9mBQEG3FW2u1OKOGkwPt3SZTY8fRMif54yjP9Ges7RhqZiVqH8-7CI7U/vnp_tri-tue-nhan-tao-minh-hoa-robot-12112026-02.jpg.avif",
-    "ts": "2026-12-29T23:37:39+00:00",
+    "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6iKNMm2rI81BJq6XzmwkaR1LQtIkPLxdZo9OXgHdGXWnpLfZkZogUN30K6Cj4-uy3C8DAPiB7_rytBr-BsebU-3g7Ouhbd0Jwy3WDbBpH81xVaW3IEvuypaY2nPH5dd8Ig/ttxvn_nasa-thuc-hien-su-menh-dua-con-nguoi-len-mat-trang-sau-hon-50-nam-8677100.jpg.avif",
+    "ts": "2026-12-30T23:45:35+00:00",
     "sources": 1,
     "score": 0.0,
-    "time": "06:37"
-   },
-   {
-    "title": "Chi phí sử dụng AI sẽ rẻ hơn nhưng giá thành sản xuất lại đắt hơn",
-    "url": "https://www.vietnamplus.vn/chi-phi-su-dung-ai-se-re-hon-nhung-gia-thanh-san-xuat-lai-dat-hon-post1157411.vnp",
-    "source": "VietnamPlus",
-    "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6vUyjAEqf4yf11ou7Ptri3YZaqJBagYFiAwfCiayv6O_zbV_65Aa6oaOVuikAjVqcw/vnp-tri-tue-nhan-tao.png.avif",
-    "ts": "2026-12-29T23:30:41+00:00",
-    "sources": 1,
-    "score": 0.0,
-    "time": "06:30"
-   },
-   {
-    "title": "Những tỷ phú Việt giảm tài sản trên sàn chứng khoán năm nay",
-    "url": "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html",
-    "source": "VnExpress",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/screenshot-1798540515-6693-1798540555.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=umlVltDgBdG_gyVllmWRIg",
-    "ts": "2026-12-29T23:30:00+00:00",
-    "sources": 1,
-    "score": 0.0,
-    "time": "06:30"
-   },
-   {
-    "title": "Văn phòng giảm nhân sự, công trường tăng lương vẫn thiếu thợ",
-    "url": "https://vnexpress.net/van-phong-giam-nhan-su-cong-truong-tang-luong-van-thieu-tho-5159369.html",
-    "source": "VnExpress",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/xay-dung-1798115132-7486-1798117125.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mIck-HfJEJ4KCezMxd0REw",
-    "ts": "2026-12-29T23:30:00+00:00",
-    "sources": 1,
-    "score": 0.0,
-    "time": "06:30"
+    "time": "06:45"
    }
   ],
   "updated": "07:06",
-  "updated_iso": "2026-12-30T00:06:35.142587+00:00",
+  "updated_iso": "2026-12-31T00:06:24.315456+00:00",
   "cats": {
    "tech_ai": [
     {
-     "title": "Trang CES năm nay có 4 màu cho anh em lựa chọn",
-     "url": "https://tinhte.vn/thread/trang-ces-nam-nay-co-4-mau-cho-anh-em-lua-chon.4205038/",
+     "title": "Quả dứa từng đắt tới mức người ta thuê một tối để khoe giàu",
+     "url": "https://tinhte.vn/thread/qua-dua-tung-dat-toi-muc-nguoi-ta-thue-mot-toi-de-khoe-giau.4205138/",
      "source": "Tinh tế",
      "image": "",
-     "ts": "2026-12-30T00:09:45+00:00",
+     "ts": "2026-12-31T00:11:06+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Tinh tế năm nay thử nghiệm trang xem nội dung CES với 4 màu khác nhau để anh em lựa chọn.",
-     "time": "07:09"
+     "summary": "Ở châu Âu vài thế kỷ trước, quả dứa đắt và hiếm tới mức có người thuê một quả cho một buổi tối, đặt giữa bàn tiệc cho khách ngắm thay vì cắt ra ăn.",
+     "time": "07:11"
     },
     {
-     "title": "Câu hỏi trị giá 100 tỷ USD của ngành công nghiệp robot",
-     "url": "https://www.vietnamplus.vn/cau-hoi-tri-gia-100-ty-usd-cua-nganh-cong-nghiep-robot-post1157412.vnp",
+     "title": "Israel phát triển công nghệ mở rộng tiếp cận điều trị ung thư",
+     "url": "https://www.vietnamplus.vn/israel-phat-trien-cong-nghe-mo-rong-tiep-can-dieu-tri-ung-thu-post1157613.vnp",
      "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/p7jz2IXCDf4qDN7sD57Ipe6l0yHtU3kWTQrrjQuuR1tkdv4Azlb9mBQEG3FW2u1OKOGkwPt3SZTY8fRMif54yjP9Ges7RhqZiVqH8-7CI7U/vnp_tri-tue-nhan-tao-minh-hoa-robot-12112026-02.jpg.avif",
-     "ts": "2026-12-29T23:37:39+00:00",
+     "image": "https://media.vietnamplus.vn/images/1NRlHlv2ikBbd9jRTdcj2OzK6LUtvS7cABrJ9-eyXabrL0SDAaDPkhfVwVBvDK-M/0809-te-bao-ung-thu.jpg.avif",
+     "ts": "2026-12-30T23:09:41+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Theo nền tảng dữ liệu kinh doanh và đầu tư toàn cầu Crunchbase, trong năm 2026, các nhà đầu tư đã rót gần 100 tỷ USD vào lĩnh vực robot và trí tuệ nhân tạo (AI) ứng dụng trong thế giới vật lý. Trung Quốc cấp mã định danh kỹ thuật số cho robot Chiến lược phát triển ngành robot của Trung Quốc trong kỷ nguyên AI Phát triển ngành robot: Gắn nghiên cứu robot với nhu cầu thực tiễn",
-     "time": "06:37"
+     "summary": "Hệ thống ADVA X3, kết hợp cảm biến, AI và công nghệ máy học (Machine Learning) có thể giảm tới 80% chi phí sản xuất và rút ngắn thời gian từ thu thập tế bào đến điều trị từ 6-10 tuần xuống 7-10 ngày. Israel phát triển xét nghiệm máu đơn giản giúp phát hiện sớm ung thư phổi Israel phát triển mô hình AI dự đoán hiệu quả hóa trị ung thư vú WHO công bố nghiên cứu mới về tỷ lệ các ca ung thư bắt nguồn",
+     "time": "06:09"
     },
     {
-     "title": "Chi phí sử dụng AI sẽ rẻ hơn nhưng giá thành sản xuất lại đắt hơn",
-     "url": "https://www.vietnamplus.vn/chi-phi-su-dung-ai-se-re-hon-nhung-gia-thanh-san-xuat-lai-dat-hon-post1157411.vnp",
+     "title": "AI, bán dẫn và năng lượng trở thành tâm điểm các thương vụ M&A toàn cầu",
+     "url": "https://www.vietnamplus.vn/ai-ban-dan-va-nang-luong-tro-thanh-tam-diem-cac-thuong-vu-ma-toan-cau-post1157600.vnp",
      "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6vUyjAEqf4yf11ou7Ptri3YZaqJBagYFiAwfCiayv6O_zbV_65Aa6oaOVuikAjVqcw/vnp-tri-tue-nhan-tao.png.avif",
-     "ts": "2026-12-29T23:30:41+00:00",
+     "image": "https://media.vietnamplus.vn/images/0f-btEj60lGt0BFs9lOY13A1MMs63cWIDRE8cFT5zkA/ipo.jpg.avif",
+     "ts": "2026-12-30T22:20:04+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Ông Prashanth Vijay, Giám đốc điều hành (CEO) kiêm đồng sáng lập của công ty cung cấp cơ sở hạ tầng GPU Flume Fabric dự đoán chi tiêu cho các mô hình AI tiên tiến dạng đóng sẽ hạ nhiệt. Nga cảnh báo nguy cơ tụt hậu nếu siết chặt quản lý trí tuệ nhân tạo \"Bước ngoặt quan trọng nhất\" trong lịch sử an ninh mạng Nhật Bản Kinh tế Mỹ tiếp tục tăng trưởng giữa nhiều sức ép",
-     "time": "06:30"
+     "summary": "Thị trường vốn toàn cầu năm 2026 sôi động với M&A đạt 5.200 tỷ USD, IPO huy động kỷ lục 410,3 tỷ USD",
+     "time": "05:20"
     },
     {
-     "title": "Trên tay máy lọc không khí 3 trong 1 Acerpure COOL C3",
-     "url": "https://tinhte.vn/thread/tren-tay-may-loc-khong-khi-3-trong-1-acerpure-cool-c3.4203509/",
+     "title": "100 ý tưởng Nhật Bản thay đổi thế giới: từ mì gói, QR đến pin lithium-ion",
+     "url": "https://tinhte.vn/thread/100-y-tuong-nhat-ban-thay-doi-the-gioi-tu-mi-goi-qr-den-pin-lithium-ion.4204746/",
      "source": "Tinh tế",
      "image": "",
-     "ts": "2026-12-29T23:22:48+00:00",
+     "ts": "2026-12-30T19:50:36+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Nhìn vào chiếc máy lọc không khí đứng cạnh mình, anh em sẽ thấy thiết kế của nó rất đặc biệt.",
-     "time": "06:22"
+     "summary": "Anh em cầm điện thoại lên là chạm vào ít nhất ba thứ trong danh sách này: bộ nhớ flash lưu ảnh, pin lithium-ion nuôi máy và mã QR để thanh toán.",
+     "time": "02:50"
     },
     {
-     "title": "Lambretta J125 và J200 ra mắt tại Việt Nam, giá từ 83,8 triệu đồng",
-     "url": "https://tinhte.vn/thread/lambretta-j125-va-j200-ra-mat-tai-viet-nam-gia-tu-83-8-trieu-dong.4205033/",
+     "title": "CES27: LG ra mắt gram Pro 2027 vỏ Aerominum, bản 17-inch RTX 5060 nặng 1.570g",
+     "url": "https://tinhte.vn/thread/ces27-lg-ra-mat-gram-pro-2027-vo-aerominum-ban-17-inch-rtx-5060-nang-1-570g.4205107/",
      "source": "Tinh tế",
-     "image": "https://imgproxy7.tinhte.vn/6XaZZeSCmmzqTbq8xKkEXjK7cSFWBnR6sdU0QHSDmFc/w:400/plain/https://photo2.tinhte.vn/data/attachment-files/2026/12/9169135_01.jpg",
-     "ts": "2026-12-29T20:05:00+00:00",
+     "image": "",
+     "ts": "2026-12-30T18:10:39+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Lambretta đã chính thức ra mắt dòng xe tay ga J Series tại Việt Nam với hai mẫu J125 và J200, giá khởi điểm lần lượt 83,8 triệu đồng và 112,5 triệu đồng (đã bao gồm VAT).",
-     "time": "03:05"
+     "summary": "LG Electronics vừa chính thức giới thiệu dải laptop LG gram Pro 2027 trước thềm sự kiện CES 2027, dẫn đầu là mẫu LG gram Pro 17 trang bị đồ họa rời NVIDIA GeForce RTX 5060 Laptop GPU được hãng...",
+     "time": "01:10"
     },
     {
-     "title": "Kết luận của Ban Bí thư về phát triển Viện Hàn lâm Khoa học và Công nghệ Việt Nam phục vụ đất nước trong kỷ nguyên mới",
-     "url": "https://www.vietnamplus.vn/ket-luan-cua-ban-bi-thu-ve-phat-trien-vien-han-lam-khoa-hoc-va-cong-nghe-viet-nam-phuc-vu-dat-nuoc-trong-ky-nguyen-moi-post1157399.vnp",
-     "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb7FQ84GWX6ggs16Hy90iDOb_imS4wfgSVfCdRwTmNBXp5_aOTL0cYM9jphqjZvhHX1o2SEnnLNWx9aloz_PnmFBP1CybLyQPBVkgu8LnWx5b/ttxvn_phu-nhan-tong-bi-thu-chu-tich-nuoc-to-lam-le-hoi-pho-viet-nam-9.jpg.avif",
-     "ts": "2026-12-29T15:53:22+00:00",
+     "title": "Máy đọc sách cũng cần chân chống MagSafe cho dễ đọc trên bàn",
+     "url": "https://tinhte.vn/thread/may-doc-sach-cung-can-chan-chong-magsafe-cho-de-doc-tren-ban.4205265/",
+     "source": "Tinh tế",
+     "image": "",
+     "ts": "2026-12-30T16:17:02+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Kết luận số 137-KL/TW đề ra định hướng phát triển Viện Hàn lâm Khoa học và Công nghệ Việt Nam thành trung tâm nghiên cứu hàng đầu, làm chủ công nghệ chiến lược.",
-     "time": "22:53"
+     "summary": "Mình dùng chân chống MagSafe của Pop Socket để chống khi sử dụng iPhone Duo và Galaxy Z Fold8. Mình cũng dùng cho máy đọc sách và thấy đây là phụ kiện cần thiết cho máy đọc sách.",
+     "time": "23:17"
     }
    ],
    "geopolitics": [
     {
-     "title": "Nga - Trung chỉ trích Mỹ tại phiên họp khẩn của Hội đồng Bảo an LHQ về Cuba",
-     "url": "https://vnexpress.net/nga-trung-chi-trich-my-tai-phien-hop-khan-cua-hoi-dong-bao-an-lhq-ve-cuba-5161618.html",
+     "title": "Truyền thông nhà nước Iran phát video dọa ám sát ông Trump",
+     "url": "https://vnexpress.net/truyen-thong-nha-nuoc-iran-phat-video-doa-am-sat-ong-trump-5162062.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/LHQ-1798585485-4746-1798585864.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=84x1hfM07Xs2G3wQ8JUNIQ",
-     "ts": "2026-12-29T23:49:16+00:00",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/anh1-1798673406-9467-1798673622.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=rv0qasm8ZJLvY2W5dtHjig",
+     "ts": "2026-12-31T00:06:31+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Moskva chỉ trích Washington coi khu vực Mỹ Latin như \"sân sau của mình\", Trung Quốc cho rằng \"mọi nỗ lực nhằm thay thế công lý bằng sức mạnh thô bạo\" đều bị cộng đồng quốc tế phản đối.",
-     "time": "06:49"
+     "summary": "Nhiều hãng tin, kênh truyền hình Iran cùng phát sóng video mô phỏng cảnh Tổng thống Trump bị ám sát, trong động thái đe dọa mới nhất nhằm vào lãnh đạo Mỹ.",
+     "time": "07:06"
     },
     {
-     "title": "Phần Lan chi 85 triệu USD mua radar chống drone sau vụ tên lửa Nga xâm nhập",
-     "url": "https://tuoitre.vn/phan-lan-chi-85-trieu-usd-mua-radar-chong-drone-sau-vu-ten-lua-nga-xam-nhap-100261230064019015.htm",
-     "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/62da07d4ec2621f9e487865de617b4c3-1798587370509858571650-21-0-1289-2028-crop-1798587502067531417601.png",
-     "ts": "2026-12-29T23:48:00+00:00",
+     "title": "Tổng thống Trump - Putin điện đàm về Cuba, Ukraine",
+     "url": "https://vnexpress.net/tong-thong-trump-putin-dien-dam-ve-cuba-ukraine-5162058.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/AFP-20241107-36LU69L-v1-HighRe-1504-6086-1798672967.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O8pXqU4KhMpoo5BUKgjHZQ",
+     "ts": "2026-12-30T23:46:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Phần Lan chi 85 triệu USD mua radar chống drone, trong khi Ba Lan bổ sung hệ thống radar thụ động dọc biên giới phía đông.",
-     "time": "06:48"
+     "summary": "Điện Kremlin cho biết ông Putin đã chuyển tới ông Trump những lập trường của Chủ tịch Cuba Miguel Diaz-Canel.",
+     "time": "06:46"
     },
     {
-     "title": "Tin tức thế giới 30-12: Mỹ dỡ lệnh cấm bay qua không phận Cuba; Các cường quốc kêu gọi Mỹ không tấn công Cuba lần nữa",
-     "url": "https://tuoitre.vn/tin-tuc-the-gioi-30-12-my-do-lenh-cam-bay-qua-khong-phan-cuba-cac-cuong-quoc-keu-goi-my-khong-tan-cong-cuba-lan-nua-100261230052356982.htm",
-     "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/ap26363619514567-1798582967387722867777-0-0-640-1024-crop-17985830012431565064659.jpg",
-     "ts": "2026-12-29T23:21:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Các lãnh đạo tập đoàn công nghệ lớn ra điều trần trước Quốc hội Mỹ về AI; Nhiều tiếng nổ vang lên tại Kiev.",
-     "time": "06:21"
-    },
-    {
-     "title": "EU phê duyệt khoản vay 2,3 tỷ euro cho Séc tăng cường phòng không",
-     "url": "https://www.vietnamplus.vn/eu-phe-duyet-khoan-vay-23-ty-euro-cho-sec-tang-cuong-phong-khong-post1157407.vnp",
+     "title": "Mỹ công bố chiến lược an ninh không gian mới",
+     "url": "https://www.vietnamplus.vn/my-cong-bo-chien-luoc-an-ninh-khong-gian-moi-post1157617.vnp",
      "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1eTPEVprDrF2UhymuMA6Sz4zB4tnLKQ299b2QCiuMfUKZFrKS48G9ux4jglBe31cCJzFqyJ9GiY1Dn8E9EH2rv_o0LEM9XEQLfojEqa3jNDfGMa81IFbV-3eS5rkVdZczAw/ttxvn_praha-thanh-pho-co-chi-phi-sinh-hoat-cao-nhat-khu-vuc-dong-au-8553195.jpg.avif",
-     "ts": "2026-12-29T23:01:26+00:00",
+     "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6iKNMm2rI81BJq6XzmwkaR1LQtIkPLxdZo9OXgHdGXWnpLfZkZogUN30K6Cj4-uy3C8DAPiB7_rytBr-BsebU-3g7Ouhbd0Jwy3WDbBpH81xVaW3IEvuypaY2nPH5dd8Ig/ttxvn_nasa-thuc-hien-su-menh-dua-con-nguoi-len-mat-trang-sau-hon-50-nam-8677100.jpg.avif",
+     "ts": "2026-12-30T23:45:35+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Nguồn vốn dự kiến được sử dụng để đầu tư các hệ thống phòng không, thiết bị chống UAV, mua xe chiến đấu bộ binh CV90, đạn dược và UAV phục vụ cảnh sát.",
-     "time": "06:01"
+     "summary": "Chiến lược mới đánh dấu sự thay đổi đáng chú ý so với văn kiện công bố hồi tháng 12/2025, vốn không đề cập trực tiếp đến năng lực tiến công quân sự trong không gian.",
+     "time": "06:45"
     },
     {
-     "title": "Tổng thống Mỹ công bố kế hoạch trao đổi tù binh Nga-Ukraine trước thềm Năm mới",
-     "url": "https://www.vietnamplus.vn/tong-thong-my-cong-bo-ke-hoach-trao-doi-tu-binh-nga-ukraine-truoc-them-nam-moi-post1157406.vnp",
-     "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/kpYwUNVIdmktOA6PhcDOMTojxng70hefZpzzLg_zeNJCyGMvOd6tPKpTypK8w9OjEvag_HX6qPakf5v8GtQjy103pm9Aj9Oonk_v6FLmskJf6lmM8AKk7ctfxHXkbJRBobON7JEZMLqpeXvzuFCDlc21f-uQGuqGjlbopAI1anM/ttxvn_vna-potal-nga-mong-muon-hoa-binh-lau-dai-trong-cuoc-xung-dot-tai-ukraine-8698004.jpg.avif",
-     "ts": "2026-12-29T23:01:10+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Tổng thống Trump mô tả cuộc trao đổi tù binh trong hai ngày 30 và 31/12 sẽ là cuộc trao đổi tù binh lớn nhất kể từ khi xung đột Nga-Ukraine bùng phát.",
-     "time": "06:01"
-    },
-    {
-     "title": "Hội đồng Bảo an Liên hợp quốc họp khẩn về vụ Mỹ không kích Cuba",
-     "url": "https://www.vietnamplus.vn/hoi-dong-bao-an-lien-hop-quoc-hop-khan-ve-vu-my-khong-kich-cuba-post1157403.vnp",
-     "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/VDu2ayPW9xEUQJPBOsBm6gXQ5Jow4wZfnS7ea6_xpdfoiwAEPDiFfeTLHo6fuNY2Q34oIfMpb7kgksJaohGi8EdANF8OaX-pHneBfYpbr6g7rwqiTf1XER6BGktEJl54/ttxvn_cuba-tuan-hanh-phan-doi-vu-tan-cong-cua-my-9251446.jpg.avif",
-     "ts": "2026-12-29T22:45:49+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Tổng Thư ký Liên hợp quốc tái khẳng định các cuộc không kích ngày 28/12 là hành vi vi phạm luật pháp quốc tế",
-     "time": "05:45"
-    }
-   ],
-   "economy": [
-    {
-     "title": "Những tỷ phú Việt giảm tài sản trên sàn chứng khoán năm nay",
-     "url": "https://vnexpress.net/nhung-ty-phu-viet-giam-tai-san-tren-san-chung-khoan-nam-nay-5161566.html",
+     "title": "Chiến sự Nga - Ukraine năm 2026 qua 6 bảng biểu",
+     "url": "https://vnexpress.net/chien-su-nga-ukraine-nam-2026-qua-6-bang-bieu-5161604.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/screenshot-1798540515-6693-1798540555.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=umlVltDgBdG_gyVllmWRIg",
-     "ts": "2026-12-29T23:30:00+00:00",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/55631871781372696217b-17985595-1874-6864-1798560448.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oBioc3kvyTBb2IUsVtMDgg",
+     "ts": "2026-12-30T23:00:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Năm nay, 5 tỷ phú Việt Nam đã ghi nhận tài sản giảm, trong khi các thành viên trong gia đình ông Phạm Nhật Vượng vẫn tăng hơn chục tỷ USD.",
-     "time": "06:30"
-    },
-    {
-     "title": "Văn phòng giảm nhân sự, công trường tăng lương vẫn thiếu thợ",
-     "url": "https://vnexpress.net/van-phong-giam-nhan-su-cong-truong-tang-luong-van-thieu-tho-5159369.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/xay-dung-1798115132-7486-1798117125.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=mIck-HfJEJ4KCezMxd0REw",
-     "ts": "2026-12-29T23:30:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Nhân viên văn phòng bị cắt giảm, chật vật tìm việc mới, trong khi có nhà thầu TP HCM tăng lương 20%, có nơi tuyển cả năm vẫn không đủ kỹ sư.",
-     "time": "06:30"
-    },
-    {
-     "title": "Hỏi ý kiến AI thay vì Google trước khi mua sắm",
-     "url": "https://vnexpress.net/hoi-y-kien-ai-thay-vi-google-truoc-khi-mua-sam-5161554.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/lq-1798543948-7957-1798544006.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=heXiCvRf7Ws8fywBII-wIg",
-     "ts": "2026-12-29T23:01:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Thay vì gõ từ khóa trên Google, đọc hàng loạt đánh giá trên Shopee, TikTok, người Việt dần tìm đến AI như tư vấn viên riêng trước khi xuống tiền.",
-     "time": "06:01"
-    },
-    {
-     "title": "Giá vàng thế giới quay đầu giảm do tình hình Mỹ - Iran nóng lên, giá trong nước đứng im",
-     "url": "https://tuoitre.vn/gia-vang-the-gioi-quay-dau-giam-do-tinh-hinh-my-iran-nong-len-gia-trong-nuoc-dung-im-100261230000144232.htm",
-     "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/0826-4-1-1798563198996878442553-107-0-1357-2000-crop-17985632057991844346287.jpg",
-     "ts": "2026-12-29T17:14:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Sau cả ngày giằng co quanh ngưỡng 3.600 USD/ounce, tối 29-12, giá vàng thế giới quay đầu giảm hơn 38 USD/ounce do tình hình Mỹ",
-     "time": "00:14"
-    },
-    {
-     "title": "Những thay đổi về thuế, phí từ năm 2027",
-     "url": "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm1-wm1-dsc2035-1798437547-9373-1798437628.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VVBaBgEdD48CEnAPHb_prw",
-     "ts": "2026-12-29T17:05:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Từ 2027, nhiều hàng hóa trở lại VAT 10%, rượu bia và nước ngọt chịu thuế cao hơn, trong khi đất bỏ hoang bắt đầu bị đánh thuế 0,2%.",
-     "time": "00:05"
-    },
-    {
-     "title": "Ngân hàng toàn cầu 'mở hầu bao' để ngăn tấn công mạng",
-     "url": "https://vnexpress.net/ngan-hang-toan-cau-mo-hau-bao-de-ngan-tan-cong-mang-5161506.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/29/screenshot-1798534975-3037-1798534988.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LO8s9uyOtr5HK7d_zq8JZQ",
-     "ts": "2026-12-29T17:01:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Các nhà băng từ Trung Quốc, Mỹ đến châu Âu sẽ rót thêm tiền cho nhân sự, máy móc, công nghệ sau khi liên tiếp bị tấn công năm nay.",
-     "time": "00:01"
-    }
-   ],
-   "science_health": [
-    {
-     "title": "Nghiên cứu khoa học, sở hữu trí tuệ và hợp tác quốc tế có nhiều dấu ấn",
-     "url": "https://www.vietnamplus.vn/nghien-cuu-khoa-hoc-so-huu-tri-tue-va-hop-tac-quoc-te-co-nhieu-dau-an-post1157410.vnp",
-     "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1ebgh7GUgyYU6y1qOJPNU_0cp50dgGZ7G8OgrduFDxyPD/khoa-hoc-avatar.jpg.avif",
-     "ts": "2026-12-29T23:23:10+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Trên phương diện quốc tế, năm 2026, Bộ Khoa học và Công nghệ ký 18 văn kiện hợp tác quốc tế, thúc đẩy 39 nhiệm vụ hợp tác nghiên cứu quốc tế với kinh phí khoảng 205 tỷ đồng.",
-     "time": "06:23"
-    },
-    {
-     "title": "Hơi ấm trong đêm giá rét bên 30 cây sưởi ở viện Bạch Mai",
-     "url": "https://vnexpress.net/hoi-am-trong-dem-gia-ret-ben-30-cay-suoi-o-vien-bach-mai-5161260.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/bjm-of-1798527072.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CajnxTBrURFfL473lg9z9w",
-     "ts": "2026-12-29T23:00:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Bệnh viện Bạch Mai lắp đặt gần 30 cây sưởi gas tại nhiều khu vực chờ ngoài trời giúp người nhà bệnh nhân giữ ấm khi chăm sóc thân nhân trong thời tiết giá rét.",
+     "summary": "Xung đột Ukraine bước sang chương mới trong năm 2026, với các đợt tấn công bằng phương tiện không người lái có quy mô chưa từng thấy.",
      "time": "06:00"
     },
     {
-     "title": "10 tỷ phú AI tự thân trẻ nhất thế giới",
-     "url": "https://vnexpress.net/10-ty-phu-ai-tu-than-tre-nhat-the-gioi-5161205.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/7428b9d2301caa91c7ccb1bcac2b10-7081-8744-1798464678.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=A4zVEAkhCfvNFWN1PjZj_A",
-     "ts": "2026-12-29T22:00:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Công ty công nghệ tài chính MobiusPay công bố danh sách những tỷ phú tự thân trẻ nhất thế giới trong lĩnh vực AI, hầu hết dưới 30 tuổi.",
-     "time": "05:00"
-    },
-    {
-     "title": "Bệnh viện 'mong manh' trước nguy cơ bị tấn công mạng",
-     "url": "https://vnexpress.net/benh-vien-mong-manh-truoc-nguy-co-bi-tan-cong-mang-5161475.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/233a4874-1798532473-7200-1798532663.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=e9Zx9QkfltrfVx_QuQXqhA",
-     "ts": "2026-12-29T22:00:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Sự cố mã độc có thể làm gián đoạn hệ thống bệnh viện ảnh hưởng trực tiếp đến khám chữa bệnh trong khi dữ liệu y tế ngày càng tập trung và liên thông",
-     "time": "05:00"
-    },
-    {
-     "title": "Sinh lý tốt vì sao vẫn tinh trùng yếu?",
-     "url": "https://vnexpress.net/sinh-ly-tot-vi-sao-van-tinh-trung-yeu-5161224.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/233a1791-1798465855-3575-1798466009.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=_XPFHBNkYxXu5U92iARK7g",
-     "ts": "2026-12-29T19:00:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Nhiều nam giới trẻ tập gym đều, ham muốn bình thường vẫn bất ngờ nhận kết quả tinh trùng yếu do những thói quen sinh hoạt hoặc bệnh lý âm thầm.",
-     "time": "02:00"
-    },
-    {
-     "title": "Đường ruột khỏe hỗ trợ cơ thể như thế nào",
-     "url": "https://vnexpress.net/duong-ruot-khoe-ho-tro-co-the-nhu-the-nao-5161121.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/suc-khoe-duong-ruot-toa-sang-1-7190-4272-1798447372.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=NclONOa7GUiJcO2MWpTTtg",
-     "ts": "2026-12-29T18:00:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Hệ vi sinh đường ruột không chỉ tham gia tiêu hóa thức ăn mà còn liên quan đến miễn dịch, hoạt động não bộ, chuyển hóa và khả năng kiểm soát cân nặng.",
-     "time": "01:00"
-    }
-   ],
-   "culture_society": [
-    {
-     "title": "Nhiều hoạt động đặc sắc tại Lễ hội Văn hóa Sông nước Cần Thơ",
-     "url": "https://www.vietnamplus.vn/nhieu-hoat-dong-dac-sac-tai-le-hoi-van-hoa-song-nuoc-can-tho-post1157409.vnp",
+     "title": "Nga, Ukraine bắt đầu thực thi lệnh ngừng bắn dịp Năm Mới 2027",
+     "url": "https://www.vietnamplus.vn/nga-ukraine-bat-dau-thuc-thi-lenh-ngung-ban-dip-nam-moi-2027-post1157610.vnp",
      "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/QkaIkUpJXs0791nOdVF1ebaw2o7QIS9sBLxtAPzVqsNuCUoB-FdfG-lvGbLi7HZX/le-hoi-avatar.jpg.avif",
-     "ts": "2026-12-29T23:13:24+00:00",
+     "image": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36aB0Iu_0hQPyR5hQyYfFeDokzuOGaWTn0AwMx6oUU5bqTfDVm7wEwEWZD3dUDHPCNgp-f1bvGQZkJph3FHBcZamAFzxjBBGsbeDXqLNjuencMXK8NF1zF2KcpQ4ej3mqwVr-Upn-FNV9L2eMl3ITeviU5t-GMyhKxvGlUjEzqZg9jy-zmw2FXf9oYErlWJ0wkOMC-iir33GqekMoMxW4X3A/vna-potal-10-su-kien-the-gioi-noi-bat-nam-2026-do-binh-chon-su-kien-2-dam-phan-nham-cham-dut-xung-dot-nga-ukraine-chua-dat-dot-pha-9245504.jpg.avif",
+     "ts": "2026-12-30T22:51:32+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Lễ hội gắn với chuỗi sự kiện chào Năm mới 2027 với nhiều hoạt động phong phú như: trình diễn nhạc nước, Flyboard, bắn pháo hoa nghệ thuật, trình diễn drone light.",
-     "time": "06:13"
+     "summary": "Trong bài đăng trên kênh Telegram, Bộ Quốc phòng Nga cảnh báo các lực lượng nước này sẽ đáp trả “một cách thích đáng” đối với mọi hành vi vi phạm lệnh ngừng bắn dịp Năm Mới giữa Nga và Ukraine. Lệnh ngừng bắn giữa Nga và Ukraine dịp Giáng sinh kết thúc Nga ghi nhận hàng trăm vụ Ukraine vi phạm lệnh ngừng bắn Nga và Ukraine duy trì ngừng bắn dịp Giáng sinh bất chấp một số vi phạm",
+     "time": "05:51"
     },
     {
-     "title": "Trang trọng lễ thắp nến tri ân anh hùng liệt sỹ ở Công viên Văn hóa Lê Thị Riêng",
-     "url": "https://www.vietnamplus.vn/trang-trong-le-thap-nen-tri-an-anh-hung-liet-sy-o-cong-vien-van-hoa-le-thi-rieng-post1157396.vnp",
+     "title": "Lãnh đạo Nga, Mỹ điện đàm về vấn đề Ukraine",
+     "url": "https://www.vietnamplus.vn/lanh-dao-nga-my-dien-dam-ve-van-de-ukraine-post1157609.vnp",
      "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFdodGOTVIk2KJaUEtKWqQ-wE8sBIQAmu0sQgQxvpjrPhrz9WnddQ4cdJEhxPpWqITyVv7GxLahNrHs8FtWPikxY0aTXLPk__3kCsUb2iZC09p09rG_5wsyA3cseXkCDO-g/ttxvn_le-thap-nen-tri-an-anh-hung-liet-sy-tai-cong-vien-le-thi-rieng-1.jpg.avif",
-     "ts": "2026-12-29T14:34:42+00:00",
+     "image": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc7aOOzQ6AMgdaNihoJ4TSdtBFB7rZW-hHHw_xQk1iScdrpzg_O2Cwud0mzzaNcORDOe9jJmBEJswL4gx6GEY2OU/ttxvn_yuri-ushakov-dam-phan-nga-ukraine-29.jpg.avif",
+     "ts": "2026-12-30T22:51:03+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Tính từ ngày 23/6 đến hết ngày 29/12/2026, các lực lượng làm nhiệm vụ tại Công viên Văn hóa Lê Thị Riêng đã phát hiện, quy tập được 1.333 hài cốt liệt sỹ (390 bộ có di vật).",
-     "time": "21:34"
-    },
-    {
-     "title": "Nghị quyết 80, nhiều phim hơn trăm tỉ vào bình chọn 15 sự kiện tiêu biểu",
-     "url": "https://tuoitre.vn/nghi-quyet-80-nhieu-phim-hon-tram-ti-vao-binh-chon-15-su-kien-tieu-bieu-10026122919134906.htm",
-     "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/2aoboretwwfm9w5nt9wiwxfd7a0nbobjpx7hvtqg-1795528339246663129537-22-0-1622-2560-crop-17985470041351581818706.jpg",
-     "ts": "2026-12-29T12:39:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Sau 10 sự kiện văn hóa, thể thao, du lịch tiêu biểu năm 2026 do Bộ Văn hóa, Thể thao và Du lịch giao Báo Văn hóa tổ chức bình chọn và công bố vừa qua",
-     "time": "19:39"
+     "summary": "Nga và Mỹ nhất trí tổ chức các cuộc đàm phán mới về Ukraine tại Abu Dhabi (UAE) vào tháng 1 năm tới, với các đặc phái viên Steve Witkoff và Jared Kushner đại diện cho phía Mỹ.",
+     "time": "05:51"
     }
    ],
    "mobile": [
     {
-     "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
-     "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
-     "source": "9to5Mac",
-     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/airpods-pro-3-table.jpg?quality=82&strip=all&w=1600",
-     "ts": "2026-12-29T23:11:35+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…",
-     "time": "06:11"
-    },
-    {
-     "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-     "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
-     "source": "9to5Mac",
-     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&strip=all&w=1600",
-     "ts": "2026-12-29T23:05:08+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad.",
-     "time": "06:05"
-    },
-    {
-     "title": "#Tinhtetest: Thử nghiệm Samsung SSD 9100 PRO: PCIe Gen 5 dành cho ai?",
-     "url": "https://tinhte.vn/thread/tinhtetest-thu-nghiem-samsung-ssd-9100-pro-pcie-gen-5-danh-cho-ai.4083714/",
-     "source": "Tinh tế",
-     "image": "",
-     "ts": "2026-12-29T22:57:19+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Nếu như những ổ cứng thể rắn Gen 4 đã xóa bỏ hoàn toàn nút thắt cổ chai của giao tiếp SATA cũ kỹ, đưa tốc độ truyền tải lên ngưỡng 7.5 GB/s",
-     "time": "05:57"
-    },
-    {
-     "title": "Samsung Galaxy Fit4 official-looking renders leak in all three colors",
-     "url": "https://www.gsmarena.com/samsung_galaxy_fit4_officiallooking_renders_leak_in_all_three_colors-news-76099.php",
+     "title": "Motorola Razr Flex 27 cases leak revealing an unusually low Qi2 ring",
+     "url": "https://www.gsmarena.com/motorola_razr_flex_27_cases_leak_revealing_an_unusually_low_qi2_ring-news-76125.php",
      "source": "GSMArena",
-     "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-fit4-official-images-leak/-184x111/gsmarena_000.jpg",
-     "ts": "2026-12-29T22:03:02+00:00",
+     "image": "https://fdn.gsmarena.com/imgroot/news/26/12/motorola-razr-flex-27-new-leaked-images/-184x111/gsmarena_000.jpg",
+     "ts": "2026-12-31T00:02:01+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Legendary leaker Evan Blass has shared official-looking images of the Samsung Galaxy Fit4, showing the fitness band from every angle in black, silver with a white strap, and green.",
+     "summary": "Motorola is unveiling its first wide foldable on January 6 at CES 2027, and legendary leaker Evan Blass has now shared images of accessories for the Razr Flex 27.",
+     "time": "07:02"
+    },
+    {
+     "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+     "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+     "source": "9to5Mac",
+     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&strip=all&w=1600",
+     "ts": "2026-12-30T23:09:50+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details. more…",
+     "time": "06:09"
+    },
+    {
+     "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+     "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+     "source": "9to5Mac",
+     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+     "ts": "2026-12-30T22:56:06+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances.",
+     "time": "05:56"
+    },
+    {
+     "title": "Gmail for Android gets big M3 Expressive settings redesign",
+     "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+     "source": "9to5Google",
+     "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gmail-1.jpg?quality=82&strip=all&w=1600",
+     "ts": "2026-12-30T22:03:04+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…",
      "time": "05:03"
     },
     {
-     "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
-     "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
-     "source": "9to5Google",
-     "image": "",
-     "ts": "2026-12-29T22:00:00+00:00",
+     "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
+     "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+     "source": "MacRumors",
+     "image": "https://images.macrumors.com/article-new/2026/12/What-to-Expect-From-Apple-in-2027-Feature.jpg",
+     "ts": "2026-12-30T21:43:59+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "After introducing in 2025 , Google is removing Camera Coach from the Pixel 10 and Pixel 11 in January 2027. more…",
+     "summary": "Apple released a long list of new products in 2026, and it's looking like we could see even more new devices in 2027. Next year marks the 20th anniversary of the iPhone, so Apple has something special planned.",
+     "time": "04:43"
+    },
+    {
+     "title": "Snapchat's $350 million settlement brings teen time limits and nighttime restrictions",
+     "url": "https://www.gsmarena.com/snapchats_350_million_settlement_brings_teen_time_limits_and_nighttime_restrictions-news-76124.php",
+     "source": "GSMArena",
+     "image": "https://fdn.gsmarena.com/imgroot/news/26/12/snapchat-settlement/-184x111/gsmarena_000.jpg",
+     "ts": "2026-12-30T21:31:02+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Today, Snap has announced a settlement with 38 US attorneys general, the District of Columbia, and Nevada over claims that Snapchat's design harmed children and teenagers.",
+     "time": "04:31"
+    }
+   ],
+   "science_health": [
+    {
+     "title": "Viettel bay thử nghiệm máy bay trực thăng VT-H1",
+     "url": "https://vnexpress.net/viettel-bay-thu-nghiem-may-bay-truc-thang-vt-h1-5162040.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/vt-jpeg-1798673444-3060-1798673687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vtakYcA3hhOooqZWE4uG8Q",
+     "ts": "2026-12-31T00:00:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Máy bay trực thăng VT-H1 do các kỹ sư Viettel nghiên cứu, thiết kế và chế tạo, lần đầu cất cánh thử nghiệm thành công.",
+     "time": "07:00"
+    },
+    {
+     "title": "Thiếu niên 17 tuổi ung thư trực tràng, bác sĩ cảnh báo thói quen ăn uống ở người trẻ",
+     "url": "https://vnexpress.net/thieu-nien-17-tuoi-ung-thu-truc-trang-bac-si-canh-bao-thoi-quen-an-uong-o-nguoi-tre-5161217.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/screenshot-at-1798507531-1946-1798507832.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c0j358z_ICb5x7QtRaPj7A",
+     "ts": "2026-12-30T23:02:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Thiếu niên 17 tuổi ung thư trực tràng tái phát và di căn sau một năm phẫu thuật kết hợp hóa trị bổ trợ với 8 đợt truyền hóa chất.",
+     "time": "06:02"
+    },
+    {
+     "title": "Phụ nữ sinh đủ 2 con trước 35 tuổi được hỗ trợ 2 triệu đồng từ 1/1/2027",
+     "url": "https://vnexpress.net/phu-nu-sinh-du-2-con-truoc-35-tuoi-duoc-ho-tro-2-trieu-dong-tu-1-1-2027-5161841.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/vienphusan-1798615979-9573-1798616041.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Sa2mmQBkYkUwH0kxojnY7A",
+     "ts": "2026-12-30T23:00:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Từ 1/1/2027, phụ nữ sinh đủ 2 con trước 35 tuổi và phụ nữ sinh con tại địa phương có mức sinh dưới mức thay thế được hỗ trợ tối thiểu 2 triệu đồng",
+     "time": "06:00"
+    },
+    {
+     "title": "AI Mỹ, Trung Quốc trong cuộc đua thu hút người dùng Việt",
+     "url": "https://vnexpress.net/ai-my-trung-quoc-trong-cuoc-dua-thu-hut-nguoi-dung-viet-5161131.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-lq-07978-1798467004-4453-1798467757.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zmMGqOoBv2Ak5RUseq8BzQ",
+     "ts": "2026-12-30T22:00:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Ứng dụng AI của Trung Quốc áp sát Mỹ về lượt tải tại Việt Nam năm 2026, nhưng gặp thách thức khi muốn người Việt chi tiền và dùng thường xuyên.",
      "time": "05:00"
     },
     {
-     "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
-     "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
-     "source": "9to5Mac",
-     "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-03.jpg?quality=82&strip=all&w=1600",
-     "ts": "2026-12-29T21:16:50+00:00",
+     "title": "Suy thận nặng khiến cơ thể thay đổi như thế nào",
+     "url": "https://vnexpress.net/suy-than-nang-khien-co-the-thay-doi-nhu-the-nao-5161551.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/ngua-da-1798538282-8058-1798538320.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bNo5eBd4Md2fL6O9bzI0Sw",
+     "ts": "2026-12-30T17:04:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details. more…",
-     "time": "04:16"
+     "summary": "Khi chức năng thận suy giảm nghiêm trọng, chất thải và dịch dư thừa tích tụ trong cơ thể, gây phù chân tay, ngứa da, mệt mỏi và chuột rút.",
+     "time": "00:04"
+    },
+    {
+     "title": "Hai rối loạn dễ bị bỏ qua khiến vợ chồng khó gần gũi",
+     "url": "https://vnexpress.net/hai-roi-loan-de-bi-bo-qua-khien-vo-chong-kho-gan-gui-5161218.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/e180f5002a5fa901f04e-179846597-4171-7080-1798505964.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Rmu1j-rgbOSUic_73S9X3A",
+     "ts": "2026-12-30T17:03:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Người phụ nữ 34 tuổi kết hôn 2 năm nhưng không thể giao hợp với chồng, khám mong muốn làm IVF mới phát hiện bản thân mắc chứng co thắt âm đạo, còn chồng rối loạn cương dương.",
+     "time": "00:03"
+    }
+   ],
+   "culture_society": [
+    {
+     "title": "Thế giới ăn gì để cầu may mắn trong dịp năm mới?",
+     "url": "https://tuoitre.vn/the-gioi-an-gi-de-cau-may-man-trong-dip-nam-moi-100261230100353311.htm",
+     "source": "Tuổi Trẻ",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/171212124606-08-new-years-food-cotechino-17985988708991418147863-0-0-822-1316-crop-1798674247702287242752.jpg",
+     "ts": "2026-12-30T23:51:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Mỗi quốc gia có một cách riêng để chào đón năm mới bằng ẩm thực. Nhiều món ăn truyền thống được tin rằng mang lại tài lộc, sức khỏe và may mắn cho người thưởng thức.",
+     "time": "06:51"
+    },
+    {
+     "title": "Việt Nam cần giải bài toán 'du lịch MICE'",
+     "url": "https://tuoitre.vn/viet-nam-can-giai-bai-toan-du-lich-mice-100261230213444355.htm",
+     "source": "Tuổi Trẻ",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/hhdukhach-tphcm2-read-only-1778341232712818171774-106-0-1706-2560-crop-17986410403811932536527.jpg",
+     "ts": "2026-12-30T15:22:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Du lịch MICE mang lại giá trị kinh tế cao, thế nhưng những sự kiện tầm cỡ quốc tế vẫn chưa chọn Việt Nam là điểm đến.",
+     "time": "22:22"
+    },
+    {
+     "title": "Giáo dục thanh niên phải tạo chuyển biến thực chất về nhận thức và hành động",
+     "url": "https://www.vietnamplus.vn/giao-duc-thanh-nien-phai-tao-chuyen-bien-thuc-chat-ve-nhan-thuc-va-hanh-dong-post1157583.vnp",
+     "source": "VietnamPlus",
+     "image": "https://media.vietnamplus.vn/images/kpYwUNVIdmktOA6PhcDOMRCcGvNpm-55eKeGO85ADEawh0ai5sc_OgBf5QVHEk1anXF435pGraMElhZZ_iaZzjhsMUJdVxF4YXA2bzBCkMSiBW-nDoebMC4NuBacX83KBdUjW2JTEHm__MB88COYq0t3wRmApJYVa-wY-GPp8meBspwgIKgsX5h2vVPe7V8zOo-63nZRT-8xYsD-MsncCiL0lvxGJmiwPi1wu_WsbYW1MipwxL24WL9wMZbcRlIq/ttxvn_hoi-nghi-trien-khai-ve-xay-dung-xa-hoi-ky-cuong-an-toan-van-minh-hai-hoa-phat-trien-va-chien-luoc-an-ninh-quoc-gia-trong-he-thong-doan-tncs-9254631-2.jpg.avif",
+     "ts": "2026-12-30T13:46:23+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Bộ trưởng Lương Tam Quang yêu cầu các cấp bộ Đoàn làm đến cùng trong triển khai các chủ trương, nghị quyết của Đảng về bảo vệ an ninh quốc gia và xây dựng xã hội kỷ cương",
+     "time": "20:46"
+    },
+    {
+     "title": "3 nghệ sĩ từng đóng Táo quân hội ngộ ở một ‘vũ trụ khác’",
+     "url": "https://tuoitre.vn/3-nghe-si-tung-dong-tao-quan-hoi-ngo-o-mot-vu-tru-khac-100261230192148498.htm",
+     "source": "Tuổi Trẻ",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/ba-nghe-si-tao-quan-edit-17986360090181370643977-0-156-1379-2362-crop-1798636148913618405287.png",
+     "ts": "2026-12-30T13:02:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Thái Sơn, Duy Nam và Anh Đức là ba nghệ sĩ từng đóng Táo quân (tùy từng năm), nhưng tới đây khán giả sẽ gặp lại họ trong phim Làng nhiều chuyện.",
+     "time": "20:02"
     }
    ],
    "domestic": [
     {
-     "title": "10 dấu ấn chính trị - xã hội năm 2026",
-     "url": "https://vnexpress.net/10-dau-an-chinh-tri-xa-hoi-nam-2026-5161225.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/thumbnail10sk-1798535759-8811-1798535873.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yMya4IjusAijhZRNQ3zroQ",
-     "ts": "2026-12-29T23:08:00+00:00",
+     "title": "Hà Nội miễn tiền vé xe buýt, đường sắt đô thị trong dịp nghỉ Lễ, Tết năm 2027",
+     "url": "https://www.vietnamplus.vn/ha-noi-mien-tien-ve-xe-buyt-duong-sat-do-thi-trong-dip-nghi-le-tet-nam-2027-post1157612.vnp",
+     "source": "VietnamPlus",
+     "image": "https://media.vietnamplus.vn/images/lFuaSJ54A9Yx0v5wBTS36TWdH1JUE3duhewDOEkJxsXkcThcWMJOWm_xwakPCitVfxQjg3lI9L1srrMubQukXQOpKvFuYfVPm7vUWF231LqyphvjdBd_zLNHpJyzYa5XfBNyX2xyu_q0aAzqFYvG-w/vna-potal-ha-noi-mien-tien-ve-xe-buyt-duong-sat-do-thi-trong-dip-nghi-le-tet-nam.jpg.avif",
+     "ts": "2026-12-30T23:09:11+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Năm đầu tiên của nhiệm kỳ lãnh đạo mới, kinh tế Việt Nam tiến sát ngưỡng tăng trưởng hai chữ số, giao thương lần đầu vượt nghìn tỷ USD và nhiều chủ trương cải cách đi vào đời sống.",
-     "time": "06:08"
+     "summary": "Thành phố Hà Nội chấp thuận miễn vé xe buýt có trợ giá và 2 tuyến đường sắt đô thị (Cát Linh-Hà Đông và Nhổn-ga Hà Nội đoạn trên cao) cho người dân",
+     "time": "06:09"
     },
     {
-     "title": "Metro xuyên rừng ngập mặn Cần Giờ sau một năm thi công",
-     "url": "https://vnexpress.net/metro-xuyen-rung-ngap-man-can-gio-sau-mot-nam-thi-cong-5160781.html",
+     "title": "Loạt công trình trọng điểm lỡ hẹn về đích năm 2026",
+     "url": "https://vnexpress.net/loat-cong-trinh-trong-diem-lo-hen-ve-dich-nam-2026-5162010.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-dji-d-1798424223.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s311fPjv0iZOCMi2QukoGQ",
-     "ts": "2026-12-29T23:00:00+00:00",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/collage-maker-1798645746.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=pSKmFIs71N0CB-CtzJZDvQ",
+     "ts": "2026-12-30T23:00:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Những trụ cầu đầu tiên đã thành hình, hướng tuyến metro Bến Thành - Cần Giờ dài 54 km dần hiện rõ giữa rừng ngập mặn sau một năm khởi công.",
+     "summary": "Đường Vành đai 1 và 3,5 Hà Nội; sân bay Long Thành, nút giao An Phú, kênh Tham Lương.... là các dự án trọng điểm, song chậm tiến độ, chưa thể về đích năm nay.",
      "time": "06:00"
     },
     {
-     "title": "Lao động trẻ có thể từ chối lương cao vì áp lực",
-     "url": "https://vnexpress.net/lao-dong-tre-co-the-tu-choi-luong-cao-vi-ap-luc-5161448.html",
+     "title": "Người thầy 'ngược dòng' mở lối cho giấc mơ hàng không",
+     "url": "https://vnexpress.net/nguoi-thay-nguoc-dong-mo-loi-cho-giac-mo-hang-khong-5008373.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/congso-1798527271-9201-1798527294.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TXF0LaLTfVFkLqGkY3rZRw",
-     "ts": "2026-12-29T19:00:00+00:00",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/01/21/TD5-4129-8797-1768990606.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=sGN6COzRD34a1b8yHIY25g",
+     "ts": "2026-12-30T22:00:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Hơn 53% lao động 21-25 tuổi được khảo sát có thể từ chối mức thu nhập cao hơn nếu phải chịu thêm áp lực, 60% ưu tiên công việc ổn định hơn thăng tiến nhanh.",
-     "time": "02:00"
+     "summary": "Mang theo gần 500 kg sách với toàn bộ tư trang, tháng 7/1974, PGS TS Nguyễn Thiện Tống cùng vợ và con trai 4 tuổi ngược dòng từ Úc về Việt Nam bởi không muốn \"tự lưu đày ở xứ người\".",
+     "time": "05:00"
     },
     {
-     "title": "Học sinh Mường Than có máy tính, sân chơi sau lũ quét",
-     "url": "https://vnexpress.net/hoc-sinh-muong-than-co-may-tinh-san-choi-sau-lu-quet-5161558.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/a-nh-ma-n-hi-nh-lu-c-179853938-8494-3004-1798539514.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q2mjl9M1B1y-u58E8-28MA",
-     "ts": "2026-12-29T16:41:41+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Hai điểm trường vùng lũ quét xã Mường Than vừa nhận 30 máy tính và khu vui chơi mới, tổng trị giá gần 400 triệu đồng.",
-     "time": "23:41"
-    },
-    {
-     "title": "Nhà Vua Tây Ban Nha chỉ định lãnh đạo đảng Nhân dân thành lập chính phủ",
-     "url": "https://www.vietnamplus.vn/nha-vua-tay-ban-nha-chi-dinh-lanh-dao-dang-nhan-dan-thanh-lap-chinh-phu-post1157398.vnp",
+     "title": "Thủ tướng: Văn phòng chính phủ không ngừng đổi mới, thực sự là cơ quan tham mưu chiến lược, trọng yếu",
+     "url": "https://www.vietnamplus.vn/thu-tuong-van-phong-chinh-phu-khong-ngung-doi-moi-thuc-su-la-co-quan-tham-muu-chien-luoc-trong-yeu-post1157603.vnp",
      "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb0pOszybQGOk3r50g4HyP7k20NjsXeSSPLfr0RLCVoa3O68Kok39VxEegRpLRCZeeA/ttxvn_alberto-nunez-feijoo.jpg.avif",
-     "ts": "2026-12-29T15:32:25+00:00",
+     "image": "https://media.vietnamplus.vn/images/2Bp7XAns5lTd2E1LvH3sb_OclUgSA12sGQ-nG0Cmlrtv_Z5FahKe_u28T3eHPlNkCckJbIU6qc50cVBQZXyZ6sYPoREvCRa7u-Antg5gIGI/ttxvn_thu-tuong-le-minh-hung-van-phong-chinh-phu-2.jpg.avif",
+     "ts": "2026-12-30T15:34:30+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Chủ tịch Hạ viện Tây Ban Nha cho biết Quốc vương đã chính thức đề cử ông Alberto Núñez Feijóo ra tranh cử chức Thủ tướng và bà sẽ sớm trao đổi với các đảng để ấn định thời điểm bỏ phiếu tín nhiệm. Kết quả sơ bộ bầu cử Tây Ban Nha: Các đảng cánh hữu giành đa số ghế tại Hạ viện Tây Ban Nha: Thủ tướng Pedro Sanchez từ chức lãnh đạo đảng Xã hội Thủ tướng Tây Ban Nha thông báo kế hoạch bầu cử sớm",
-     "time": "22:32"
+     "summary": "Thủ tướng nhấn mạnh Văn phòng Chính phủ giữ vị trí đặc biệt quan trọng trong nền hành chính quốc gia, là đầu mối kết nối giữa Chính phủ với các cơ quan",
+     "time": "22:34"
     },
     {
-     "title": "Phó Chủ tịch Hội Nhà báo Việt Nam Trần Trọng Dũng tiếp tục dẫn dắt Hội Hữu nghị Việt Nam - Hà Lan TP.HCM",
-     "url": "https://tuoitre.vn/pho-chu-tich-hoi-nha-bao-viet-nam-tran-trong-dung-tiep-tuc-dan-dat-hoi-huu-nghi-viet-nam-ha-lan-tphcm-100261229210337273.htm",
-     "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/thp01041-1798552147219695291150-916-824-4305-6246-crop-1798555450162298424077.jpg",
-     "ts": "2026-12-29T14:40:00+00:00",
+     "title": "Ông Lê Hải Bình kiêm Hiệu trưởng Đại học Hành chính và Chính sách công",
+     "url": "https://vnexpress.net/ong-le-hai-binh-kiem-hieu-truong-dai-hoc-hanh-chinh-va-chinh-sach-cong-5162030.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/anh-4-1740634751482208299357-1-4687-2515-1798642560.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=_3sERH_XZrLxYbmyvdFwRw",
+     "ts": "2026-12-30T15:13:51+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Đại hội đại biểu Hội Hữu nghị Việt Nam - Hà Lan TP.HCM lần thứ I (nhiệm kỳ 2026-2031) đã bầu ông Trần Trọng Dũng tiếp tục giữ chức Chủ tịch Hội",
-     "time": "21:40"
+     "summary": "Ông Lê Hải Bình, Phó giám đốc Thường trực Học viện Chính trị quốc gia Hồ Chí Minh, được bổ nhiệm kiêm Hiệu trưởng Trường Đại học Hành chính và Chính sách công.",
+     "time": "22:13"
+    },
+    {
+     "title": "Thông qua hồ sơ Đề án thành lập các phường thuộc hai tỉnh Cà Mau, Hưng Yên",
+     "url": "https://www.vietnamplus.vn/thong-qua-ho-so-de-an-thanh-lap-cac-phuong-thuoc-hai-tinh-ca-mau-hung-yen-post1157598.vnp",
+     "source": "VietnamPlus",
+     "image": "https://media.vietnamplus.vn/images/kpYwUNVIdmktOA6PhcDOMVSWZEDMkxOmu8aQrG3780i0KM-TSrWWik9x3tPdfv2vT577DIlyJl9J2PhhZIZ5kg/ttxvn_nghia-tru-hung-yen.jpg.avif",
+     "ts": "2026-12-30T15:03:53+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Tại Nghị quyết số 432/NQ-CP ngày 30/12/2026, Chính phủ thông qua hồ sơ Đề án thành lập các phường thuộc tỉnh Cà Mau theo đề nghị của Bộ Nội vụ tại Tờ trình số 13937/TTr-BNV ngày 02/12/2026.",
+     "time": "22:03"
+    }
+   ],
+   "economy": [
+    {
+     "title": "Tin tức sáng 31-12: Vinhomes và đối tác dự kiến được 7 ngân hàng cấp bảo lãnh hơn 255.616 tỉ đồng",
+     "url": "https://tuoitre.vn/tin-tuc-sang-31-12-vinhomes-va-doi-tac-du-kien-duoc-7-ngan-hang-cap-bao-lanh-hon-255616-ti-dong-100261229181750187.htm",
+     "source": "Tuổi Trẻ",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/vinhomes-green-paradise-211125-read-only-1763692013620793745901-0-0-800-1280-crop-1798635039020238535722.jpg",
+     "ts": "2026-12-30T23:00:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Một số tin tức đáng chú ý: TP.HCM tăng cường giữ an ninh, trật tự dịp Tết Nguyên đán 2027; TP.HCM triển khai chính sách bảo tồn văn hóa dân tộc thiểu số",
+     "time": "06:00"
+    },
+    {
+     "title": "Giá vàng thế giới về sát 3.500 USD/ounce trước thời điểm kết thúc năm 2026",
+     "url": "https://tuoitre.vn/gia-vang-the-gioi-ve-sat-3500-usd-ounce-truoc-thoi-diem-ket-thuc-nam-2026-10026123100484284.htm",
+     "source": "Tuổi Trẻ",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/np-vang-3-1-5-1798652446763908994030-0-0-1250-2000-crop-17986524512591533843276.jpeg",
+     "ts": "2026-12-30T18:00:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Rạng sáng 31-12, giá vàng thế giới giảm xuống 3.518 USD/ounce khi còn chưa đầy 24 tiếng là bước sang năm 2027. Năm 2026 giá vàng thế giới đã biến động ngoài mọi dự báo của các chuyên gia.",
+     "time": "01:00"
+    },
+    {
+     "title": "Quyền lực của Nvidia dần suy yếu",
+     "url": "https://vnexpress.net/quyen-luc-cua-nvidia-dan-suy-yeu-5161775.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/AFP-20261203-D9EN4HT-v1-HighRe-9787-4572-1798604586.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9gGOJxkenra1bmfyXErdUA",
+     "ts": "2026-12-30T17:05:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Hơn một tháng sau bê bối đời tư của CEO Jensen Huang, Nvidia đang đối mặt với cạnh tranh ngày càng tăng từ chính các khách hàng lớn nhất.",
+     "time": "00:05"
+    },
+    {
+     "title": "Giới đầu tư săn tìm doanh nghiệp tăng năng suất nhờ AI",
+     "url": "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/dsc00678-jpg-1798625229-6232-1798625682.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Q7kQyZ0JtJUGrHnz940RAg",
+     "ts": "2026-12-30T17:02:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Sau cơn sốt chip và trung tâm dữ liệu, giới đầu tư được dự báo sẽ săn tìm các doanh nghiệp dùng AI để thực sự giảm chi phí, tăng lợi nhuận.",
+     "time": "00:02"
+    },
+    {
+     "title": "'Gánh nặng chi phí chuyển đổi xanh không nên dồn về một phía'",
+     "url": "https://vnexpress.net/ganh-nang-chi-phi-chuyen-doi-xanh-khong-nen-don-ve-mot-phia-5160333.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/picture2-1798635664-4637-1798635720.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s5BTN1pnhgIkEDuIejkXzQ",
+     "ts": "2026-12-30T13:00:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Khi nhiên liệu hàng không bền vững có giá cao gấp 2-4 lần nhiên liệu thông thường, các chuyên gia đề xuất cơ chế chia sẻ chi phí giữa các bên, phát triển nguồn cung nội địa.",
+     "time": "20:00"
+    },
+    {
+     "title": "Đón 3.700 doanh nghiệp mới, Gia Lai đạt mức tăng trưởng GRDP 9,3%",
+     "url": "https://www.vietnamplus.vn/don-3700-doanh-nghiep-moi-gia-lai-dat-muc-tang-truong-grdp-93-post1157573.vnp",
+     "source": "VietnamPlus",
+     "image": "https://media.vietnamplus.vn/images/LZjqP5xYDbJRDpwxHxLkX2N4T_i766jBfLvPRtzUSC2tdCSuWrwOqLRmqsuS3KcnwD92UKiFqNvyGFHXIXaBDA/dau-tu-cong-gia-lai-616.jpg.avif",
+     "ts": "2026-12-30T12:42:32+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Bước sang năm 2027, tỉnh Gia Lai tập trung tái cơ cấu nông nghiệp, phát triển công nghiệp chế biến, hỗ trợ doanh nghiệp mở rộng sản xuất",
+     "time": "19:42"
     }
    ],
    "sports": [
     {
-     "title": "Haaland bị xé toạc áo",
-     "url": "https://vnexpress.net/haaland-bi-xe-toac-ao-5161625.html",
+     "title": "Liverpool đè bẹp Aston Villa dù bị dẫn hai bàn",
+     "url": "https://vnexpress.net/liverpool-de-bep-aston-villa-du-bi-dan-hai-ban-5162056.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/haaland-1798585184-5141-1798585397.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=utwCysCj7hoxjXwGKaP01A",
-     "ts": "2026-12-29T23:03:46+00:00",
+     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/liverpool-1798669116-9928-1798669427.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HnaGPbEY9_l8v3kpOifmtQ",
+     "ts": "2026-12-30T22:24:48+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh, tối 29/12.",
-     "time": "06:03"
+     "summary": "Liverpool ghi liền năm bàn sau khi bị dẫn 0-2, trong cuộc đối đầu với Aston Villa ở vòng 18 Ngoại hạng Anh.",
+     "time": "05:24"
     },
     {
-     "title": "Man Utd có thể phải đối đầu Carrick trong cuộc đua trụ hạng",
-     "url": "https://vnexpress.net/man-utd-co-the-phai-doi-dau-carrick-trong-cuoc-dua-tru-hang-5161617.html",
+     "title": "Rashford giúp Man Utd thắng hai trận liên tiếp",
+     "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-5162057.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/carricktieptucdandatmanutdsauc-2612-4949-1798578854.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6vpiQqmHuX2PS0O9NB7gcw",
-     "ts": "2026-12-29T22:49:47+00:00",
+     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/ap26364704876137-1798669409-6099-1798669433.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fyn7DOzrFXQt-oCWocT4HA",
+     "ts": "2026-12-30T22:24:47+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Hơn một tháng sau khi bị Man Utd sa thải, Michael Carrick có thể trở lại Ngoại hạng Anh để dẫn dắt Fulham, đối thủ trực tiếp của đội chủ sân Old Trafford trong cuộc đua trụ hạng.",
-     "time": "05:49"
+     "summary": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15.",
+     "time": "05:24"
     },
     {
-     "title": "Man City hụt hơi ở Ngoại hạng Anh sau khi loại Donnarumma",
-     "url": "https://vnexpress.net/man-city-hut-hoi-o-ngoai-hang-anh-sau-khi-loai-donnarumma-5161621.html",
+     "title": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
+     "url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/ap26363757581149-1798584012-5563-1798584027.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IpMJWZ4_qO9x1Vxo_hvYlw",
-     "ts": "2026-12-29T22:44:18+00:00",
+     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/afp-d9nv24l-v1-highres-fblespl-6630-1386-1798648189.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cnNrTl8aUBy4U8fOWEDLlQ",
+     "ts": "2026-12-30T17:00:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "HLV Enzo Maresca gạt thủ môn Gianluigi Donnarumma khỏi đội hình xuất phát, khi Man City hòa Everton 0-0 ở Ngoại hạng Anh tối 29/12.",
-     "time": "05:44"
-    },
-    {
-     "title": "Del Piero đề xuất bóng đá chỉ còn 10 đấu 10",
-     "url": "https://vnexpress.net/del-piero-de-xuat-bong-da-chi-con-10-dau-10-5161619.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/a-nh-ma-n-hi-nh-lu-c-179858249-3208-3056-1798582588.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LSnQn5r4Qc23XkS2fdsBmw",
-     "ts": "2026-12-29T22:39:23+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Huyền thoại Italy Alessandro Del Piero đề xuất giảm số cầu thủ mỗi đội từ 11 xuống 10 để bóng đá trở nên hấp dẫn hơn, thay vì quá nặng về chiến thuật như hiện nay.",
-     "time": "05:39"
-    },
-    {
-     "title": "Giải marathon rối loạn vì tài xế không biết khởi động ôtô dẫn đoàn",
-     "url": "https://vnexpress.net/giai-marathon-roi-loan-vi-tai-xe-khong-biet-khoi-dong-oto-dan-doan-5161602.html",
-     "source": "VnExpress",
-     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/29/cfc19f00cf7deb9680e6176f06071d-9063-5990-1798556906.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rpmFw11nz70j81hZIJ7LYQ",
-     "ts": "2026-12-29T17:00:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Do tài xế chưa quen chìa khóa dạng thẻ, ôtô dẫn đoàn tại Hải Khẩu Marathon nằm im giữa đường sau hiệu lệnh xuất phát, gây ùn tắc đúng lúc các runner đang đẩy cao tốc độ.",
+     "summary": "Al Hilal được cho là cân nhắc chi 318 triệu USD để chiêu mộ Diego Simeone, biến nhà cầm quân Argentina thành HLV hưởng lương cao nhất lịch sử bóng đá.",
      "time": "00:00"
     },
     {
-     "title": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
-     "url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
+     "title": "Vợ cũ Ralf Schumacher gạt con trai khỏi di chúc",
+     "url": "https://vnexpress.net/vo-cu-ralf-schumacher-gat-con-trai-khoi-di-chuc-5162008.html",
      "source": "VnExpress",
-     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/29/a-nh-ma-n-hi-nh-lu-c-179855082-6709-9696-1798550868.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=AjrAcJuSRAFSF_dbb9T0iw",
-     "ts": "2026-12-29T17:00:00+00:00",
+     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/a-nh-ma-n-hi-nh-lu-c-179863531-1914-6170-1798635329.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=rUkTBefTqTR_tT4nOLAMxg",
+     "ts": "2026-12-30T17:00:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh.",
+     "summary": "Cora Schumacher, vợ cũ của cựu tay đua F1 Ralf Schumacher, tuyên bố tước quyền thừa kế của con trai duy nhất David vì cho rằng anh bất hiếu.",
      "time": "00:00"
+    },
+    {
+     "title": "Vì sao các runner chạy marathon nhanh khó tin trong năm 2026?",
+     "url": "https://vnexpress.net/vi-sao-cac-runner-chay-marathon-nhanh-kho-tin-trong-nam-2026-5161501.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/29/afpaav1highreslondonmarathon20-1292-9322-1798559084.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O_bmg8aGbxfT3WkgbKvDRQ",
+     "ts": "2026-12-30T17:00:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Nhờ những tiến bộ về công nghệ giày, dinh dưỡng và phương pháp tập luyện, các runner liên tục xô đổ nhiều giới hạn tốc độ chạy marathon trong năm 2026.",
+     "time": "00:00"
+    },
+    {
+     "title": "Đồng đội của Neymar tử nạn khi nhảy xuống biển cứu con",
+     "url": "https://vnexpress.net/dong-doi-cua-neymar-tu-nan-khi-nhay-xuong-bien-cuu-con-5162016.html",
+     "source": "VnExpress",
+     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/diogenes-png-1798646134-7108-1798646143.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=C__Xyl4tS_BbSUN5wTtfmg",
+     "ts": "2026-12-30T15:55:43+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Dù không biết bơi, thủ môn Santos Diogenes Vinicius da Silva vẫn nhảy xuống biển cứu con trai 11 tháng tuổi trong vụ tai nạn canô khiến 4 người thiệt mạng hôm 29/12.",
+     "time": "22:55"
     }
    ],
    "environment": [
     {
-     "title": "Thời tiết hôm nay 30-12: TP.HCM giảm mát mẻ, nắng nóng trở lại",
-     "url": "https://tuoitre.vn/thoi-tiet-hom-nay-30-12-tphcm-giam-mat-me-nang-nong-tro-lai-100261229200525395.htm",
+     "title": "Thời tiết hôm nay 31-12: Không khí lạnh tràn về Bắc Bộ đêm cuối năm, Nam Bộ nắng nóng",
+     "url": "https://tuoitre.vn/thoi-tiet-hom-nay-31-12-khong-khi-lanh-tran-ve-bac-bo-dem-cuoi-nam-nam-bo-nang-nong-100261230163612062.htm",
      "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/nang-nong-tphcm-1722676851579405089581-268-170-1348-1898-crop-1798549398353942856730.jpg",
-     "ts": "2026-12-29T17:07:00+00:00",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/lanh-bac-bo-17010020348532138212492-0-0-1250-2000-crop-17986231832121720160672.jpg",
+     "ts": "2026-12-30T22:07:00+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Hôm nay 30-12, thời tiết Bắc Bộ tăng nhiệt trở lại, trời đỡ rét hơn. Nam Bộ cũng bắt đầu đợt nắng nóng sau chuỗi ngày có chút mát mẻ.",
-     "time": "00:07"
+     "summary": "Khoảng đêm nay và ngày mai, không khí lạnh sẽ bắt đầu ảnh hưởng đến thời tiết Đông Bắc Bộ trước khi lan rộng ra các khu vực khác của Bắc Bộ",
+     "time": "05:07"
     },
     {
-     "title": "Được tặng 40 con gà giống sau lũ, nay người phụ nữ bị ung thư gởi tặng ân nhân 300 quả trứng gà",
-     "url": "https://tuoitre.vn/duoc-tang-40-con-ga-giong-sau-lu-nay-nguoi-phu-nu-bi-ung-thu-goi-tang-an-nhan-300-qua-trung-ga-10026122918525286.htm",
-     "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/1-3813-17985436667571253261853-63-0-863-1280-crop-17985440646931291423845.jpeg",
-     "ts": "2026-12-29T12:57:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Sau trận lũ lịch sử tháng 11-2025 cuốn trôi tài sản, người phụ nữ mắc ung thư ở xã Hòa Thịnh, Đắk Lắk được các nhà hảo tâm tặng gà giống để gây dựng lại sinh kế.",
-     "time": "19:57"
-    },
-    {
-     "title": "Messi gửi quà cứu trợ cho các nạn nhân lũ lụt, sau khi nhận được thư từ một cô bé",
-     "url": "https://tuoitre.vn/messi-gui-qua-cuu-tro-cho-cac-nan-nhan-lu-lut-sau-khi-nhan-duoc-thu-tu-mot-co-be-100261229192838754.htm",
-     "source": "Tuổi Trẻ",
-     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/capture-17985470908301254755282-42-0-526-775-crop-17985492667102089938921.jpg",
-     "ts": "2026-12-29T12:43:00+00:00",
-     "sources": 1,
-     "score": 0,
-     "summary": "Sau khi nhận được thư từ một cô bé 11 tuổi, siêu sao Argentina Lionel Messi quyết định gửi quà cứu trợ đến các gia đình bị ảnh hưởng bởi lũ lụt do hiện tượng thời tiết El Nino gây ra tại Paso de la Patria (Argentina).",
-     "time": "19:43"
-    }
-   ],
-   "cyber_digital": [
-    {
-     "title": "Tin tặc đánh cắp mã nguồn của hai mô hình AI Gemini",
-     "url": "https://www.vietnamplus.vn/tin-tac-danh-cap-ma-nguon-cua-hai-mo-hinh-ai-gemini-post1157401.vnp",
+     "title": "Hà Nội điều chỉnh giao thông để thí điểm Vùng phát thải thấp trong Vành đai 1​",
+     "url": "https://www.vietnamplus.vn/ha-noi-dieu-chinh-giao-thong-de-thi-diem-vung-phat-thai-thap-trong-vanh-dai-1-post1157597.vnp",
      "source": "VietnamPlus",
-     "image": "https://media.vietnamplus.vn/images/b95yHB_NxrPTOEbQKu5OFRv1NlxnWFPby6QC_CWkQh-LU4wcFMg46sNwOnY4FNYL/ttxvn-google.jpg.avif",
-     "ts": "2026-12-29T16:02:15+00:00",
+     "image": "https://media.vietnamplus.vn/images/QcJaCVoYMCKXsPQ_Rprjc0gQ7_ZUjgmGCecpqDCwgTxZJdoEdBCeRQVAXSgMNmPxT577DIlyJl9J2PhhZIZ5kg/vung-khi-thai-thap-1311.jpg.avif",
+     "ts": "2026-12-30T14:59:41+00:00",
      "sources": 1,
      "score": 0,
-     "summary": "Google cho biết tin tặc đã xâm nhập môi trường thử nghiệm trên đám mây dịp Giáng sinh, đánh cắp mã nguồn Gemini 4 Hydrogen và Gemini 4 Carbon.",
-     "time": "23:02"
+     "summary": "Hà Nội tiếp tục thực hiện phương án tổ chức giao thông, các quy định hạn chế phương tiện của giai đoạn 1 (đồng thời áp dụng bổ sung các quy định chung của giai đoạn 2).",
+     "time": "21:59"
+    },
+    {
+     "title": "Sẽ tăng cường hậu kiểm thức ăn thủy sản, sản phẩm xử lý môi trường",
+     "url": "https://tuoitre.vn/se-tang-cuong-hau-kiem-thuc-an-thuy-san-san-pham-xu-ly-moi-truong-100261230180642808.htm",
+     "source": "Tuổi Trẻ",
+     "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/xk-ca-tra-khoi-sac-an-giang-buu-dau-9-1700018370410580292598-107-0-1357-2000-crop-17986282991221833351655.jpg",
+     "ts": "2026-12-30T12:58:00+00:00",
+     "sources": 1,
+     "score": 0,
+     "summary": "Ngành thủy sản sẽ tăng cường quản lý điều kiện sản xuất, hậu kiểm sản phẩm thức ăn thủy sản và sản phẩm xử lý môi trường nhằm ngăn chặn hàng giả",
+     "time": "19:58"
     }
    ]
   }
@@ -1460,131 +1463,131 @@
  "trends": {
   "vn": [
    {
-    "term": "30 tháng 12",
+    "term": "Thứ hạng của aston villa gặp liverpool",
     "traffic": "20000+",
-    "url": "https://thethaovanhoa.vn/xsmn-29-12-ket-qua-xo-so-mien-nam-hom-nay-29-12-2026-truc-tiep-xo-so-hom-nay-ngay-29-thang-12-20261228115124048.htm"
+    "url": "https://www.24h.com.vn/bong-da/video-bong-da-aston-villa-liverpool-om-han-the-do-dien-ro-7-ban-ngoai-hang-anh-c48a1823614.html"
    },
    {
-    "term": "Epl",
-    "traffic": "2000+",
-    "url": "https://baonghean.vn/en/truc-tiep-hull-city-vs-leeds-het-hiep-1-leeds-dan-3-0-10358922.html"
+    "term": "Chuyển khoản",
+    "traffic": "10000+",
+    "url": "https://gocnhinphaply.nguoiduatin.vn/cong-an-xac-minh-khoan-tien-130-trieu-dong-anh-nguyen-tien-van-chuyen-cho-chi-do-thi-hang-59095.html"
    },
    {
-    "term": "Câu lạc bộ bóng đá al-nassr",
-    "traffic": "1000+",
-    "url": "https://www.24h.com.vn/bong-da/video-bong-da-al-nassr-al-wasl-kich-tinh-3-ban-va-the-do-cup-c1-chau-a-c48a1822699.html"
+    "term": "Công lý",
+    "traffic": "500+",
+    "url": "https://cafef.vn/nsnd-cong-ly-xau-ho-khi-chup-anh-voi-vo-cu-18826123010280188.chn"
    },
    {
-    "term": "Lịch thi đấu bóng đá hôm nay",
+    "term": "Lionel messi",
     "traffic": "200+",
-    "url": "https://vietnamnet.vn/lich-thi-dau-bong-da-moi-nhat-hom-nay-ngay-29-12-2026-2589113.html"
+    "url": "https://worldsoccertalk.com/news/lionel-messi-and-luis-suarez-set-to-run-it-back-at-inter-miami-as-strikers-contract-extension-emerges/"
    },
    {
-    "term": "Ket qua bong da hom nay",
-    "traffic": "100+",
-    "url": "https://vietnamnet.vn/ket-qua-bong-da-ty-so-bong-da-truc-tuyen-hom-nay-30-12-2026-2589601.html"
+    "term": "Giáo sư",
+    "traffic": "200+",
+    "url": "https://laodong.vn/giao-duc/nhung-hanh-vi-khien-quyet-dinh-bo-nhiem-giao-su-pho-giao-su-bi-huy-bo-tu-nam-2027-1825191.ldo"
    },
    {
-    "term": "Nguyễn đình bắc",
-    "traffic": "100+",
-    "url": "https://vietnamnet.vn/thang-dinh-bac-trinh-thu-vinh-la-vdv-so-1-viet-nam-2026-2589701.html"
+    "term": "Kê khai thuế",
+    "traffic": "200+",
+    "url": "https://dantri.com.vn/kinh-doanh/cach-tinh-thue-co-loi-nhat-cho-ho-kinh-doanh-1-10-ty-dong-tu-nam-2027-20261230105358536.htm"
    },
    {
-    "term": "Rs-28 sarmat",
+    "term": "Florian wirtz",
     "traffic": "100+",
-    "url": "https://vietnamnet.vn/ten-lua-rs-28-sarmat-200-tan-cua-nga-manh-den-muc-nao-2589499.html"
+    "url": "https://www.sportschau.de/fussball/premier-league/52-nach-02-brutales-foul-ermoeglicht-liverpool-comeback,spielbericht-aston-villa-liverpool-100.html"
    },
    {
-    "term": "Nghệ sĩ nhân dân",
+    "term": "Man u",
     "traffic": "100+",
-    "url": "https://danviet.vn/nghe-si-nhan-dan-la-dai-ta-tien-si-tung-giu-cuong-vi-giam-doc-nha-hat-d1486434.html"
+    "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland"
    },
    {
-    "term": "Everton vs man city standings",
+    "term": "24h bong da",
     "traffic": "100+",
-    "url": "https://baonghean.vn/en/manchester-city-lo-dip-ap-sat-arsenal-everton-dung-thu-14-10358923.html"
+    "url": "https://www.24h.com.vn/bong-da/arsenal-ngai-chi-tien-vu-nusa-dong-doi-cu-messi-lam-ngoai-hang-anh-dien-dao-clip-tin-nong-bong-da-24h-c48a1823574.html"
    },
    {
-    "term": "Cần thơ",
+    "term": "Fulham f.c. vs arsenal f.c. standings",
     "traffic": "100+",
-    "url": "https://tuoitre.vn/can-tho-phan-luong-giao-thong-phuc-vu-trinh-dien-3d-mapping-tai-tru-so-ubnd-thanh-pho-100261228162032753.htm"
+    "url": "https://www.bbc.com/sport/football/live/cm6227gd9776t"
    }
   ],
   "world": [
    {
-    "term": "Illinois basketball",
+    "term": "Wizards vs raptors",
     "traffic": "10000+",
-    "url": "https://www.hawkcentral.com/picture-gallery/sports/college/iowa/basketball-women/2026/12/29/iowa-womens-basketball-illinois-highlights-big-ten-photos-hawkeyes/93409229007/"
+    "url": "https://www.sportsgambler.com/betting-tips/basketball/washington-wizards-vs-toronto-raptors-prediction-odds-6020046/"
    },
    {
-    "term": "Servicio de ciudadanía e inmigración de los estados unidos",
+    "term": "Lando norris",
     "traffic": "5000+",
-    "url": "https://www.univision.com/noticias/estados-unidos/aviso-de-domicilio-ante-uscis-en-2027-10-dias-de-plazo-o-multas-carcel-o-deportacion-tomalo-en-cuenta"
+    "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris"
    },
    {
-    "term": "Elizabeth holmes documentary",
+    "term": "New year honours list 2027 full list pdf",
+    "traffic": "5000+",
+    "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o"
+   },
+   {
+    "term": "Darts live",
+    "traffic": "2000+",
+    "url": "https://www.skysports.com/darts/live-blog/13628306/world-darts-championship-latest-scores-highlights-with-martin-schindler-daryl-gurney-and-gary-anderson-in-action-at-alexandra-palace"
+   },
+   {
+    "term": "Oilers vs bruins",
+    "traffic": "2000+",
+    "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-30-2026"
+   },
+   {
+    "term": "Ncaa football today",
+    "traffic": "2000+",
+    "url": "https://www.ncaa.com/news/football/article/2026-12-30/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+   },
+   {
+    "term": "Steve smith sr",
     "traffic": "1000+",
-    "url": "https://www.lemonde.fr/en/culture/article/2026/12/28/the-enigmatic-side-of-nathan-fielder-co-director-of-you-can-see-everything-the-documentary-everyone-is-talking-about_6814381_30.html"
+    "url": "https://www.nfl.com/news/ben-roethlisberger-adrian-peterson-among-13-players-to-advance-in-voting-for-hall-of-fame"
    },
    {
-    "term": "Is luka playing tonight",
+    "term": "Celtics vs bulls",
     "traffic": "1000+",
-    "url": "https://sports.yahoo.com/nba/articles/luka-doncic-status-upgraded-lakers-190947301.html"
+    "url": "https://www.bostonglobe.com/2026/12/30/sports/celtics-bulls-december-30-preview/"
    },
    {
-    "term": "Australia vs new zealand",
-    "traffic": "1000+",
-    "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates"
-   },
-   {
-    "term": "Oregon vs ohio state",
+    "term": "Maggie oliver",
     "traffic": "500+",
-    "url": "https://sports.yahoo.com/womens-college-basketball/articles/tuesday-game-thread-women-basketball-223000845.html"
+    "url": "https://www.itv.com/news/2027-12-30/i-am-the-enemy-to-many-in-power-says-honoured-grooming-gangs-whistleblower"
    },
    {
-    "term": "Ku basketball",
+    "term": "Hyundai kia 80 million settlement",
     "traffic": "500+",
-    "url": "https://247sports.com/college/kansas/article/trent-perry-kansas-basketball-role-expectations-294930619/"
+    "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html"
    },
    {
-    "term": "January uk border changes ireland",
+    "term": "Sling tv",
+    "traffic": "500+",
+    "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-wife-swap-real-housewives-edition-season-2-free-cast-1236786870/"
+   },
+   {
+    "term": "Lea seydoux",
     "traffic": "200+",
-    "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o"
+    "url": "https://www.huffingtonpost.fr/divertissement/article/lea-seydoux-fait-une-choregraphie-sur-du-michael-jackson-et-personne-n-etait-prepare_380658.html"
    },
    {
-    "term": "Hogmanay",
+    "term": "Camryn manheim",
     "traffic": "200+",
-    "url": "https://www.independent.co.uk/news/uk/home-news/edinburgh-lincoln-scotland-stuttgart-germany-b3109819.html"
+    "url": "https://people.com/camryn-manheim-reveals-110-pound-weight-loss-with-glp1-12410124"
    },
    {
-    "term": "Bobby george",
+    "term": "Paul rudd",
     "traffic": "200+",
-    "url": "https://www.bbc.co.uk/sport/darts/articles/crp33yqqpx5yo"
+    "url": "https://sports.yahoo.com/nfl/articles/actor-big-slick-host-paul-160051820.html"
    },
    {
-    "term": "Kailum graves",
+    "term": "Wofford basketball",
     "traffic": "200+",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai"
-   },
-   {
-    "term": "Tennessee basketball",
-    "traffic": "200+",
-    "url": "https://utsports.com/news/2026/12/28/mens-basketball-hoops-central-24-25-tennessee-vs-norfolk-state"
-   },
-   {
-    "term": "Keenan allen 49ers chiefs game",
-    "traffic": "200+",
-    "url": "https://ninernoise.com/keenan-allen-used-loss-chiefs-play-way-off-49ers"
-   },
-   {
-    "term": "Radford vs maryland",
-    "traffic": "200+",
-    "url": "https://247sports.com/college/maryland/article/struggling-maryland-basketball-gets-final-tuneup-tonight-we-have-to-be-way-better-in-every-possible-way-294957789/"
-   },
-   {
-    "term": "Charlize theron",
-    "traffic": "100+",
-    "url": "https://www.imdb.com/news/ni66171203/?ref_=nmnw_art_perm"
+    "url": "https://www.sportsgambler.com/betting-tips/basketball/tennessee-tech-golden-eagles-vs-wofford-terriers-prediction-odds-2026-12-30/"
    }
   ],
   "updated": "07:06"
