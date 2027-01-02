@@ -1,221 +1,6 @@
 {
  "items": [
   {
-   "hash": "ad2c29cdee2be6163d0f",
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "4f2ffb32ff7cb37ea07e",
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "af3340ff855f448231a5",
-   "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "7be5df444d36047a990b",
-   "title": "Belarus đóng vai trò trung gian hỗ trợ Nga và Ukraine trao trả thi thể binh sỹ",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "6ef2f77ab41b3265c168",
-   "title": "Thủ tướng: Ngành ngân hàng phải góp phần làm cho doanh nghiệp Việt Nam mạnh hơn",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "32d05eecd8eba0843a59",
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "07faf35b998d17c1bb21",
-   "title": "Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "8ec6081fc3f6b59d0fae",
-   "title": "Singapore truy tố công ty liên quan người tình của Jensen Huang",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "59c73ea84c1a2e348f5d",
-   "title": "Sân bay Long Thành diễn tập phục vụ chuyến bay quốc tế",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "719d1560fbc4596bf875",
-   "title": "Yêu cầu gỡ series \"Khi hoa rừng nở rộ\" trong 24 giờ do có \"đường lưỡi bò\"",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "63898f945366e2666332",
-   "title": "Tin tức sáng 25-12: Từ 1-3-2027, phải hoàn tiền cho người dân nếu đồng hồ điện, nước, xăng dầu đo sai",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "73d55aed13ccd154c0df",
-   "title": "Đề xuất cấm dùng nhựa một lần tại quán cà phê, hàng ăn từ cuối năm 2030",
-   "ts": "2026-12-25T00:06:55+00:00"
-  },
-  {
-   "hash": "df88074cf297564a1115",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "9fa5e0bbbe80effcc53b",
-   "title": "Phần Lan bắn hạ vật thể lạ bay gần kho đạn, triệu đại sứ Nga yêu cầu giải thích",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "4b467c90df2b1da1fc75",
-   "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "65c141fedcfd9c33a225",
-   "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "f8ef48086c5498c6253c",
-   "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "dec1e804387d9e265a6f",
-   "title": "Thailand’s Trade Deficit, Import Growth Hit Records on AI Boom",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "3fdc22801a017801d19b",
-   "title": "Trình Bộ Chính trị phương án sáp nhập Cảnh sát biển vào Bộ đội Biên phòng",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "e2f8ff9958fb846d02ad",
-   "title": "Chính phủ ban hành chính sách đặc thù nhằm tháo gỡ khó khăn cho người nộp thuế",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "e295151c049917ecf119",
-   "title": "Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "16035c772e3c96cf184d",
-   "title": "HoSE chính thức công bố 153 cổ phiếu vào bảng chính, có những mã nào?",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "e55357554971c3e14996",
-   "title": "SpaceX được cho là sắp mua 250 tỷ USD chip Nvidia trong năm 2027",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "e740d9ff934c7868ce37",
-   "title": "OpenAI có thể sắp mở cửa hàng bán thiết bị phần cứng",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "775b554c792577085483",
-   "title": "Tỷ phú Elon Musk dự báo AI có thể vượt con người vào năm 2027",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "a733e2f2086685cd53fb",
-   "title": "Tác nhân AI tự bịa dữ liệu cho hacker khi được giao trộm tiền",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "c5169e5c0ac10c04c94f",
-   "title": "Lộ ảnh mô hình của iPhone 18, 18e và Air 2",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "8492ccfecb26835ba769",
-   "title": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "98d4e8f17e2a9dd6b082",
-   "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "29a32dc8f34e66debfde",
-   "title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "f16d25c226f231040b85",
-   "title": "'Bếp ăn tập thể và thức ăn đường phố nguy cơ cao mất an toàn thực phẩm'",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "a98f15d3f8d4d50c4c28",
-   "title": "Kính Hubble tìm ra hiện tượng chưa từng được quan sát ngoài hệ Mặt Trời",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "2a888a2d082de5e15bea",
-   "title": "Đeo thêm ngón cái robot, não người gần như hiểu ngay nó đang chạm vào cái gì",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "0f20683d43842f5ce56a",
-   "title": "5 năm sau ngày rời Trái Đất, James Webb vẫn chụp được ánh sáng từ 13,5 tỷ năm trước",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "21a0c57dd0d07f250ce6",
-   "title": "DR Congo floods kill at least 115 in Kinshasa",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "319d0871f1ece2db9c7b",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "0b92371bc5b917b591a1",
-   "title": "Thời tiết ngày 26/12: Vùng núi cao Bắc Bộ rét hại, nền nhiệt có nơi dưới 3 độ C",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "8631206c7b9ca13b53a9",
-   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "e85bf51c4b3b8365b738",
-   "title": "VNeID thêm tiện ích tìm lộ trình, đặt vé phương tiện giao thông",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "601280b13fe4fb4b9c9a",
-   "title": "Thắng đậm Bắc Ninh 5-2, Công an Hà Nội san bằng điểm số với đội đầu bảng Nam Định",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "5e7d80d903e3dd1293a2",
-   "title": "Việt Nam có 3 kỳ thủ góp mặt tại Giải vô địch cờ nhanh, cờ chớp thế giới 2026",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "8e34174724e7cc3debff",
-   "title": "Đưa trái tim hiến vượt nghìn km đêm Giáng sinh về TP HCM cứu bé trai",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
-   "hash": "9746cde24d8691b02707",
-   "title": "Gửi lời chúc Xuân đến Trường Sa thông qua các tác phẩm thư pháp đậm chất thiền",
-   "ts": "2026-12-26T00:06:19+00:00"
-  },
-  {
    "hash": "55c2b7e1169f4900947d",
    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
    "ts": "2026-12-27T00:06:23+00:00"
@@ -1069,6 +854,141 @@
    "hash": "bf216071471ee5d467f3",
    "title": "Trao tặng di ảnh liệt sỹ đã phục dựng cho thân nhân, gia đình liệt sỹ",
    "ts": "2027-01-01T00:06:39+00:00"
+  },
+  {
+   "hash": "7039ccf8d16ec0de9916",
+   "title": "Tổng thống Donald Trump xác nhận Mỹ tấn công Iran",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "bbbbfada7bea69b3f768",
+   "title": "Nga - Ukraine tố nhau vi phạm lệnh ngừng bắn năm mới hàng nghìn lần",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "7cc9bb26adb509fe2049",
+   "title": "Triều Tiên lần đầu tuyên bố đánh chặn thành công tên lửa đạn đạo",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "c826304f1fa5d89f99f8",
+   "title": "Trung Quốc cam kết duy trì hỗ trợ năng lượng cho Cuba",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "29531515c7d9dcb458bd",
+   "title": "Trung Quốc sẽ đáp trả luật cấm nhập khẩu ôtô của Mỹ",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "c1ca473c03f99b51bbce",
+   "title": "Bài toán lạm phát dành cho tân Chủ tịch Ngân hàng Trung ương châu Âu",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "81ac0d8a02eaf932dc14",
+   "title": "RCEP: Động lực thương mại khu vực giữa sóng gió kinh tế toàn cầu",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "f0975f9e56fded65b4cd",
+   "title": "Hàn Quốc chính thức dỡ bỏ giá trần xăng",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "8d5a7052a6d0c4a1072e",
+   "title": "Thu ngân sách vượt 1 triệu tỉ đồng, TP.HCM có thêm dư địa để phát triển",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "cbe99675921ed86521d5",
+   "title": "Tiền lương làm căn cứ đóng BHXH thay đổi thế nào từ 1/1/2027?",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "797543eb651d3b19b2c3",
+   "title": "Từ 1/1/2027, Hà Nội hỗ trợ 4 triệu đồng cho phụ nữ sinh đủ 2 con trước 35 tuổi",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "d3611b90b2b794a9430f",
+   "title": "Chặn điều hướng xe xăng vào vùng phát thải thấp",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "ab4bd79fbe803c36ce9f",
+   "title": "Nga chế tạo thành công hai máy tính lượng tử ngưỡng 100 qubit",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "399d2edb7ffb822adcc0",
+   "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "505d854043cd6adfd741",
+   "title": "Google Pixel 11 series prices go up across the board",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "2f795272acc67b02b63e",
+   "title": "Redmi A8 Pro 5G gets its chipset and battery confirmed ahead of launch",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "589975482f5f26f64fb0",
+   "title": "Anh trở thành quốc gia đầu tiên ở châu Âu cấm bán thuốc lá cho thế hệ trẻ",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "a9769ec1a1ec6cbc1f80",
+   "title": "Phát hiện bêtông 132 năm tuổi vẫn còn khả năng tự phục hồi",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "c652fc2777db49c2bda9",
+   "title": "El Nino có thể kéo dài đến hè 2027, thời tiết nước ta sẽ ra sao?",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "29c4db2fc668d23682f4",
+   "title": "Cốc Cốc ra mắt ứng dụng bản đồ, cạnh tranh Google Maps",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "d109874805ef406d72e6",
+   "title": "Nữ hacker Nga bị truy nã vì cáo buộc tấn công tủ lạnh siêu thị châu Âu",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "9ab5fff059dc9d0306ac",
+   "title": "An ninh mạng: Đại học Quốc gia Seoul, Hàn Quốc lại bị tấn công",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "ca347ae00a3bae61c0fd",
+   "title": "Bộ KH-CN mời chuyên gia AI Việt Nam toàn cầu đăng ký giảng dạy, hướng dẫn nghiên cứu sinh",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "6920d6672fa891a9dfbc",
+   "title": "Lịch trực tiếp vòng 16 đội Cúp Quốc gia: Chờ Xuân Son ra mắt CLB Công An Nhân Dân",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "7d118a9741ec1adcad9c",
+   "title": "Thể thao Việt Nam năm 2026: Dấu ấn thành tích và yêu cầu phát triển bền vững",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "e6510565facd41920885",
+   "title": "Gian lận thi cử: Cá nhân có thể bị phạt đến 50 triệu đồng, tổ chức bị phạt đến 100 triệu đồng",
+   "ts": "2027-01-02T00:06:27+00:00"
+  },
+  {
+   "hash": "887b86578db2dacef111",
+   "title": "Bộ Chính trị yêu cầu phát triển con người từ trước khi sinh đến tuổi già",
+   "ts": "2027-01-02T00:06:27+00:00"
   }
  ]
 }
